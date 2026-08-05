@@ -1,0 +1,584 @@
+/* ===========================================================
+   English Speaking Practice — Stylesheet
+   Design language: calm, academic, premium. Paper + ink palette
+   with a deep green accent, warm gold for level badges, and a
+   soft coral reserved for time-critical timer states.
+   =========================================================== */
+
+:root {
+  /* --- Light mode palette --- */
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --border: #e4e1d8;
+  --text: #1c2321;
+  --text-muted: #5c6663;
+  --accent: #2d5f4c;
+  --accent-strong: #234a3c;
+  --accent-soft: #dce8e2;
+  --gold: #b08d57;
+  --gold-soft: #f1e6d3;
+  --alert: #c1554d;
+  --alert-soft: #f3ded9;
+  --shadow: 0 1px 2px rgba(28, 35, 33, 0.04), 0 8px 24px rgba(28, 35, 33, 0.06);
+  --shadow-soft: 0 1px 3px rgba(28, 35, 33, 0.05);
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 10px;
+  --font-display: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #14181a;
+  --surface: #1c2224;
+  --surface-raised: #212829;
+  --border: #2a3134;
+  --text: #ededea;
+  --text-muted: #9aa39e;
+  --accent: #6fa88c;
+  --accent-strong: #86bda1;
+  --accent-soft: #22322c;
+  --gold: #d3b27c;
+  --gold-soft: #2c261a;
+  --alert: #e07a6e;
+  --alert-soft: #2f201d;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-soft: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+ul { margin: 0; padding: 0; list-style: none; }
+
+/* ---------------- Header ---------------- */
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  letter-spacing: 0.01em;
+}
+
+.brand-mark {
+  color: var(--accent);
+  font-size: 1.3rem;
+}
+
+.step-indicator {
+  display: flex;
+  gap: 8px;
+}
+
+.step-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--border);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.step-dot.is-active {
+  background: var(--accent);
+  transform: scale(1.3);
+}
+
+.step-dot.is-done {
+  background: var(--gold);
+}
+
+.icon-button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.icon-button:active {
+  transform: scale(0.92);
+}
+
+/* ---------------- Layout / Screens ---------------- */
+
+#app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 12px 20px 60px;
+  min-height: calc(100vh - 76px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.screen {
+  display: none;
+  width: 100%;
+  animation: fadeSlideIn 0.35s ease both;
+}
+
+.screen.active {
+  display: flex;
+  justify-content: center;
+}
+
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .screen, * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* ---------------- Cards ---------------- */
+
+.card {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  padding: 40px;
+  width: 100%;
+}
+
+.card-hero {
+  max-width: 560px;
+  text-align: center;
+  padding: 56px 40px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  color: var(--accent);
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.display-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  line-height: 1.15;
+  margin: 0 0 12px;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  margin: 0 0 32px;
+}
+
+.final-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 1.6rem;
+  margin-bottom: 18px;
+}
+
+/* ---------------- Buttons ---------------- */
+
+.btn {
+  border: none;
+  border-radius: 999px;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  min-height: 48px;
+  transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(45, 95, 76, 0.25);
+}
+
+.btn-primary:hover {
+  background: var(--accent-strong);
+}
+
+.btn-secondary {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-large {
+  width: 100%;
+  padding: 16px 28px;
+  font-size: 1.05rem;
+}
+
+.final-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---------------- Settings form ---------------- */
+
+.card-form {
+  max-width: 720px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  margin: 0 0 24px;
+}
+
+.field-group {
+  border: none;
+  padding: 0;
+  margin: 0 0 24px;
+}
+
+.field-group legend {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  padding: 0;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.chip-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+}
+
+.chip-grid-wrap {
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+}
+
+.field-row .chip-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.chip {
+  min-height: 48px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding: 10px 8px;
+  transition: all 0.18s ease;
+}
+
+.chip:hover {
+  border-color: var(--accent);
+}
+
+.chip.is-selected {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.form-hint {
+  min-height: 20px;
+  font-size: 0.85rem;
+  color: var(--alert);
+  margin: -6px 0 18px;
+}
+
+/* ---------------- Topic / Preparation screen ---------------- */
+
+.prep-layout {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  width: 100%;
+  align-items: start;
+}
+
+.card-topic {
+  max-height: none;
+}
+
+.topic-meta {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.badge-level {
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+
+.badge-category {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.topic-prompt {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+  line-height: 1.3;
+  margin: 0 0 28px;
+}
+
+.topic-columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.topic-block h3 {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin: 0 0 10px;
+}
+
+.pill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pill-list li {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.line-list li {
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--border);
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.line-list li:last-child {
+  border-bottom: none;
+}
+
+/* ---------------- Timer ---------------- */
+
+.card-timer {
+  position: sticky;
+  top: 12px;
+  text-align: center;
+}
+
+.timer-label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin: 0 0 18px;
+}
+
+.timer-ring-wrap {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 24px;
+}
+
+.timer-ring-wrap-large {
+  width: 260px;
+  height: 260px;
+  margin: 12px auto 32px;
+}
+
+.timer-ring {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.ring-track {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 10;
+}
+
+.ring-progress {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke-dasharray: 552.9;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 0.2s linear, stroke 0.3s ease;
+}
+
+.ring-progress.is-critical {
+  stroke: var(--alert);
+}
+
+.timer-readout {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 2.1rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.timer-readout-large {
+  font-size: 2.8rem;
+}
+
+.timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ---------------- Speaking screen ---------------- */
+
+.card-speaking {
+  max-width: 640px;
+  text-align: center;
+}
+
+.eyebrow-speaking {
+  color: var(--alert);
+}
+
+.topic-prompt-speaking {
+  margin-bottom: 8px;
+}
+
+/* ---------------- Responsive ---------------- */
+
+@media (max-width: 860px) {
+  .prep-layout {
+    grid-template-columns: 1fr;
+  }
+  .card-timer {
+    position: static;
+  }
+  .field-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .chip-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .field-row .chip-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .card {
+    padding: 26px 20px;
+  }
+  .chip-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .topic-columns {
+    gap: 16px;
+  }
+  .timer-ring-wrap {
+    width: 170px;
+    height: 170px;
+  }
+  .timer-ring-wrap-large {
+    width: 220px;
+    height: 220px;
+  }
+}
+
+/* iPad landscape: keep prep layout side by side but tighten spacing */
+@media (min-width: 768px) and (max-width: 1180px) and (orientation: landscape) {
+  #app {
+    padding-top: 4px;
+  }
+  .card {
+    padding: 32px;
+  }
+}
+
+/* Ensure large touch targets everywhere on iPad (coarse pointer) */
+@media (pointer: coarse) {
+  .chip, .btn, .icon-button {
+    min-height: 48px;
+  }
+}

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0" />
+  <title>English Speaking Practice</title>
+  <meta name="description" content="Build confidence through daily speaking practice." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top bar: theme toggle + step indicator -->
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">◒</span>
+      <span class="brand-name">Speaking Practice</span>
+    </div>
+    <nav class="step-indicator" id="stepIndicator" aria-label="Progress">
+      <span class="step-dot" data-step="home"></span>
+      <span class="step-dot" data-step="settings"></span>
+      <span class="step-dot" data-step="topic"></span>
+      <span class="step-dot" data-step="speaking"></span>
+      <span class="step-dot" data-step="final"></span>
+    </nav>
+    <button id="themeToggle" class="icon-button" type="button" aria-label="Toggle dark mode">
+      <span class="theme-icon" aria-hidden="true">☾</span>
+    </button>
+  </header>
+
+  <main id="app">
+
+    <!-- HOME SCREEN -->
+    <section class="screen active" id="screen-home" data-screen="home">
+      <div class="card card-hero">
+        <p class="eyebrow">Version 1.0</p>
+        <h1 class="display-title">English Speaking Practice</h1>
+        <p class="subtitle">Build confidence through daily speaking.</p>
+        <button class="btn btn-primary btn-large" id="startBtn" type="button">Start</button>
+      </div>
+    </section>
+
+    <!-- SETTINGS SCREEN -->
+    <section class="screen" id="screen-settings" data-screen="settings">
+      <div class="card card-form">
+        <h2 class="section-title">Set up your session</h2>
+
+        <fieldset class="field-group">
+          <legend>CEFR Level</legend>
+          <div class="chip-grid" id="levelGroup" role="radiogroup" aria-label="CEFR Level">
+            <button type="button" class="chip" data-value="A1">A1</button>
+            <button type="button" class="chip" data-value="A2">A2</button>
+            <button type="button" class="chip" data-value="B1">B1</button>
+            <button type="button" class="chip" data-value="B2">B2</button>
+            <button type="button" class="chip" data-value="C1">C1</button>
+            <button type="button" class="chip" data-value="C2">C2</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="field-group">
+          <legend>Category</legend>
+          <div class="chip-grid chip-grid-wrap" id="categoryGroup" role="radiogroup" aria-label="Category">
+            <button type="button" class="chip" data-value="Random">Random</button>
+            <button type="button" class="chip" data-value="Daily Life">Daily Life</button>
+            <button type="button" class="chip" data-value="Food">Food</button>
+            <button type="button" class="chip" data-value="Travel">Travel</button>
+            <button type="button" class="chip" data-value="Technology">Technology</button>
+            <button type="button" class="chip" data-value="Books">Books</button>
+            <button type="button" class="chip" data-value="Movies">Movies</button>
+            <button type="button" class="chip" data-value="Culture">Culture</button>
+            <button type="button" class="chip" data-value="Science">Science</button>
+            <button type="button" class="chip" data-value="Business">Business</button>
+          </div>
+        </fieldset>
+
+        <div class="field-row">
+          <fieldset class="field-group">
+            <legend>Preparation Time</legend>
+            <div class="chip-grid" id="prepGroup" role="radiogroup" aria-label="Preparation Time">
+              <button type="button" class="chip" data-value="120">2 min</button>
+              <button type="button" class="chip" data-value="300">5 min</button>
+              <button type="button" class="chip" data-value="600">10 min</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend>Speaking Time</legend>
+            <div class="chip-grid" id="speakGroup" role="radiogroup" aria-label="Speaking Time">
+              <button type="button" class="chip" data-value="60">1 min</button>
+              <button type="button" class="chip" data-value="120">2 min</button>
+              <button type="button" class="chip" data-value="180">3 min</button>
+            </div>
+          </fieldset>
+        </div>
+
+        <p class="form-hint" id="formHint" role="status" aria-live="polite"></p>
+
+        <button class="btn btn-primary btn-large" id="generateBtn" type="button">Generate Topic</button>
+      </div>
+    </section>
+
+    <!-- TOPIC (PREPARATION) SCREEN -->
+    <section class="screen" id="screen-topic" data-screen="topic">
+      <div class="prep-layout">
+        <div class="card card-topic">
+          <div class="topic-meta">
+            <span class="badge badge-level" id="topicLevel">B1</span>
+            <span class="badge badge-category" id="topicCategory">Travel</span>
+          </div>
+          <h2 class="topic-prompt" id="topicPrompt">Loading topic…</h2>
+
+          <div class="topic-columns">
+            <div class="topic-block">
+              <h3>Useful Vocabulary</h3>
+              <ul class="pill-list" id="topicVocab"></ul>
+            </div>
+            <div class="topic-block">
+              <h3>Sentence Starters</h3>
+              <ul class="line-list" id="topicStarters"></ul>
+            </div>
+            <div class="topic-block">
+              <h3>Guiding Questions</h3>
+              <ul class="line-list" id="topicQuestions"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-timer">
+          <p class="timer-label">Preparation time</p>
+          <div class="timer-ring-wrap">
+            <svg class="timer-ring" viewBox="0 0 200 200" id="prepRingSvg" aria-hidden="true">
+              <circle class="ring-track" cx="100" cy="100" r="88"></circle>
+              <circle class="ring-progress" id="prepRingProgress" cx="100" cy="100" r="88"></circle>
+            </svg>
+            <div class="timer-readout" id="prepReadout">02:00</div>
+          </div>
+          <div class="timer-controls">
+            <button class="btn btn-ghost" id="prepPauseBtn" type="button">Pause</button>
+            <button class="btn btn-ghost" id="prepRestartBtn" type="button">Restart</button>
+            <button class="btn btn-primary" id="prepSkipBtn" type="button">Skip</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEAKING SCREEN -->
+    <section class="screen" id="screen-speaking" data-screen="speaking">
+      <div class="card card-speaking">
+        <p class="eyebrow eyebrow-speaking">Speaking now</p>
+        <h2 class="topic-prompt topic-prompt-speaking" id="speakingPrompt">Topic</h2>
+
+        <div class="timer-ring-wrap timer-ring-wrap-large">
+          <svg class="timer-ring" viewBox="0 0 200 200" id="speakRingSvg" aria-hidden="true">
+            <circle class="ring-track" cx="100" cy="100" r="88"></circle>
+            <circle class="ring-progress ring-progress-speaking" id="speakRingProgress" cx="100" cy="100" r="88"></circle>
+          </svg>
+          <div class="timer-readout timer-readout-large" id="speakReadout">01:00</div>
+        </div>
+
+        <div class="timer-controls">
+          <button class="btn btn-ghost" id="speakPauseBtn" type="button">Pause</button>
+          <button class="btn btn-primary" id="speakFinishBtn" type="button">Finish Early</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL SCREEN -->
+    <section class="screen" id="screen-final" data-screen="final">
+      <div class="card card-hero">
+        <span class="final-mark" aria-hidden="true">✓</span>
+        <h2 class="display-title">Great job!</h2>
+        <p class="subtitle" id="finalSummary">You completed your speaking practice.</p>
+        <div class="final-actions">
+          <button class="btn btn-primary btn-large" id="practiceAgainBtn" type="button">Practice Again</button>
+          <button class="btn btn-secondary" id="newTopicBtn" type="button">Generate New Topic</button>
+          <button class="btn btn-ghost" id="backHomeBtn" type="button">Back Home</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
