@@ -206,6 +206,11 @@ const Topics = {
     return this.data;
   },
 
+  /** Returns the set of category names that have at least one prompt for this level. */
+  getCategoriesForLevel(level) {
+    return new Set(this.data.filter((t) => t.level === level).map((t) => t.category));
+  },
+
   /** Returns a random topic matching level (+ category, unless "Random"). */
   getRandom(level, category) {
     const pool = this.data.filter((t) => {
@@ -260,6 +265,7 @@ const App = {
     this.restoreSettings();
     this.bindEvents();
     await Topics.load();
+    if (this.settings.level) this.updateAvailableCategories(this.settings.level);
     Screens.show("home");
   },
 
@@ -328,6 +334,22 @@ const App = {
       this.selectChip(this.el.prepGroup, String(saved.prepTime));
       this.selectChip(this.el.speakGroup, String(saved.speakTime));
     }
+  },
+
+  /** Disables category chips that have no prompts for the given level,
+   *  so the Generate Topic button can never produce a mismatched category. */
+  updateAvailableCategories(level) {
+    if (!level) return;
+    const available = Topics.getCategoriesForLevel(level);
+    this.el.categoryGroup.querySelectorAll(".chip").forEach((chip) => {
+      const value = chip.dataset.value;
+      const isAvailable = value === "Random" || available.has(value);
+      chip.disabled = !isAvailable;
+      chip.classList.toggle("is-disabled", !isAvailable);
+      if (!isAvailable && chip.classList.contains("is-selected")) {
+        chip.classList.remove("is-selected");
+      }
+    });
   },
 
   selectChip(group, value) {
@@ -456,6 +478,10 @@ const App = {
     });
 
     this.bindChipGroup(this.el.levelGroup);
+    this.el.levelGroup.addEventListener("click", (e) => {
+      const chip = e.target.closest(".chip");
+      if (chip) this.updateAvailableCategories(chip.dataset.value);
+    });
     this.bindChipGroup(this.el.categoryGroup);
     this.bindChipGroup(this.el.prepGroup);
     this.bindChipGroup(this.el.speakGroup);

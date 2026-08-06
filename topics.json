@@ -4,7 +4,15 @@
     "level": "A1",
     "category": "Daily Life",
     "prompt": "Describe your typical morning routine.",
-    "vocabulary": ["wake up", "get dressed", "breakfast", "brush teeth", "leave home", "usually", "every day"],
+    "vocabulary": [
+      "wake up",
+      "get dressed",
+      "breakfast",
+      "brush teeth",
+      "leave home",
+      "usually",
+      "every day"
+    ],
     "sentenceStarters": [
       "Every morning, I...",
       "First, I... then I...",
@@ -21,7 +29,15 @@
     "level": "A1",
     "category": "Food",
     "prompt": "Talk about your favorite meal.",
-    "vocabulary": ["delicious", "recipe", "ingredients", "spicy", "sweet", "homemade", "restaurant"],
+    "vocabulary": [
+      "delicious",
+      "recipe",
+      "ingredients",
+      "spicy",
+      "sweet",
+      "homemade",
+      "restaurant"
+    ],
     "sentenceStarters": [
       "My favorite meal is...",
       "I like it because...",
@@ -38,7 +54,15 @@
     "level": "A1",
     "category": "Travel",
     "prompt": "Describe a place you would like to visit.",
-    "vocabulary": ["beach", "mountain", "city", "ticket", "passport", "suitcase", "map"],
+    "vocabulary": [
+      "beach",
+      "mountain",
+      "city",
+      "ticket",
+      "passport",
+      "suitcase",
+      "map"
+    ],
     "sentenceStarters": [
       "I would like to visit...",
       "I want to go there because...",
@@ -55,7 +79,15 @@
     "level": "A1",
     "category": "Culture",
     "prompt": "Talk about a festival or celebration in your country.",
-    "vocabulary": ["festival", "celebrate", "tradition", "family", "food", "music", "dance"],
+    "vocabulary": [
+      "festival",
+      "celebrate",
+      "tradition",
+      "family",
+      "food",
+      "music",
+      "dance"
+    ],
     "sentenceStarters": [
       "In my country, we celebrate...",
       "During the festival, people...",
@@ -72,7 +104,15 @@
     "level": "A1",
     "category": "Technology",
     "prompt": "Describe a device you use every day.",
-    "vocabulary": ["phone", "computer", "screen", "charger", "app", "internet", "button"],
+    "vocabulary": [
+      "phone",
+      "computer",
+      "screen",
+      "charger",
+      "app",
+      "internet",
+      "button"
+    ],
     "sentenceStarters": [
       "I use my... every day.",
       "I use it to...",
@@ -89,7 +129,15 @@
     "level": "A2",
     "category": "Daily Life",
     "prompt": "Describe your weekend activities.",
-    "vocabulary": ["relax", "chores", "hang out", "sleep in", "go shopping", "free time", "housework"],
+    "vocabulary": [
+      "relax",
+      "chores",
+      "hang out",
+      "sleep in",
+      "go shopping",
+      "free time",
+      "housework"
+    ],
     "sentenceStarters": [
       "On weekends, I usually...",
       "Sometimes I also...",
@@ -106,7 +154,15 @@
     "level": "A2",
     "category": "Travel",
     "prompt": "Talk about a trip you took with your family.",
-    "vocabulary": ["journey", "luggage", "hotel", "sightseeing", "souvenir", "arrived", "departed"],
+    "vocabulary": [
+      "journey",
+      "luggage",
+      "hotel",
+      "sightseeing",
+      "souvenir",
+      "arrived",
+      "departed"
+    ],
     "sentenceStarters": [
       "Last year, my family and I went to...",
       "During the trip, we...",
@@ -123,7 +179,15 @@
     "level": "A2",
     "category": "Movies",
     "prompt": "Describe your favorite film and why you like it.",
-    "vocabulary": ["character", "plot", "actor", "scene", "genre", "soundtrack", "ending"],
+    "vocabulary": [
+      "character",
+      "plot",
+      "actor",
+      "scene",
+      "genre",
+      "soundtrack",
+      "ending"
+    ],
     "sentenceStarters": [
       "My favorite film is...",
       "It is about...",
@@ -140,7 +204,15 @@
     "level": "A2",
     "category": "Food",
     "prompt": "Talk about how to cook a simple dish you know.",
-    "vocabulary": ["chop", "boil", "fry", "mix", "oven", "pan", "portion"],
+    "vocabulary": [
+      "chop",
+      "boil",
+      "fry",
+      "mix",
+      "oven",
+      "pan",
+      "portion"
+    ],
     "sentenceStarters": [
       "First, you need to...",
       "After that, you...",
@@ -157,7 +229,15 @@
     "level": "A2",
     "category": "Technology",
     "prompt": "Describe how you use your phone during the day.",
-    "vocabulary": ["notification", "message", "social media", "browse", "download", "battery", "camera"],
+    "vocabulary": [
+      "notification",
+      "message",
+      "social media",
+      "browse",
+      "download",
+      "battery",
+      "camera"
+    ],
     "sentenceStarters": [
       "In the morning, I use my phone to...",
       "During the day, I...",
@@ -174,7 +254,15 @@
     "level": "B1",
     "category": "Culture",
     "prompt": "Describe a tradition in your country and explain its importance.",
-    "vocabulary": ["heritage", "generation", "custom", "symbolize", "pass down", "value", "ritual"],
+    "vocabulary": [
+      "heritage",
+      "generation",
+      "custom",
+      "symbolize",
+      "pass down",
+      "value",
+      "ritual"
+    ],
     "sentenceStarters": [
       "One important tradition in my country is...",
       "This tradition is significant because...",
@@ -191,7 +279,15 @@
     "level": "B1",
     "category": "Books",
     "prompt": "Talk about a book that influenced you.",
-    "vocabulary": ["author", "chapter", "message", "inspire", "perspective", "fiction", "non-fiction"],
+    "vocabulary": [
+      "author",
+      "chapter",
+      "message",
+      "inspire",
+      "perspective",
+      "fiction",
+      "non-fiction"
+    ],
     "sentenceStarters": [
       "A book that had a big impact on me is...",
       "It taught me that...",
@@ -208,7 +304,15 @@
     "level": "B1",
     "category": "Travel",
     "prompt": "Describe an experience of adapting to a new place.",
-    "vocabulary": ["adjust", "culture shock", "unfamiliar", "routine", "homesick", "settle in", "environment"],
+    "vocabulary": [
+      "adjust",
+      "culture shock",
+      "unfamiliar",
+      "routine",
+      "homesick",
+      "settle in",
+      "environment"
+    ],
     "sentenceStarters": [
       "When I moved to..., I found it difficult to...",
       "At first, I struggled with...",
@@ -225,7 +329,15 @@
     "level": "B1",
     "category": "Technology",
     "prompt": "Discuss how social media affects the way people communicate.",
-    "vocabulary": ["interact", "connection", "in-person", "platform", "influence", "isolate", "share"],
+    "vocabulary": [
+      "interact",
+      "connection",
+      "in-person",
+      "platform",
+      "influence",
+      "isolate",
+      "share"
+    ],
     "sentenceStarters": [
       "Social media has changed communication because...",
       "On one hand, it allows people to...",
@@ -242,7 +354,15 @@
     "level": "B1",
     "category": "Daily Life",
     "prompt": "Talk about a change you would like to make in your daily routine and why.",
-    "vocabulary": ["habit", "improve", "productive", "balance", "discipline", "goal", "motivation"],
+    "vocabulary": [
+      "habit",
+      "improve",
+      "productive",
+      "balance",
+      "discipline",
+      "goal",
+      "motivation"
+    ],
     "sentenceStarters": [
       "One thing I would like to change is...",
       "I want to change this because...",
@@ -259,7 +379,15 @@
     "level": "B2",
     "category": "Business",
     "prompt": "Discuss the advantages and disadvantages of working from home.",
-    "vocabulary": ["productivity", "flexibility", "isolation", "commute", "work-life balance", "collaboration", "self-discipline"],
+    "vocabulary": [
+      "productivity",
+      "flexibility",
+      "isolation",
+      "commute",
+      "work-life balance",
+      "collaboration",
+      "self-discipline"
+    ],
     "sentenceStarters": [
       "One major advantage of working from home is...",
       "However, a significant drawback is...",
@@ -276,7 +404,15 @@
     "level": "B2",
     "category": "Science",
     "prompt": "Talk about a scientific discovery that has impacted your life.",
-    "vocabulary": ["breakthrough", "innovation", "research", "impact", "advancement", "application", "significant"],
+    "vocabulary": [
+      "breakthrough",
+      "innovation",
+      "research",
+      "impact",
+      "advancement",
+      "application",
+      "significant"
+    ],
     "sentenceStarters": [
       "A discovery that has shaped my life is...",
       "It has affected my life by...",
@@ -293,7 +429,15 @@
     "level": "B2",
     "category": "Movies",
     "prompt": "Discuss how films can influence public opinion on social issues.",
-    "vocabulary": ["portrayal", "awareness", "narrative", "stereotype", "persuade", "representation", "controversy"],
+    "vocabulary": [
+      "portrayal",
+      "awareness",
+      "narrative",
+      "stereotype",
+      "persuade",
+      "representation",
+      "controversy"
+    ],
     "sentenceStarters": [
       "Films can shape public opinion by...",
       "For example, a film that addressed a social issue is...",
@@ -310,7 +454,15 @@
     "level": "B2",
     "category": "Culture",
     "prompt": "Compare traditional and modern approaches to celebrating important life events in your culture.",
-    "vocabulary": ["ceremony", "customary", "evolve", "generation gap", "authenticity", "adapt", "convention"],
+    "vocabulary": [
+      "ceremony",
+      "customary",
+      "evolve",
+      "generation gap",
+      "authenticity",
+      "adapt",
+      "convention"
+    ],
     "sentenceStarters": [
       "Traditionally, life events like... were celebrated by...",
       "Nowadays, however, people tend to...",
@@ -327,7 +479,15 @@
     "level": "B2",
     "category": "Technology",
     "prompt": "Discuss the impact of artificial intelligence on employment.",
-    "vocabulary": ["automation", "displacement", "efficiency", "reskilling", "workforce", "adapt", "obsolete"],
+    "vocabulary": [
+      "automation",
+      "displacement",
+      "efficiency",
+      "reskilling",
+      "workforce",
+      "adapt",
+      "obsolete"
+    ],
     "sentenceStarters": [
       "Artificial intelligence is transforming employment by...",
       "One concern many people have is...",
@@ -344,7 +504,15 @@
     "level": "C1",
     "category": "Business",
     "prompt": "Analyze the challenges companies face when expanding into international markets.",
-    "vocabulary": ["localization", "regulatory", "competitive landscape", "cultural nuance", "market entry", "logistics", "viability"],
+    "vocabulary": [
+      "localization",
+      "regulatory",
+      "competitive landscape",
+      "cultural nuance",
+      "market entry",
+      "logistics",
+      "viability"
+    ],
     "sentenceStarters": [
       "When entering a foreign market, companies often struggle with...",
       "A key challenge that is frequently underestimated is...",
@@ -361,7 +529,15 @@
     "level": "C1",
     "category": "Science",
     "prompt": "Discuss the ethical implications of genetic engineering.",
-    "vocabulary": ["gene editing", "bioethics", "unintended consequence", "regulation", "hereditary", "manipulate", "controversial"],
+    "vocabulary": [
+      "gene editing",
+      "bioethics",
+      "unintended consequence",
+      "regulation",
+      "hereditary",
+      "manipulate",
+      "controversial"
+    ],
     "sentenceStarters": [
       "Genetic engineering raises ethical concerns because...",
       "Proponents argue that it could..., while critics point out...",
@@ -378,7 +554,15 @@
     "level": "C1",
     "category": "Books",
     "prompt": "Evaluate the role literature plays in shaping social attitudes.",
-    "vocabulary": ["discourse", "societal norm", "provoke", "canon", "subversive", "empathy", "zeitgeist"],
+    "vocabulary": [
+      "discourse",
+      "societal norm",
+      "provoke",
+      "canon",
+      "subversive",
+      "empathy",
+      "zeitgeist"
+    ],
     "sentenceStarters": [
       "Literature has historically shaped social attitudes by...",
       "A notable example of this influence is...",
@@ -395,7 +579,15 @@
     "level": "C1",
     "category": "Culture",
     "prompt": "Discuss how globalization affects the preservation of local cultural identity.",
-    "vocabulary": ["homogenization", "hybridity", "erosion", "assimilate", "indigenous", "resilience", "interconnected"],
+    "vocabulary": [
+      "homogenization",
+      "hybridity",
+      "erosion",
+      "assimilate",
+      "indigenous",
+      "resilience",
+      "interconnected"
+    ],
     "sentenceStarters": [
       "Globalization has put pressure on local identity by...",
       "At the same time, some communities have responded by...",
@@ -412,7 +604,15 @@
     "level": "C1",
     "category": "Technology",
     "prompt": "Assess the long-term societal consequences of automation replacing human labor.",
-    "vocabulary": ["displacement", "socioeconomic", "redistribution", "obsolescence", "upskilling", "structural change", "inequality"],
+    "vocabulary": [
+      "displacement",
+      "socioeconomic",
+      "redistribution",
+      "obsolescence",
+      "upskilling",
+      "structural change",
+      "inequality"
+    ],
     "sentenceStarters": [
       "In the long term, automation could lead to...",
       "A less obvious consequence involves...",
@@ -429,7 +629,15 @@
     "level": "C2",
     "category": "Business",
     "prompt": "Critically evaluate whether economic growth should remain the primary measure of a nation's success.",
-    "vocabulary": ["metric", "well-being index", "sustainability", "paradigm", "externality", "prosperity", "trade-off"],
+    "vocabulary": [
+      "metric",
+      "well-being index",
+      "sustainability",
+      "paradigm",
+      "externality",
+      "prosperity",
+      "trade-off"
+    ],
     "sentenceStarters": [
       "The assumption that growth equates to success has been challenged on the grounds that...",
       "A compelling counterargument holds that...",
@@ -446,7 +654,15 @@
     "level": "C2",
     "category": "Science",
     "prompt": "Discuss to what extent scientific progress should be guided by ethical considerations rather than pure innovation.",
-    "vocabulary": ["epistemology", "precautionary principle", "moral hazard", "unfettered", "oversight", "dual-use", "accountability"],
+    "vocabulary": [
+      "epistemology",
+      "precautionary principle",
+      "moral hazard",
+      "unfettered",
+      "oversight",
+      "dual-use",
+      "accountability"
+    ],
     "sentenceStarters": [
       "The tension between innovation and ethics becomes most apparent when...",
       "One could argue that unrestrained scientific pursuit risks...",
@@ -463,7 +679,15 @@
     "level": "C2",
     "category": "Books",
     "prompt": "Argue for or against the idea that literature has lost its power to influence societal change in the digital age.",
-    "vocabulary": ["saturation", "attention economy", "canonical", "ephemeral", "discourse fragmentation", "cultural capital", "resonance"],
+    "vocabulary": [
+      "saturation",
+      "attention economy",
+      "canonical",
+      "ephemeral",
+      "discourse fragmentation",
+      "cultural capital",
+      "resonance"
+    ],
     "sentenceStarters": [
       "It could be contended that literature's influence has waned because...",
       "Conversely, one might argue that literature has simply shifted its mode of impact, as evidenced by...",
@@ -480,7 +704,15 @@
     "level": "C2",
     "category": "Culture",
     "prompt": "Examine the tension between cultural preservation and the forces of globalization in an increasingly interconnected world.",
-    "vocabulary": ["cultural sovereignty", "syncretism", "commodification", "authenticity discourse", "transnational", "vernacular", "hegemony"],
+    "vocabulary": [
+      "cultural sovereignty",
+      "syncretism",
+      "commodification",
+      "authenticity discourse",
+      "transnational",
+      "vernacular",
+      "hegemony"
+    ],
     "sentenceStarters": [
       "The friction between preservation and integration manifests most clearly in...",
       "Some scholars contend that globalization inevitably leads to..., whereas others maintain that...",
@@ -497,7 +729,15 @@
     "level": "C2",
     "category": "Technology",
     "prompt": "Debate whether the pursuit of technological advancement inherently conflicts with the preservation of human autonomy.",
-    "vocabulary": ["algorithmic determinism", "agency", "surveillance capitalism", "dependency", "technological determinism", "emancipatory", "coercive"],
+    "vocabulary": [
+      "algorithmic determinism",
+      "agency",
+      "surveillance capitalism",
+      "dependency",
+      "technological determinism",
+      "emancipatory",
+      "coercive"
+    ],
     "sentenceStarters": [
       "A case can be made that technological systems increasingly erode autonomy by...",
       "Others would counter that technology, properly governed, can enhance human agency through...",
@@ -507,6 +747,4806 @@
       "Do recommendation algorithms undermine genuine free choice?",
       "Can regulation preserve autonomy without stifling technological benefit?",
       "What would meaningful human oversight of powerful technology require?"
+    ]
+  },
+  {
+    "id": 31,
+    "level": "A1",
+    "category": "Daily Life",
+    "prompt": "Describe what you do every evening before going to bed.",
+    "vocabulary": [
+      "evening",
+      "routine",
+      "relax",
+      "prepare",
+      "usually",
+      "before bed"
+    ],
+    "sentenceStarters": [
+      "In the evening, I...",
+      "Before I go to bed, I...",
+      "I usually finish my day by..."
+    ],
+    "guidingQuestions": [
+      "What is the last thing you do before sleeping?",
+      "Do you follow the same routine every night?",
+      "How does your evening routine help you relax?"
+    ]
+  },
+  {
+    "id": 32,
+    "level": "A1",
+    "category": "Daily Life",
+    "prompt": "Talk about the chores you do at home.",
+    "vocabulary": [
+      "chores",
+      "clean",
+      "tidy",
+      "wash dishes",
+      "responsibility",
+      "help"
+    ],
+    "sentenceStarters": [
+      "At home, I usually...",
+      "One chore I do is...",
+      "I help my family by..."
+    ],
+    "guidingQuestions": [
+      "Which chore do you do most often?",
+      "Who else helps with chores at home?",
+      "Which chore do you like least?"
+    ]
+  },
+  {
+    "id": 33,
+    "level": "A1",
+    "category": "Daily Life",
+    "prompt": "Explain how you get ready for school or work each day.",
+    "vocabulary": [
+      "get ready",
+      "shower",
+      "get dressed",
+      "breakfast",
+      "prepare",
+      "leave"
+    ],
+    "sentenceStarters": [
+      "First, I...",
+      "After that, I...",
+      "Finally, before I leave, I..."
+    ],
+    "guidingQuestions": [
+      "What do you do first in the morning?",
+      "How long does it take you to get ready?",
+      "What do you never forget to do?"
+    ]
+  },
+  {
+    "id": 34,
+    "level": "A1",
+    "category": "Daily Life",
+    "prompt": "Compare your weekday routine with your weekend routine.",
+    "vocabulary": [
+      "weekday",
+      "weekend",
+      "different",
+      "similar",
+      "free time",
+      "relax"
+    ],
+    "sentenceStarters": [
+      "On weekdays, I...",
+      "On weekends, however, I...",
+      "The biggest difference is..."
+    ],
+    "guidingQuestions": [
+      "What do you do differently on weekends?",
+      "Which routine do you prefer?",
+      "What stays the same every day?"
+    ]
+  },
+  {
+    "id": 35,
+    "level": "A1",
+    "category": "Daily Life",
+    "prompt": "Talk about a daily habit you would like to change.",
+    "vocabulary": [
+      "habit",
+      "change",
+      "improve",
+      "difficult",
+      "goal",
+      "try"
+    ],
+    "sentenceStarters": [
+      "A habit I would like to change is...",
+      "I want to change it because...",
+      "To change it, I could..."
+    ],
+    "guidingQuestions": [
+      "What habit would you like to improve?",
+      "Why is it difficult to change?",
+      "What small step could help you?"
+    ]
+  },
+  {
+    "id": 36,
+    "level": "A1",
+    "category": "Daily Life",
+    "prompt": "Describe how you spend time with your family every day.",
+    "vocabulary": [
+      "family time",
+      "together",
+      "dinner",
+      "talk",
+      "share",
+      "evening"
+    ],
+    "sentenceStarters": [
+      "Every day, my family and I...",
+      "We usually spend time together by...",
+      "My favorite moment with my family is..."
+    ],
+    "guidingQuestions": [
+      "When do you see your family during the day?",
+      "What do you usually do together?",
+      "Why is this time important to you?"
+    ]
+  },
+  {
+    "id": 37,
+    "level": "A2",
+    "category": "Daily Life",
+    "prompt": "Narrate what happened during an unusual day in your week.",
+    "vocabulary": [
+      "unusual",
+      "happened",
+      "surprised",
+      "different",
+      "suddenly",
+      "event"
+    ],
+    "sentenceStarters": [
+      "Last week, something unusual happened when...",
+      "It started when...",
+      "In the end, I..."
+    ],
+    "guidingQuestions": [
+      "What made that day different from others?",
+      "How did you feel during the day?",
+      "What did you do afterward?"
+    ]
+  },
+  {
+    "id": 38,
+    "level": "A2",
+    "category": "Daily Life",
+    "prompt": "Explain how you plan your day when you are very busy.",
+    "vocabulary": [
+      "plan",
+      "busy",
+      "schedule",
+      "priority",
+      "organize",
+      "manage time"
+    ],
+    "sentenceStarters": [
+      "When I have a busy day, I usually...",
+      "First, I decide which tasks are...",
+      "This helps me because..."
+    ],
+    "guidingQuestions": [
+      "How do you decide what to do first?",
+      "What do you do if you run out of time?",
+      "Does planning help you feel less stressed?"
+    ]
+  },
+  {
+    "id": 39,
+    "level": "A2",
+    "category": "Daily Life",
+    "prompt": "Compare your daily routine now with your routine as a child.",
+    "vocabulary": [
+      "routine",
+      "childhood",
+      "different",
+      "responsibility",
+      "freedom",
+      "compare"
+    ],
+    "sentenceStarters": [
+      "When I was a child, I used to...",
+      "Nowadays, however, I...",
+      "The main difference is..."
+    ],
+    "guidingQuestions": [
+      "What did you do every day as a child?",
+      "What is different about your routine now?",
+      "What do you miss about your childhood routine?"
+    ]
+  },
+  {
+    "id": 40,
+    "level": "A2",
+    "category": "Daily Life",
+    "prompt": "Talk about a new habit you would like to start and why.",
+    "vocabulary": [
+      "habit",
+      "start",
+      "benefit",
+      "motivation",
+      "consistent",
+      "improve"
+    ],
+    "sentenceStarters": [
+      "A new habit I would like to start is...",
+      "I want to start it because...",
+      "It would help me by..."
+    ],
+    "guidingQuestions": [
+      "What new habit interests you?",
+      "Why do you think it would help you?",
+      "What might make it difficult to start?"
+    ]
+  },
+  {
+    "id": 41,
+    "level": "A2",
+    "category": "Daily Life",
+    "prompt": "Recommend a daily habit that helps people stay healthy.",
+    "vocabulary": [
+      "recommend",
+      "healthy",
+      "habit",
+      "benefit",
+      "energy",
+      "well-being"
+    ],
+    "sentenceStarters": [
+      "I would recommend that people...",
+      "This habit is useful because...",
+      "For example, it can help you..."
+    ],
+    "guidingQuestions": [
+      "What habit do you recommend and why?",
+      "How often should someone do it?",
+      "What results might people notice?"
+    ]
+  },
+  {
+    "id": 42,
+    "level": "A2",
+    "category": "Daily Life",
+    "prompt": "Speculate about how your daily routine will change in five years.",
+    "vocabulary": [
+      "speculate",
+      "future",
+      "change",
+      "probably",
+      "imagine",
+      "different"
+    ],
+    "sentenceStarters": [
+      "In five years, my routine will probably...",
+      "I imagine that I will...",
+      "One thing that might change is..."
+    ],
+    "guidingQuestions": [
+      "What do you think will be different?",
+      "What do you think will stay the same?",
+      "What is causing you to think this?"
+    ]
+  },
+  {
+    "id": 43,
+    "level": "A1",
+    "category": "Food",
+    "prompt": "Describe your favorite drink and when you like to have it.",
+    "vocabulary": [
+      "drink",
+      "favorite",
+      "cold",
+      "hot",
+      "refreshing",
+      "enjoy"
+    ],
+    "sentenceStarters": [
+      "My favorite drink is...",
+      "I usually drink it when...",
+      "I like it because..."
+    ],
+    "guidingQuestions": [
+      "What is your favorite drink?",
+      "When do you usually have it?",
+      "Do you prefer it hot or cold?"
+    ]
+  },
+  {
+    "id": 44,
+    "level": "A1",
+    "category": "Food",
+    "prompt": "Talk about a food you don't like and explain why.",
+    "vocabulary": [
+      "dislike",
+      "taste",
+      "texture",
+      "flavor",
+      "avoid",
+      "prefer"
+    ],
+    "sentenceStarters": [
+      "A food I don't like is...",
+      "I don't like it because...",
+      "Instead, I prefer to eat..."
+    ],
+    "guidingQuestions": [
+      "What food do you avoid eating?",
+      "Why don't you like it?",
+      "What do you eat instead?"
+    ]
+  },
+  {
+    "id": 45,
+    "level": "A1",
+    "category": "Food",
+    "prompt": "Explain how to make a simple sandwich or snack.",
+    "vocabulary": [
+      "ingredients",
+      "bread",
+      "cut",
+      "spread",
+      "prepare",
+      "quick"
+    ],
+    "sentenceStarters": [
+      "First, you take...",
+      "Then, you add...",
+      "Finally, you..."
+    ],
+    "guidingQuestions": [
+      "What ingredients do you need?",
+      "How long does it take to make?",
+      "Who taught you how to make it?"
+    ]
+  },
+  {
+    "id": 46,
+    "level": "A1",
+    "category": "Food",
+    "prompt": "Compare food from your country with food from another country.",
+    "vocabulary": [
+      "compare",
+      "spicy",
+      "traditional",
+      "similar",
+      "different",
+      "flavor"
+    ],
+    "sentenceStarters": [
+      "Food in my country is often...",
+      "In contrast, food in... is...",
+      "One similarity is..."
+    ],
+    "guidingQuestions": [
+      "What makes the food in your country special?",
+      "Have you tried food from another country?",
+      "Which food do you prefer?"
+    ]
+  },
+  {
+    "id": 47,
+    "level": "A1",
+    "category": "Food",
+    "prompt": "Talk about what your family usually eats for dinner.",
+    "vocabulary": [
+      "dinner",
+      "family",
+      "cook",
+      "together",
+      "usually",
+      "meal"
+    ],
+    "sentenceStarters": [
+      "For dinner, my family usually...",
+      "We often eat...",
+      "My favorite family dinner is..."
+    ],
+    "guidingQuestions": [
+      "Who cooks dinner in your family?",
+      "Do you eat together every day?",
+      "What is a typical dinner like?"
+    ]
+  },
+  {
+    "id": 48,
+    "level": "A1",
+    "category": "Food",
+    "prompt": "Recommend a snack for someone who is hungry after school.",
+    "vocabulary": [
+      "snack",
+      "quick",
+      "healthy",
+      "energy",
+      "recommend",
+      "easy"
+    ],
+    "sentenceStarters": [
+      "I would recommend eating...",
+      "It is a good snack because...",
+      "You can prepare it by..."
+    ],
+    "guidingQuestions": [
+      "What snack do you recommend?",
+      "Why is it a good choice?",
+      "How quickly can someone prepare it?"
+    ]
+  },
+  {
+    "id": 49,
+    "level": "A2",
+    "category": "Food",
+    "prompt": "Narrate a memory of a special meal you had with your family.",
+    "vocabulary": [
+      "memory",
+      "special",
+      "celebration",
+      "delicious",
+      "gathered",
+      "remember"
+    ],
+    "sentenceStarters": [
+      "I remember a meal when...",
+      "We were celebrating...",
+      "What made it special was..."
+    ],
+    "guidingQuestions": [
+      "What was the occasion?",
+      "Who was there with you?",
+      "Why do you remember this meal so clearly?"
+    ]
+  },
+  {
+    "id": 50,
+    "level": "A2",
+    "category": "Food",
+    "prompt": "Explain the steps to prepare your favorite dish.",
+    "vocabulary": [
+      "steps",
+      "ingredients",
+      "recipe",
+      "mix",
+      "cook",
+      "serve"
+    ],
+    "sentenceStarters": [
+      "To make this dish, first you...",
+      "Next, you need to...",
+      "Finally, you serve it with..."
+    ],
+    "guidingQuestions": [
+      "What ingredients does the dish need?",
+      "How long does it take to cook?",
+      "What makes this dish special to you?"
+    ]
+  },
+  {
+    "id": 51,
+    "level": "A2",
+    "category": "Food",
+    "prompt": "Compare eating at home with eating at a restaurant.",
+    "vocabulary": [
+      "compare",
+      "convenient",
+      "expensive",
+      "homemade",
+      "atmosphere",
+      "choice"
+    ],
+    "sentenceStarters": [
+      "Eating at home is usually...",
+      "On the other hand, eating out is...",
+      "I personally prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What are the advantages of eating at home?",
+      "What do you enjoy about eating out?",
+      "Which do you choose more often?"
+    ]
+  },
+  {
+    "id": 52,
+    "level": "A2",
+    "category": "Food",
+    "prompt": "Recommend a restaurant or dish to a friend visiting your city.",
+    "vocabulary": [
+      "recommend",
+      "local",
+      "specialty",
+      "worth trying",
+      "atmosphere",
+      "delicious"
+    ],
+    "sentenceStarters": [
+      "I would recommend trying...",
+      "It is popular because...",
+      "You should also visit..."
+    ],
+    "guidingQuestions": [
+      "What dish should a visitor try first?",
+      "Why do you recommend it?",
+      "Where can they find it?"
+    ]
+  },
+  {
+    "id": 53,
+    "level": "A2",
+    "category": "Food",
+    "prompt": "Justify why you think fast food is or is not a good choice.",
+    "vocabulary": [
+      "justify",
+      "convenient",
+      "nutrition",
+      "occasionally",
+      "balance",
+      "opinion"
+    ],
+    "sentenceStarters": [
+      "In my opinion, fast food is...",
+      "I think this because...",
+      "However, it depends on..."
+    ],
+    "guidingQuestions": [
+      "How often do you think people should eat fast food?",
+      "What are the benefits and drawbacks?",
+      "What would you suggest instead?"
+    ]
+  },
+  {
+    "id": 54,
+    "level": "A2",
+    "category": "Food",
+    "prompt": "Speculate about what people will eat in the future.",
+    "vocabulary": [
+      "speculate",
+      "future",
+      "sustainable",
+      "technology",
+      "diet",
+      "imagine"
+    ],
+    "sentenceStarters": [
+      "In the future, people might eat...",
+      "This could happen because...",
+      "I imagine that meals will..."
+    ],
+    "guidingQuestions": [
+      "What changes do you predict in how we eat?",
+      "What might influence these changes?",
+      "Would you be interested in trying new kinds of food?"
+    ]
+  },
+  {
+    "id": 55,
+    "level": "A1",
+    "category": "Travel",
+    "prompt": "Talk about a form of transportation you use often.",
+    "vocabulary": [
+      "transportation",
+      "bus",
+      "train",
+      "car",
+      "convenient",
+      "travel"
+    ],
+    "sentenceStarters": [
+      "I often travel by...",
+      "I use it because...",
+      "It usually takes..."
+    ],
+    "guidingQuestions": [
+      "What transportation do you use most?",
+      "Is it fast or slow?",
+      "Do you prefer another way to travel?"
+    ]
+  },
+  {
+    "id": 56,
+    "level": "A1",
+    "category": "Travel",
+    "prompt": "Describe your favorite season for traveling and why.",
+    "vocabulary": [
+      "season",
+      "weather",
+      "warm",
+      "cold",
+      "prefer",
+      "enjoy"
+    ],
+    "sentenceStarters": [
+      "My favorite season for traveling is...",
+      "I like it because the weather is...",
+      "During this season, I usually..."
+    ],
+    "guidingQuestions": [
+      "What season do you enjoy traveling in?",
+      "What is the weather like then?",
+      "Where do you usually go?"
+    ]
+  },
+  {
+    "id": 57,
+    "level": "A1",
+    "category": "Travel",
+    "prompt": "Explain what you usually pack for a short trip.",
+    "vocabulary": [
+      "pack",
+      "suitcase",
+      "clothes",
+      "essential",
+      "bring",
+      "prepare"
+    ],
+    "sentenceStarters": [
+      "Before a trip, I usually pack...",
+      "I always bring...",
+      "I never forget to pack..."
+    ],
+    "guidingQuestions": [
+      "What do you always bring with you?",
+      "What do you sometimes forget?",
+      "How do you decide what to pack?"
+    ]
+  },
+  {
+    "id": 58,
+    "level": "A1",
+    "category": "Travel",
+    "prompt": "Compare traveling by car with traveling by plane.",
+    "vocabulary": [
+      "compare",
+      "fast",
+      "comfortable",
+      "distance",
+      "convenient",
+      "expensive"
+    ],
+    "sentenceStarters": [
+      "Traveling by car is usually...",
+      "Traveling by plane, on the other hand, is...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "Which is faster, a car or a plane?",
+      "Which is more comfortable for you?",
+      "When do you choose each option?"
+    ]
+  },
+  {
+    "id": 59,
+    "level": "A1",
+    "category": "Travel",
+    "prompt": "Talk about a place near your home that you enjoy visiting.",
+    "vocabulary": [
+      "nearby",
+      "visit",
+      "enjoy",
+      "peaceful",
+      "often",
+      "favorite"
+    ],
+    "sentenceStarters": [
+      "Near my home, there is...",
+      "I like to visit it because...",
+      "I usually go there when..."
+    ],
+    "guidingQuestions": [
+      "What place near your home do you like?",
+      "How often do you go there?",
+      "What do you do there?"
+    ]
+  },
+  {
+    "id": 60,
+    "level": "A1",
+    "category": "Travel",
+    "prompt": "Recommend a place in your city for a visitor to see.",
+    "vocabulary": [
+      "recommend",
+      "visitor",
+      "worth seeing",
+      "famous",
+      "beautiful",
+      "must-see"
+    ],
+    "sentenceStarters": [
+      "I would recommend visiting...",
+      "It is special because...",
+      "Visitors usually enjoy..."
+    ],
+    "guidingQuestions": [
+      "What place would you recommend first?",
+      "Why is it worth visiting?",
+      "What can visitors do there?"
+    ]
+  },
+  {
+    "id": 61,
+    "level": "A2",
+    "category": "Travel",
+    "prompt": "Narrate a trip you took that you remember well.",
+    "vocabulary": [
+      "narrate",
+      "journey",
+      "memorable",
+      "adventure",
+      "arrived",
+      "experience"
+    ],
+    "sentenceStarters": [
+      "A trip I remember well was to...",
+      "During the trip, we...",
+      "The most memorable part was..."
+    ],
+    "guidingQuestions": [
+      "Where did you go?",
+      "What made the trip memorable?",
+      "Would you like to go back?"
+    ]
+  },
+  {
+    "id": 62,
+    "level": "A2",
+    "category": "Travel",
+    "prompt": "Explain how you plan a trip before you leave home.",
+    "vocabulary": [
+      "plan",
+      "research",
+      "book",
+      "itinerary",
+      "prepare",
+      "budget"
+    ],
+    "sentenceStarters": [
+      "Before I travel, I usually...",
+      "First, I research...",
+      "Then, I make sure to..."
+    ],
+    "guidingQuestions": [
+      "What is the first thing you plan?",
+      "How do you decide where to stay?",
+      "Do you plan every detail or stay flexible?"
+    ]
+  },
+  {
+    "id": 63,
+    "level": "A2",
+    "category": "Travel",
+    "prompt": "Compare traveling alone with traveling with other people.",
+    "vocabulary": [
+      "compare",
+      "independence",
+      "company",
+      "flexible",
+      "share",
+      "experience"
+    ],
+    "sentenceStarters": [
+      "Traveling alone allows you to...",
+      "Traveling with others, however, means...",
+      "I personally prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What are the benefits of traveling alone?",
+      "What are the benefits of traveling with others?",
+      "Which do you prefer and why?"
+    ]
+  },
+  {
+    "id": 64,
+    "level": "A2",
+    "category": "Travel",
+    "prompt": "Recommend an activity for tourists visiting your country.",
+    "vocabulary": [
+      "recommend",
+      "tourist",
+      "activity",
+      "culture",
+      "experience",
+      "worthwhile"
+    ],
+    "sentenceStarters": [
+      "I would recommend that tourists...",
+      "This activity is popular because...",
+      "It gives visitors a chance to..."
+    ],
+    "guidingQuestions": [
+      "What activity would you suggest?",
+      "Why is it a good experience for tourists?",
+      "When is the best time to do it?"
+    ]
+  },
+  {
+    "id": 65,
+    "level": "A2",
+    "category": "Travel",
+    "prompt": "Speculate about a country you would like to visit one day.",
+    "vocabulary": [
+      "speculate",
+      "imagine",
+      "curious",
+      "culture",
+      "explore",
+      "someday"
+    ],
+    "sentenceStarters": [
+      "A country I would like to visit is...",
+      "I imagine that it will be...",
+      "If I go there, I will probably..."
+    ],
+    "guidingQuestions": [
+      "Why does this country interest you?",
+      "What would you like to see or do there?",
+      "What is stopping you from going now?"
+    ]
+  },
+  {
+    "id": 66,
+    "level": "A2",
+    "category": "Travel",
+    "prompt": "Retell a story about something that happened during a journey.",
+    "vocabulary": [
+      "retell",
+      "journey",
+      "unexpected",
+      "happened",
+      "surprised",
+      "adventure"
+    ],
+    "sentenceStarters": [
+      "During one journey, something happened when...",
+      "At first, I felt...",
+      "In the end, everything..."
+    ],
+    "guidingQuestions": [
+      "What happened during the journey?",
+      "How did you react at the time?",
+      "What did you learn from the experience?"
+    ]
+  },
+  {
+    "id": 67,
+    "level": "A1",
+    "category": "Technology",
+    "prompt": "Talk about your favorite app and what it does.",
+    "vocabulary": [
+      "app",
+      "favorite",
+      "useful",
+      "install",
+      "screen",
+      "function"
+    ],
+    "sentenceStarters": [
+      "My favorite app is...",
+      "I use it to...",
+      "I like it because..."
+    ],
+    "guidingQuestions": [
+      "What app do you use most?",
+      "What does it help you do?",
+      "How often do you use it?"
+    ]
+  },
+  {
+    "id": 68,
+    "level": "A1",
+    "category": "Technology",
+    "prompt": "Explain how you use the internet during the day.",
+    "vocabulary": [
+      "internet",
+      "browse",
+      "search",
+      "connect",
+      "online",
+      "daily"
+    ],
+    "sentenceStarters": [
+      "I usually use the internet to...",
+      "In the morning, I...",
+      "Later in the day, I..."
+    ],
+    "guidingQuestions": [
+      "What do you use the internet for most?",
+      "How many hours a day do you go online?",
+      "What would you do without the internet?"
+    ]
+  },
+  {
+    "id": 69,
+    "level": "A1",
+    "category": "Technology",
+    "prompt": "Compare using a phone with using a computer.",
+    "vocabulary": [
+      "compare",
+      "screen",
+      "portable",
+      "keyboard",
+      "convenient",
+      "typing"
+    ],
+    "sentenceStarters": [
+      "Using a phone is usually...",
+      "Using a computer, on the other hand, is...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "Which do you use more often?",
+      "What is easier to do on a computer?",
+      "What is easier to do on a phone?"
+    ]
+  },
+  {
+    "id": 70,
+    "level": "A1",
+    "category": "Technology",
+    "prompt": "Talk about a technology that helps you study or work.",
+    "vocabulary": [
+      "technology",
+      "helpful",
+      "tool",
+      "device",
+      "improve",
+      "task"
+    ],
+    "sentenceStarters": [
+      "A technology that helps me is...",
+      "I use it to...",
+      "Without it, it would be difficult to..."
+    ],
+    "guidingQuestions": [
+      "What technology helps you the most?",
+      "How does it make your work easier?",
+      "Could you work without it?"
+    ]
+  },
+  {
+    "id": 71,
+    "level": "A1",
+    "category": "Technology",
+    "prompt": "Describe how you communicate with friends using technology.",
+    "vocabulary": [
+      "communicate",
+      "message",
+      "call",
+      "video chat",
+      "connect",
+      "share"
+    ],
+    "sentenceStarters": [
+      "I usually contact my friends by...",
+      "We often talk through...",
+      "I like this because..."
+    ],
+    "guidingQuestions": [
+      "How do you usually message your friends?",
+      "Do you prefer calling or texting?",
+      "How has this changed how you talk to friends?"
+    ]
+  },
+  {
+    "id": 72,
+    "level": "A1",
+    "category": "Technology",
+    "prompt": "Recommend an app to someone who wants to learn something new.",
+    "vocabulary": [
+      "recommend",
+      "learn",
+      "app",
+      "useful",
+      "practice",
+      "improve"
+    ],
+    "sentenceStarters": [
+      "I would recommend the app...",
+      "It helps people learn by...",
+      "You can use it to..."
+    ],
+    "guidingQuestions": [
+      "What app do you recommend?",
+      "How does it help someone learn?",
+      "How much time should they spend on it?"
+    ]
+  },
+  {
+    "id": 73,
+    "level": "A2",
+    "category": "Technology",
+    "prompt": "Narrate a time when technology helped you solve a problem.",
+    "vocabulary": [
+      "solve",
+      "problem",
+      "helped",
+      "situation",
+      "search",
+      "solution"
+    ],
+    "sentenceStarters": [
+      "Once, I had a problem when...",
+      "Technology helped me by...",
+      "In the end, I..."
+    ],
+    "guidingQuestions": [
+      "What was the problem?",
+      "What technology did you use to solve it?",
+      "How did you feel once it was solved?"
+    ]
+  },
+  {
+    "id": 74,
+    "level": "A2",
+    "category": "Technology",
+    "prompt": "Explain how technology has changed the way you learn.",
+    "vocabulary": [
+      "technology",
+      "learn",
+      "changed",
+      "access",
+      "online",
+      "resources"
+    ],
+    "sentenceStarters": [
+      "Technology has changed my learning by...",
+      "For example, now I can...",
+      "This is different from before because..."
+    ],
+    "guidingQuestions": [
+      "What tools do you use to learn today?",
+      "How is this different from learning in the past?",
+      "What are the benefits of this change?"
+    ]
+  },
+  {
+    "id": 75,
+    "level": "A2",
+    "category": "Technology",
+    "prompt": "Compare life with and without smartphones.",
+    "vocabulary": [
+      "compare",
+      "smartphone",
+      "connected",
+      "distraction",
+      "convenient",
+      "dependent"
+    ],
+    "sentenceStarters": [
+      "Life with a smartphone is...",
+      "Life without one would be...",
+      "The biggest difference would be..."
+    ],
+    "guidingQuestions": [
+      "How does your smartphone help you daily?",
+      "What would be difficult without it?",
+      "Could you live a week without one?"
+    ]
+  },
+  {
+    "id": 76,
+    "level": "A2",
+    "category": "Technology",
+    "prompt": "Justify whether you think children should use tablets.",
+    "vocabulary": [
+      "justify",
+      "children",
+      "education",
+      "screen time",
+      "balance",
+      "opinion"
+    ],
+    "sentenceStarters": [
+      "In my opinion, children should...",
+      "I think this because...",
+      "However, it is important that..."
+    ],
+    "guidingQuestions": [
+      "At what age should children start using tablets?",
+      "What are the benefits for children?",
+      "What are the possible risks?"
+    ]
+  },
+  {
+    "id": 77,
+    "level": "A2",
+    "category": "Technology",
+    "prompt": "Speculate about a new technology you would like to have.",
+    "vocabulary": [
+      "speculate",
+      "invention",
+      "imagine",
+      "future",
+      "convenient",
+      "possibility"
+    ],
+    "sentenceStarters": [
+      "A technology I would like to have is...",
+      "It would help me by...",
+      "I imagine it would work by..."
+    ],
+    "guidingQuestions": [
+      "What technology do you wish existed?",
+      "How would it change your daily life?",
+      "Do you think it will exist someday?"
+    ]
+  },
+  {
+    "id": 78,
+    "level": "A2",
+    "category": "Technology",
+    "prompt": "Persuade a friend to try a useful app you like.",
+    "vocabulary": [
+      "persuade",
+      "convince",
+      "benefit",
+      "recommend",
+      "try",
+      "useful"
+    ],
+    "sentenceStarters": [
+      "You should really try this app because...",
+      "It is useful for...",
+      "I am sure you will like it since..."
+    ],
+    "guidingQuestions": [
+      "What app are you persuading your friend to try?",
+      "What benefits would convince them?",
+      "How would you respond if they said no?"
+    ]
+  },
+  {
+    "id": 79,
+    "level": "A1",
+    "category": "Health",
+    "prompt": "Talk about what you do to stay healthy.",
+    "vocabulary": [
+      "healthy",
+      "exercise",
+      "sleep",
+      "diet",
+      "habit",
+      "energy"
+    ],
+    "sentenceStarters": [
+      "To stay healthy, I usually...",
+      "I try to...",
+      "This helps me feel..."
+    ],
+    "guidingQuestions": [
+      "What do you do to stay healthy?",
+      "How often do you do this?",
+      "How does it make you feel?"
+    ]
+  },
+  {
+    "id": 80,
+    "level": "A1",
+    "category": "Health",
+    "prompt": "Describe your favorite way to relax after a long day.",
+    "vocabulary": [
+      "relax",
+      "rest",
+      "calm",
+      "unwind",
+      "enjoy",
+      "peaceful"
+    ],
+    "sentenceStarters": [
+      "After a long day, I like to...",
+      "This helps me because...",
+      "I usually do this in the..."
+    ],
+    "guidingQuestions": [
+      "What do you do to relax?",
+      "Where do you usually do it?",
+      "Why does it help you feel better?"
+    ]
+  },
+  {
+    "id": 81,
+    "level": "A1",
+    "category": "Health",
+    "prompt": "Explain what you do when you have a headache or feel tired.",
+    "vocabulary": [
+      "headache",
+      "tired",
+      "rest",
+      "water",
+      "sleep",
+      "medicine"
+    ],
+    "sentenceStarters": [
+      "When I have a headache, I usually...",
+      "If I feel tired, I...",
+      "This helps me because..."
+    ],
+    "guidingQuestions": [
+      "What do you do when you feel unwell?",
+      "Does it usually help?",
+      "When do you decide to see a doctor?"
+    ]
+  },
+  {
+    "id": 82,
+    "level": "A1",
+    "category": "Health",
+    "prompt": "Compare eating healthy food with eating junk food.",
+    "vocabulary": [
+      "compare",
+      "healthy",
+      "junk food",
+      "energy",
+      "nutritious",
+      "balance"
+    ],
+    "sentenceStarters": [
+      "Eating healthy food usually makes you feel...",
+      "Eating junk food, on the other hand...",
+      "I try to balance this by..."
+    ],
+    "guidingQuestions": [
+      "What is the difference between the two?",
+      "How often do you eat each type?",
+      "Which is easier to find where you live?"
+    ]
+  },
+  {
+    "id": 83,
+    "level": "A1",
+    "category": "Health",
+    "prompt": "Talk about a sport or exercise you enjoy.",
+    "vocabulary": [
+      "sport",
+      "exercise",
+      "enjoy",
+      "team",
+      "fit",
+      "practice"
+    ],
+    "sentenceStarters": [
+      "A sport I enjoy is...",
+      "I like it because...",
+      "I usually practice it..."
+    ],
+    "guidingQuestions": [
+      "What sport or exercise do you enjoy?",
+      "How often do you do it?",
+      "Who do you usually do it with?"
+    ]
+  },
+  {
+    "id": 84,
+    "level": "A1",
+    "category": "Health",
+    "prompt": "Recommend a healthy habit to a friend who feels stressed.",
+    "vocabulary": [
+      "recommend",
+      "stress",
+      "healthy",
+      "calm",
+      "habit",
+      "helpful"
+    ],
+    "sentenceStarters": [
+      "I would recommend that they...",
+      "This can help because...",
+      "They could try it by..."
+    ],
+    "guidingQuestions": [
+      "What habit would you recommend?",
+      "How does it reduce stress?",
+      "How often should they practice it?"
+    ]
+  },
+  {
+    "id": 85,
+    "level": "A2",
+    "category": "Health",
+    "prompt": "Narrate a time when you felt very tired and what you did about it.",
+    "vocabulary": [
+      "narrate",
+      "exhausted",
+      "energy",
+      "rest",
+      "recover",
+      "situation"
+    ],
+    "sentenceStarters": [
+      "I remember feeling very tired when...",
+      "At that moment, I decided to...",
+      "Afterward, I felt..."
+    ],
+    "guidingQuestions": [
+      "Why were you so tired?",
+      "What did you do to feel better?",
+      "What did you learn from this experience?"
+    ]
+  },
+  {
+    "id": 86,
+    "level": "A2",
+    "category": "Health",
+    "prompt": "Explain how you take care of your body and mind.",
+    "vocabulary": [
+      "take care",
+      "physical",
+      "mental",
+      "balance",
+      "well-being",
+      "habit"
+    ],
+    "sentenceStarters": [
+      "To take care of my body, I...",
+      "To take care of my mind, I...",
+      "Both are important because..."
+    ],
+    "guidingQuestions": [
+      "What do you do for your physical health?",
+      "What do you do for your mental health?",
+      "How are the two connected?"
+    ]
+  },
+  {
+    "id": 87,
+    "level": "A2",
+    "category": "Health",
+    "prompt": "Compare your sleep habits now with your sleep habits in the past.",
+    "vocabulary": [
+      "compare",
+      "sleep",
+      "habit",
+      "routine",
+      "changed",
+      "rest"
+    ],
+    "sentenceStarters": [
+      "In the past, I used to sleep...",
+      "Nowadays, however, I...",
+      "This change happened because..."
+    ],
+    "guidingQuestions": [
+      "How have your sleep habits changed?",
+      "What caused this change?",
+      "How does it affect how you feel?"
+    ]
+  },
+  {
+    "id": 88,
+    "level": "A2",
+    "category": "Health",
+    "prompt": "Justify why regular exercise is important for young people.",
+    "vocabulary": [
+      "justify",
+      "exercise",
+      "benefit",
+      "physical",
+      "mental",
+      "opinion"
+    ],
+    "sentenceStarters": [
+      "I believe exercise is important because...",
+      "For example, it helps young people...",
+      "Without regular exercise..."
+    ],
+    "guidingQuestions": [
+      "What benefits does exercise provide?",
+      "How much exercise do you think is enough?",
+      "What makes it difficult for some people to exercise?"
+    ]
+  },
+  {
+    "id": 89,
+    "level": "A2",
+    "category": "Health",
+    "prompt": "Speculate about how technology might affect people's health in the future.",
+    "vocabulary": [
+      "speculate",
+      "technology",
+      "future",
+      "impact",
+      "positive",
+      "negative"
+    ],
+    "sentenceStarters": [
+      "In the future, technology might affect health by...",
+      "On one hand, it could...",
+      "On the other hand, it might..."
+    ],
+    "guidingQuestions": [
+      "What positive effects do you predict?",
+      "What negative effects worry you?",
+      "How can people prepare for these changes?"
+    ]
+  },
+  {
+    "id": 90,
+    "level": "A2",
+    "category": "Health",
+    "prompt": "Recommend three simple habits for a healthier lifestyle.",
+    "vocabulary": [
+      "recommend",
+      "lifestyle",
+      "habit",
+      "simple",
+      "balance",
+      "improve"
+    ],
+    "sentenceStarters": [
+      "The first habit I recommend is...",
+      "Second, I suggest...",
+      "Finally, it also helps to..."
+    ],
+    "guidingQuestions": [
+      "What is the easiest habit to start with?",
+      "Why did you choose these three habits?",
+      "How quickly would someone notice results?"
+    ]
+  },
+  {
+    "id": 91,
+    "level": "A1",
+    "category": "Books",
+    "prompt": "Talk about a book or story you read as a child.",
+    "vocabulary": [
+      "story",
+      "childhood",
+      "read",
+      "character",
+      "remember",
+      "favorite"
+    ],
+    "sentenceStarters": [
+      "When I was a child, I read...",
+      "I remember it because...",
+      "My favorite part was..."
+    ],
+    "guidingQuestions": [
+      "What story do you remember from childhood?",
+      "Who read it to you or did you read it alone?",
+      "Why do you still remember it?"
+    ]
+  },
+  {
+    "id": 92,
+    "level": "A1",
+    "category": "Books",
+    "prompt": "Describe your favorite type of story.",
+    "vocabulary": [
+      "type",
+      "adventure",
+      "mystery",
+      "fantasy",
+      "character",
+      "enjoy"
+    ],
+    "sentenceStarters": [
+      "My favorite type of story is...",
+      "I enjoy it because...",
+      "A good example is..."
+    ],
+    "guidingQuestions": [
+      "What type of story do you enjoy most?",
+      "What do you like about this type?",
+      "Can you name an example?"
+    ]
+  },
+  {
+    "id": 93,
+    "level": "A1",
+    "category": "Books",
+    "prompt": "Explain why some people enjoy reading books.",
+    "vocabulary": [
+      "enjoy",
+      "imagination",
+      "relax",
+      "learn",
+      "escape",
+      "reason"
+    ],
+    "sentenceStarters": [
+      "Some people enjoy reading because...",
+      "For example, it helps them...",
+      "Reading can also..."
+    ],
+    "guidingQuestions": [
+      "Why do you think people enjoy reading?",
+      "What can someone learn from books?",
+      "How does reading make people feel?"
+    ]
+  },
+  {
+    "id": 94,
+    "level": "A1",
+    "category": "Books",
+    "prompt": "Compare reading a book with watching a film.",
+    "vocabulary": [
+      "compare",
+      "imagination",
+      "detail",
+      "visual",
+      "story",
+      "prefer"
+    ],
+    "sentenceStarters": [
+      "Reading a book allows you to...",
+      "Watching a film, however, shows you...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What are the advantages of reading a book?",
+      "What are the advantages of watching a film?",
+      "Which do you usually choose?"
+    ]
+  },
+  {
+    "id": 95,
+    "level": "A1",
+    "category": "Books",
+    "prompt": "Recommend a book to a friend who likes adventure stories.",
+    "vocabulary": [
+      "recommend",
+      "adventure",
+      "exciting",
+      "characters",
+      "plot",
+      "enjoy"
+    ],
+    "sentenceStarters": [
+      "I would recommend the book...",
+      "It is exciting because...",
+      "Your friend will enjoy..."
+    ],
+    "guidingQuestions": [
+      "What book would you recommend?",
+      "Why is it a good choice for adventure lovers?",
+      "What happens in the story, briefly?"
+    ]
+  },
+  {
+    "id": 96,
+    "level": "A2",
+    "category": "Books",
+    "prompt": "Narrate the story of a book you recently read.",
+    "vocabulary": [
+      "narrate",
+      "plot",
+      "character",
+      "setting",
+      "recently",
+      "story"
+    ],
+    "sentenceStarters": [
+      "The book I recently read is about...",
+      "It begins when...",
+      "By the end, ..."
+    ],
+    "guidingQuestions": [
+      "What is the book about?",
+      "Who is the main character?",
+      "What happens at the end?"
+    ]
+  },
+  {
+    "id": 97,
+    "level": "A2",
+    "category": "Books",
+    "prompt": "Explain what makes a book interesting to you.",
+    "vocabulary": [
+      "interesting",
+      "engaging",
+      "plot",
+      "character",
+      "style",
+      "curious"
+    ],
+    "sentenceStarters": [
+      "A book is interesting to me when...",
+      "For example, I enjoy books that...",
+      "This keeps me curious because..."
+    ],
+    "guidingQuestions": [
+      "What elements make a book interesting for you?",
+      "Can you give an example of a book like this?",
+      "What makes you stop reading a book?"
+    ]
+  },
+  {
+    "id": 98,
+    "level": "A2",
+    "category": "Books",
+    "prompt": "Compare a book you liked with one you did not enjoy.",
+    "vocabulary": [
+      "compare",
+      "enjoyed",
+      "boring",
+      "plot",
+      "character",
+      "reason"
+    ],
+    "sentenceStarters": [
+      "A book I really enjoyed was...",
+      "In contrast, a book I didn't like was...",
+      "The main difference was..."
+    ],
+    "guidingQuestions": [
+      "Why did you enjoy the first book?",
+      "Why didn't you enjoy the second one?",
+      "What could have made it better?"
+    ]
+  },
+  {
+    "id": 99,
+    "level": "A2",
+    "category": "Books",
+    "prompt": "Summarize the plot of your favorite book in a few sentences.",
+    "vocabulary": [
+      "summarize",
+      "plot",
+      "main character",
+      "conflict",
+      "ending",
+      "briefly"
+    ],
+    "sentenceStarters": [
+      "The story is about...",
+      "The main problem happens when...",
+      "In the end, ..."
+    ],
+    "guidingQuestions": [
+      "Who is the main character?",
+      "What is the main problem in the story?",
+      "How does it end?"
+    ]
+  },
+  {
+    "id": 100,
+    "level": "A2",
+    "category": "Books",
+    "prompt": "Justify why reading is a useful habit for students.",
+    "vocabulary": [
+      "justify",
+      "vocabulary",
+      "knowledge",
+      "imagination",
+      "benefit",
+      "habit"
+    ],
+    "sentenceStarters": [
+      "I think reading is useful for students because...",
+      "For example, it helps them...",
+      "This is important because..."
+    ],
+    "guidingQuestions": [
+      "How does reading help students in school?",
+      "What skills can reading improve?",
+      "How often should students read?"
+    ]
+  },
+  {
+    "id": 101,
+    "level": "A1",
+    "category": "Movies",
+    "prompt": "Talk about a cartoon or movie you enjoyed as a child.",
+    "vocabulary": [
+      "cartoon",
+      "childhood",
+      "enjoyed",
+      "character",
+      "remember",
+      "favorite"
+    ],
+    "sentenceStarters": [
+      "When I was a child, I loved watching...",
+      "I liked it because...",
+      "My favorite character was..."
+    ],
+    "guidingQuestions": [
+      "What cartoon or movie did you love as a child?",
+      "Why did you like it?",
+      "Do you still enjoy it today?"
+    ]
+  },
+  {
+    "id": 102,
+    "level": "A1",
+    "category": "Movies",
+    "prompt": "Describe your favorite type of movie.",
+    "vocabulary": [
+      "type",
+      "comedy",
+      "action",
+      "romance",
+      "genre",
+      "enjoy"
+    ],
+    "sentenceStarters": [
+      "My favorite type of movie is...",
+      "I enjoy it because...",
+      "A good example is..."
+    ],
+    "guidingQuestions": [
+      "What type of movie do you like most?",
+      "What makes this type enjoyable?",
+      "Can you name a movie you love?"
+    ]
+  },
+  {
+    "id": 103,
+    "level": "A1",
+    "category": "Movies",
+    "prompt": "Explain why you like watching movies with your family or friends.",
+    "vocabulary": [
+      "together",
+      "enjoy",
+      "share",
+      "laugh",
+      "comfortable",
+      "bond"
+    ],
+    "sentenceStarters": [
+      "I like watching movies with my family because...",
+      "We usually...",
+      "It makes me feel..."
+    ],
+    "guidingQuestions": [
+      "Who do you usually watch movies with?",
+      "What do you enjoy about watching together?",
+      "What kind of movie do you choose together?"
+    ]
+  },
+  {
+    "id": 104,
+    "level": "A1",
+    "category": "Movies",
+    "prompt": "Compare watching a movie at home with watching one at the cinema.",
+    "vocabulary": [
+      "compare",
+      "cinema",
+      "screen",
+      "comfortable",
+      "experience",
+      "prefer"
+    ],
+    "sentenceStarters": [
+      "Watching a movie at home is usually...",
+      "Watching one at the cinema, however, is...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What is different about watching at the cinema?",
+      "What is convenient about watching at home?",
+      "Which do you prefer?"
+    ]
+  },
+  {
+    "id": 105,
+    "level": "A1",
+    "category": "Movies",
+    "prompt": "Recommend a movie to someone who likes funny stories.",
+    "vocabulary": [
+      "recommend",
+      "funny",
+      "comedy",
+      "enjoyable",
+      "laugh",
+      "entertaining"
+    ],
+    "sentenceStarters": [
+      "I would recommend the movie...",
+      "It is funny because...",
+      "You will laugh when..."
+    ],
+    "guidingQuestions": [
+      "What movie would you recommend?",
+      "Why is it a good choice for someone who likes comedy?",
+      "What is your favorite funny moment in it?"
+    ]
+  },
+  {
+    "id": 106,
+    "level": "A2",
+    "category": "Movies",
+    "prompt": "Narrate the story of a movie that made you feel a strong emotion.",
+    "vocabulary": [
+      "narrate",
+      "emotion",
+      "moved",
+      "touching",
+      "scene",
+      "feeling"
+    ],
+    "sentenceStarters": [
+      "A movie that made me feel a strong emotion was...",
+      "It is about...",
+      "The scene that affected me most was..."
+    ],
+    "guidingQuestions": [
+      "What is the movie about?",
+      "What emotion did it make you feel?",
+      "Why did that scene affect you so much?"
+    ]
+  },
+  {
+    "id": 107,
+    "level": "A2",
+    "category": "Movies",
+    "prompt": "Explain what makes an actor or actress talented.",
+    "vocabulary": [
+      "talented",
+      "performance",
+      "convincing",
+      "emotion",
+      "skill",
+      "role"
+    ],
+    "sentenceStarters": [
+      "I think an actor is talented when...",
+      "For example, they are able to...",
+      "A talented performance usually..."
+    ],
+    "guidingQuestions": [
+      "What makes a performance convincing?",
+      "Can you think of an example of a talented actor?",
+      "What is difficult about acting well?"
+    ]
+  },
+  {
+    "id": 108,
+    "level": "A2",
+    "category": "Movies",
+    "prompt": "Compare two movies from the same genre that you have seen.",
+    "vocabulary": [
+      "compare",
+      "genre",
+      "plot",
+      "similar",
+      "different",
+      "prefer"
+    ],
+    "sentenceStarters": [
+      "Both movies are... but...",
+      "One difference between them is...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What genre are these two movies?",
+      "What do they have in common?",
+      "Which one did you enjoy more and why?"
+    ]
+  },
+  {
+    "id": 109,
+    "level": "A2",
+    "category": "Movies",
+    "prompt": "Summarize a movie you watched recently for someone who hasn't seen it.",
+    "vocabulary": [
+      "summarize",
+      "plot",
+      "main character",
+      "setting",
+      "without spoilers",
+      "briefly"
+    ],
+    "sentenceStarters": [
+      "The movie is about...",
+      "The main character has to...",
+      "Without giving too much away, ..."
+    ],
+    "guidingQuestions": [
+      "What is the movie about?",
+      "Who is the main character?",
+      "Would you recommend it? Why?"
+    ]
+  },
+  {
+    "id": 110,
+    "level": "A2",
+    "category": "Movies",
+    "prompt": "Retell your favorite scene from a movie you love.",
+    "vocabulary": [
+      "retell",
+      "scene",
+      "moment",
+      "exciting",
+      "memorable",
+      "detail"
+    ],
+    "sentenceStarters": [
+      "My favorite scene happens when...",
+      "At that moment, ...",
+      "It is my favorite because..."
+    ],
+    "guidingQuestions": [
+      "What happens in this scene?",
+      "Why is it your favorite?",
+      "How did it make you feel the first time you watched it?"
+    ]
+  },
+  {
+    "id": 111,
+    "level": "A1",
+    "category": "Science",
+    "prompt": "Talk about your favorite animal and why you like it.",
+    "vocabulary": [
+      "animal",
+      "favorite",
+      "habitat",
+      "interesting",
+      "characteristics",
+      "like"
+    ],
+    "sentenceStarters": [
+      "My favorite animal is...",
+      "I like it because...",
+      "It lives in..."
+    ],
+    "guidingQuestions": [
+      "What is your favorite animal?",
+      "Where does it live?",
+      "What makes it special to you?"
+    ]
+  },
+  {
+    "id": 112,
+    "level": "A1",
+    "category": "Science",
+    "prompt": "Describe something in nature that you find interesting.",
+    "vocabulary": [
+      "nature",
+      "interesting",
+      "plant",
+      "sky",
+      "observe",
+      "beautiful"
+    ],
+    "sentenceStarters": [
+      "Something in nature I find interesting is...",
+      "I find it interesting because...",
+      "I like to look at it when..."
+    ],
+    "guidingQuestions": [
+      "What do you find interesting in nature?",
+      "When do you usually notice it?",
+      "Why does it interest you?"
+    ]
+  },
+  {
+    "id": 113,
+    "level": "A1",
+    "category": "Science",
+    "prompt": "Explain why it is important to keep water clean.",
+    "vocabulary": [
+      "clean",
+      "water",
+      "important",
+      "pollution",
+      "health",
+      "protect"
+    ],
+    "sentenceStarters": [
+      "It is important to keep water clean because...",
+      "If water is dirty, ...",
+      "We can help by..."
+    ],
+    "guidingQuestions": [
+      "Why is clean water important?",
+      "What happens if water becomes polluted?",
+      "What can people do to help?"
+    ]
+  },
+  {
+    "id": 114,
+    "level": "A1",
+    "category": "Science",
+    "prompt": "Compare day and night.",
+    "vocabulary": [
+      "compare",
+      "daytime",
+      "nighttime",
+      "light",
+      "dark",
+      "activities"
+    ],
+    "sentenceStarters": [
+      "During the day, people usually...",
+      "At night, however, people usually...",
+      "One difference is..."
+    ],
+    "guidingQuestions": [
+      "What do you usually do during the day?",
+      "What do you usually do at night?",
+      "Which do you prefer, day or night?"
+    ]
+  },
+  {
+    "id": 115,
+    "level": "A1",
+    "category": "Science",
+    "prompt": "Talk about a simple experiment you did at school.",
+    "vocabulary": [
+      "experiment",
+      "school",
+      "observe",
+      "result",
+      "science",
+      "curious"
+    ],
+    "sentenceStarters": [
+      "At school, we once did an experiment about...",
+      "First, we...",
+      "The result was..."
+    ],
+    "guidingQuestions": [
+      "What was the experiment about?",
+      "What did you learn from it?",
+      "Did the result surprise you?"
+    ]
+  },
+  {
+    "id": 116,
+    "level": "A2",
+    "category": "Science",
+    "prompt": "Narrate an experience you had learning about science at school.",
+    "vocabulary": [
+      "narrate",
+      "science",
+      "class",
+      "discovery",
+      "curious",
+      "learned"
+    ],
+    "sentenceStarters": [
+      "I remember a science class when...",
+      "We were learning about...",
+      "What surprised me most was..."
+    ],
+    "guidingQuestions": [
+      "What topic were you learning about?",
+      "What made this experience memorable?",
+      "What did you learn from it?"
+    ]
+  },
+  {
+    "id": 117,
+    "level": "A2",
+    "category": "Science",
+    "prompt": "Explain how something in nature works, like rain or the seasons.",
+    "vocabulary": [
+      "explain",
+      "process",
+      "nature",
+      "cause",
+      "weather",
+      "cycle"
+    ],
+    "sentenceStarters": [
+      "This happens because...",
+      "First, ..., then...",
+      "As a result, ..."
+    ],
+    "guidingQuestions": [
+      "What natural process are you explaining?",
+      "Why does it happen?",
+      "How does it affect daily life?"
+    ]
+  },
+  {
+    "id": 118,
+    "level": "A2",
+    "category": "Science",
+    "prompt": "Compare two animals and their habitats.",
+    "vocabulary": [
+      "compare",
+      "habitat",
+      "environment",
+      "adapt",
+      "survive",
+      "characteristics"
+    ],
+    "sentenceStarters": [
+      "The first animal lives in...",
+      "The second animal, however, lives in...",
+      "One similarity is..."
+    ],
+    "guidingQuestions": [
+      "What habitats do these animals live in?",
+      "How are they similar?",
+      "How are they different?"
+    ]
+  },
+  {
+    "id": 119,
+    "level": "A2",
+    "category": "Science",
+    "prompt": "Speculate about a scientific discovery you would like to see in the future.",
+    "vocabulary": [
+      "speculate",
+      "discovery",
+      "future",
+      "imagine",
+      "possible",
+      "benefit"
+    ],
+    "sentenceStarters": [
+      "In the future, I would like scientists to discover...",
+      "This could help people by...",
+      "I imagine it would work by..."
+    ],
+    "guidingQuestions": [
+      "What discovery would you like to see?",
+      "How would it help people?",
+      "Do you think it is possible?"
+    ]
+  },
+  {
+    "id": 120,
+    "level": "A2",
+    "category": "Science",
+    "prompt": "Justify why science is important in everyday life.",
+    "vocabulary": [
+      "justify",
+      "science",
+      "everyday",
+      "benefit",
+      "understand",
+      "opinion"
+    ],
+    "sentenceStarters": [
+      "I think science is important because...",
+      "For example, we use it when...",
+      "Without science, ..."
+    ],
+    "guidingQuestions": [
+      "How does science affect your daily life?",
+      "Can you give an example?",
+      "What would be different without scientific knowledge?"
+    ]
+  },
+  {
+    "id": 121,
+    "level": "A1",
+    "category": "Culture",
+    "prompt": "Talk about traditional clothes from your country.",
+    "vocabulary": [
+      "traditional",
+      "clothes",
+      "wear",
+      "occasion",
+      "colorful",
+      "custom"
+    ],
+    "sentenceStarters": [
+      "Traditional clothes in my country include...",
+      "People wear them when...",
+      "I think they are..."
+    ],
+    "guidingQuestions": [
+      "What do traditional clothes look like?",
+      "When do people wear them?",
+      "Have you ever worn them?"
+    ]
+  },
+  {
+    "id": 122,
+    "level": "A1",
+    "category": "Culture",
+    "prompt": "Describe a typical dish from your culture.",
+    "vocabulary": [
+      "dish",
+      "typical",
+      "ingredients",
+      "flavor",
+      "special",
+      "occasion"
+    ],
+    "sentenceStarters": [
+      "A typical dish from my culture is...",
+      "It is made with...",
+      "People usually eat it when..."
+    ],
+    "guidingQuestions": [
+      "What is the dish called?",
+      "What ingredients does it have?",
+      "When do people usually eat it?"
+    ]
+  },
+  {
+    "id": 123,
+    "level": "A1",
+    "category": "Culture",
+    "prompt": "Explain how families in your country usually celebrate birthdays.",
+    "vocabulary": [
+      "celebrate",
+      "birthday",
+      "family",
+      "tradition",
+      "gift",
+      "party"
+    ],
+    "sentenceStarters": [
+      "In my country, families usually celebrate birthdays by...",
+      "They often...",
+      "A common tradition is..."
+    ],
+    "guidingQuestions": [
+      "How are birthdays celebrated in your country?",
+      "What do people usually do?",
+      "Is this different in other countries you know?"
+    ]
+  },
+  {
+    "id": 124,
+    "level": "A1",
+    "category": "Culture",
+    "prompt": "Compare a custom from your country with one from another country.",
+    "vocabulary": [
+      "compare",
+      "custom",
+      "tradition",
+      "similar",
+      "different",
+      "culture"
+    ],
+    "sentenceStarters": [
+      "In my country, it is common to...",
+      "In contrast, in..., people...",
+      "One difference is..."
+    ],
+    "guidingQuestions": [
+      "What custom are you comparing?",
+      "What is different about it?",
+      "What is similar?"
+    ]
+  },
+  {
+    "id": 125,
+    "level": "A1",
+    "category": "Culture",
+    "prompt": "Talk about a song or dance that is popular in your culture.",
+    "vocabulary": [
+      "song",
+      "dance",
+      "popular",
+      "tradition",
+      "celebration",
+      "rhythm"
+    ],
+    "sentenceStarters": [
+      "A popular song or dance in my culture is...",
+      "People usually perform it when...",
+      "I like it because..."
+    ],
+    "guidingQuestions": [
+      "What song or dance is popular?",
+      "When is it usually performed?",
+      "Do you know how to do it?"
+    ]
+  },
+  {
+    "id": 126,
+    "level": "A2",
+    "category": "Culture",
+    "prompt": "Narrate how your family celebrates an important holiday.",
+    "vocabulary": [
+      "narrate",
+      "holiday",
+      "celebrate",
+      "tradition",
+      "gather",
+      "special"
+    ],
+    "sentenceStarters": [
+      "Every year, my family celebrates... by...",
+      "We usually start by...",
+      "The celebration ends with..."
+    ],
+    "guidingQuestions": [
+      "What holiday does your family celebrate?",
+      "What activities are part of the celebration?",
+      "What is your favorite part?"
+    ]
+  },
+  {
+    "id": 127,
+    "level": "A2",
+    "category": "Culture",
+    "prompt": "Explain the meaning behind a tradition in your country.",
+    "vocabulary": [
+      "tradition",
+      "meaning",
+      "symbolize",
+      "origin",
+      "custom",
+      "purpose"
+    ],
+    "sentenceStarters": [
+      "This tradition is meaningful because...",
+      "It began as a way to...",
+      "Today, it represents..."
+    ],
+    "guidingQuestions": [
+      "What tradition are you explaining?",
+      "What does it symbolize?",
+      "Do young people still value it today?"
+    ]
+  },
+  {
+    "id": 128,
+    "level": "A2",
+    "category": "Culture",
+    "prompt": "Compare celebrations in your country with celebrations somewhere else.",
+    "vocabulary": [
+      "compare",
+      "celebration",
+      "custom",
+      "similar",
+      "different",
+      "culture"
+    ],
+    "sentenceStarters": [
+      "In my country, celebrations usually involve...",
+      "In..., however, celebrations tend to...",
+      "A key difference is..."
+    ],
+    "guidingQuestions": [
+      "What celebrations are you comparing?",
+      "What do they have in common?",
+      "Which do you find more interesting?"
+    ]
+  },
+  {
+    "id": 129,
+    "level": "A2",
+    "category": "Culture",
+    "prompt": "Justify why it is important to preserve cultural traditions.",
+    "vocabulary": [
+      "justify",
+      "preserve",
+      "tradition",
+      "identity",
+      "heritage",
+      "value"
+    ],
+    "sentenceStarters": [
+      "I believe traditions should be preserved because...",
+      "They help people...",
+      "Without them, ..."
+    ],
+    "guidingQuestions": [
+      "Why do you think traditions matter?",
+      "What might be lost if they disappear?",
+      "How can people help preserve them?"
+    ]
+  },
+  {
+    "id": 130,
+    "level": "A2",
+    "category": "Culture",
+    "prompt": "Recommend a cultural experience a visitor should try in your country.",
+    "vocabulary": [
+      "recommend",
+      "cultural",
+      "experience",
+      "authentic",
+      "worthwhile",
+      "unique"
+    ],
+    "sentenceStarters": [
+      "I would recommend that visitors try...",
+      "It gives them a chance to...",
+      "This experience is special because..."
+    ],
+    "guidingQuestions": [
+      "What cultural experience would you recommend?",
+      "Why is it meaningful?",
+      "Where can visitors find it?"
+    ]
+  },
+  {
+    "id": 131,
+    "level": "A1",
+    "category": "History",
+    "prompt": "Talk about an old photo from your family and what it shows.",
+    "vocabulary": [
+      "photo",
+      "old",
+      "family",
+      "remember",
+      "shows",
+      "past"
+    ],
+    "sentenceStarters": [
+      "An old photo in my family shows...",
+      "It was taken when...",
+      "I like this photo because..."
+    ],
+    "guidingQuestions": [
+      "What does the photo show?",
+      "When was it taken?",
+      "Who is in the photo?"
+    ]
+  },
+  {
+    "id": 132,
+    "level": "A1",
+    "category": "History",
+    "prompt": "Describe a place in your city that is very old.",
+    "vocabulary": [
+      "old",
+      "building",
+      "history",
+      "place",
+      "visit",
+      "interesting"
+    ],
+    "sentenceStarters": [
+      "A very old place in my city is...",
+      "It was built...",
+      "People visit it to..."
+    ],
+    "guidingQuestions": [
+      "What is this old place?",
+      "How old is it?",
+      "Why do people visit it?"
+    ]
+  },
+  {
+    "id": 133,
+    "level": "A1",
+    "category": "History",
+    "prompt": "Explain what your grandparents' lives were like when they were young.",
+    "vocabulary": [
+      "grandparents",
+      "young",
+      "past",
+      "different",
+      "life",
+      "remember"
+    ],
+    "sentenceStarters": [
+      "When my grandparents were young, they...",
+      "Life was different because...",
+      "They often tell me about..."
+    ],
+    "guidingQuestions": [
+      "What was different about their lives?",
+      "What stories do they tell?",
+      "What do you find most surprising?"
+    ]
+  },
+  {
+    "id": 134,
+    "level": "A1",
+    "category": "History",
+    "prompt": "Compare life today with life fifty years ago.",
+    "vocabulary": [
+      "compare",
+      "past",
+      "present",
+      "technology",
+      "change",
+      "different"
+    ],
+    "sentenceStarters": [
+      "Life today is very different because...",
+      "Fifty years ago, people...",
+      "One big change is..."
+    ],
+    "guidingQuestions": [
+      "What has changed the most?",
+      "What do you think has stayed the same?",
+      "Which time do you think was easier to live in?"
+    ]
+  },
+  {
+    "id": 135,
+    "level": "A1",
+    "category": "History",
+    "prompt": "Talk about a story from the past that your family often tells.",
+    "vocabulary": [
+      "story",
+      "past",
+      "family",
+      "remember",
+      "tell",
+      "tradition"
+    ],
+    "sentenceStarters": [
+      "A story my family often tells is about...",
+      "It happened when...",
+      "I like this story because..."
+    ],
+    "guidingQuestions": [
+      "What is the story about?",
+      "Who usually tells it?",
+      "Why is it important to your family?"
+    ]
+  },
+  {
+    "id": 136,
+    "level": "A2",
+    "category": "History",
+    "prompt": "Narrate an interesting event from your country's history.",
+    "vocabulary": [
+      "narrate",
+      "event",
+      "history",
+      "important",
+      "happened",
+      "impact"
+    ],
+    "sentenceStarters": [
+      "An important event in my country's history was...",
+      "It happened when...",
+      "As a result, ..."
+    ],
+    "guidingQuestions": [
+      "What event are you describing?",
+      "Why was it important?",
+      "How did it affect the country?"
+    ]
+  },
+  {
+    "id": 137,
+    "level": "A2",
+    "category": "History",
+    "prompt": "Explain why a historical building or place is important.",
+    "vocabulary": [
+      "explain",
+      "historical",
+      "importance",
+      "represents",
+      "landmark",
+      "value"
+    ],
+    "sentenceStarters": [
+      "This place is important because...",
+      "It represents...",
+      "People visit it to..."
+    ],
+    "guidingQuestions": [
+      "What historical place are you explaining?",
+      "What makes it significant?",
+      "What can people learn by visiting it?"
+    ]
+  },
+  {
+    "id": 138,
+    "level": "A2",
+    "category": "History",
+    "prompt": "Compare how people communicated in the past with how they communicate now.",
+    "vocabulary": [
+      "compare",
+      "communicate",
+      "letters",
+      "technology",
+      "instant",
+      "change"
+    ],
+    "sentenceStarters": [
+      "In the past, people communicated by...",
+      "Nowadays, however, people...",
+      "The biggest change is..."
+    ],
+    "guidingQuestions": [
+      "How did people communicate before technology?",
+      "How has this changed?",
+      "What do you think was better about the past?"
+    ]
+  },
+  {
+    "id": 139,
+    "level": "A2",
+    "category": "History",
+    "prompt": "Speculate about what daily life will be like in the future.",
+    "vocabulary": [
+      "speculate",
+      "future",
+      "imagine",
+      "predict",
+      "change",
+      "technology"
+    ],
+    "sentenceStarters": [
+      "In the future, daily life will probably...",
+      "I imagine that people will...",
+      "One thing that might change is..."
+    ],
+    "guidingQuestions": [
+      "What changes do you predict?",
+      "What makes you think this?",
+      "What would you like to stay the same?"
+    ]
+  },
+  {
+    "id": 140,
+    "level": "A2",
+    "category": "History",
+    "prompt": "Summarize a historical story you have heard or read about.",
+    "vocabulary": [
+      "summarize",
+      "historical",
+      "event",
+      "figure",
+      "briefly",
+      "important"
+    ],
+    "sentenceStarters": [
+      "The story is about...",
+      "It took place when...",
+      "In the end, ..."
+    ],
+    "guidingQuestions": [
+      "What is the story about?",
+      "Who was involved?",
+      "Why is it still remembered today?"
+    ]
+  },
+  {
+    "id": 141,
+    "level": "A1",
+    "category": "Business",
+    "prompt": "Talk about a shop or business you visit often.",
+    "vocabulary": [
+      "shop",
+      "business",
+      "visit",
+      "often",
+      "buy",
+      "favorite"
+    ],
+    "sentenceStarters": [
+      "A shop I visit often is...",
+      "I go there to...",
+      "I like it because..."
+    ],
+    "guidingQuestions": [
+      "What shop do you visit most?",
+      "What do you usually buy there?",
+      "Why do you like it?"
+    ]
+  },
+  {
+    "id": 142,
+    "level": "A1",
+    "category": "Business",
+    "prompt": "Describe a job you think looks interesting.",
+    "vocabulary": [
+      "job",
+      "interesting",
+      "work",
+      "duties",
+      "skills",
+      "future"
+    ],
+    "sentenceStarters": [
+      "A job that looks interesting to me is...",
+      "People in this job usually...",
+      "I find it interesting because..."
+    ],
+    "guidingQuestions": [
+      "What job interests you?",
+      "What do people in this job do?",
+      "Would you like to try it?"
+    ]
+  },
+  {
+    "id": 143,
+    "level": "A1",
+    "category": "Business",
+    "prompt": "Explain what you would sell if you had your own small shop.",
+    "vocabulary": [
+      "sell",
+      "shop",
+      "product",
+      "customer",
+      "business",
+      "idea"
+    ],
+    "sentenceStarters": [
+      "If I had my own shop, I would sell...",
+      "I chose this because...",
+      "My customers would be..."
+    ],
+    "guidingQuestions": [
+      "What would you sell?",
+      "Why did you choose this product?",
+      "Who would your customers be?"
+    ]
+  },
+  {
+    "id": 144,
+    "level": "A1",
+    "category": "Business",
+    "prompt": "Compare working in a shop with working in an office.",
+    "vocabulary": [
+      "compare",
+      "shop",
+      "office",
+      "customer",
+      "task",
+      "environment"
+    ],
+    "sentenceStarters": [
+      "Working in a shop usually involves...",
+      "Working in an office, however, involves...",
+      "I would prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What is different about these two jobs?",
+      "Which do you think is more active?",
+      "Which would you prefer?"
+    ]
+  },
+  {
+    "id": 145,
+    "level": "A1",
+    "category": "Business",
+    "prompt": "Talk about something you have saved money to buy.",
+    "vocabulary": [
+      "save",
+      "money",
+      "buy",
+      "goal",
+      "afford",
+      "patience"
+    ],
+    "sentenceStarters": [
+      "I saved money to buy...",
+      "It took me... to save enough.",
+      "I felt... when I finally bought it."
+    ],
+    "guidingQuestions": [
+      "What did you save money for?",
+      "How long did it take?",
+      "How did you feel when you bought it?"
+    ]
+  },
+  {
+    "id": 146,
+    "level": "A2",
+    "category": "Business",
+    "prompt": "Narrate a time when you bought something you were excited about.",
+    "vocabulary": [
+      "narrate",
+      "excited",
+      "purchase",
+      "save",
+      "finally",
+      "happy"
+    ],
+    "sentenceStarters": [
+      "I remember buying... because...",
+      "I had been saving for...",
+      "When I finally bought it, I felt..."
+    ],
+    "guidingQuestions": [
+      "What did you buy?",
+      "Why were you excited about it?",
+      "How did you feel afterward?"
+    ]
+  },
+  {
+    "id": 147,
+    "level": "A2",
+    "category": "Business",
+    "prompt": "Explain the steps someone should follow to start a small business.",
+    "vocabulary": [
+      "steps",
+      "business",
+      "plan",
+      "idea",
+      "customer",
+      "investment"
+    ],
+    "sentenceStarters": [
+      "First, someone should...",
+      "Then, it is important to...",
+      "Finally, they need to..."
+    ],
+    "guidingQuestions": [
+      "What is the first step to starting a business?",
+      "What is often the most difficult step?",
+      "What advice would you give a beginner?"
+    ]
+  },
+  {
+    "id": 148,
+    "level": "A2",
+    "category": "Business",
+    "prompt": "Compare buying products online with buying them in a store.",
+    "vocabulary": [
+      "compare",
+      "online",
+      "store",
+      "convenient",
+      "delivery",
+      "experience"
+    ],
+    "sentenceStarters": [
+      "Buying online is usually...",
+      "Buying in a store, on the other hand, is...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What are the advantages of buying online?",
+      "What are the advantages of buying in a store?",
+      "Which do you use more often?"
+    ]
+  },
+  {
+    "id": 149,
+    "level": "A2",
+    "category": "Business",
+    "prompt": "Justify whether you think it is a good idea to save money every month.",
+    "vocabulary": [
+      "justify",
+      "save",
+      "budget",
+      "opinion",
+      "future",
+      "financial"
+    ],
+    "sentenceStarters": [
+      "I think saving money every month is...",
+      "This is important because...",
+      "However, it can be difficult when..."
+    ],
+    "guidingQuestions": [
+      "Why do you think saving is important?",
+      "What makes it difficult sometimes?",
+      "How much do you think someone should save?"
+    ]
+  },
+  {
+    "id": 150,
+    "level": "A2",
+    "category": "Business",
+    "prompt": "Recommend a simple business idea for a young person.",
+    "vocabulary": [
+      "recommend",
+      "business",
+      "idea",
+      "start",
+      "simple",
+      "opportunity"
+    ],
+    "sentenceStarters": [
+      "I would recommend starting a business that...",
+      "It is a good idea because...",
+      "To begin, they could..."
+    ],
+    "guidingQuestions": [
+      "What business idea would you recommend?",
+      "Why is it a good choice for a young person?",
+      "What is the first step to start it?"
+    ]
+  },
+  {
+    "id": 151,
+    "level": "A1",
+    "category": "Education",
+    "prompt": "Talk about your favorite school subject.",
+    "vocabulary": [
+      "subject",
+      "favorite",
+      "enjoy",
+      "learn",
+      "interesting",
+      "class"
+    ],
+    "sentenceStarters": [
+      "My favorite subject is...",
+      "I enjoy it because...",
+      "In this class, we usually..."
+    ],
+    "guidingQuestions": [
+      "What is your favorite subject?",
+      "Why do you enjoy it?",
+      "What do you learn in this class?"
+    ]
+  },
+  {
+    "id": 152,
+    "level": "A1",
+    "category": "Education",
+    "prompt": "Describe your classroom and what you like about it.",
+    "vocabulary": [
+      "classroom",
+      "desk",
+      "wall",
+      "comfortable",
+      "bright",
+      "space"
+    ],
+    "sentenceStarters": [
+      "My classroom has...",
+      "I like it because...",
+      "My favorite part of the room is..."
+    ],
+    "guidingQuestions": [
+      "What does your classroom look like?",
+      "What do you like most about it?",
+      "How could it be improved?"
+    ]
+  },
+  {
+    "id": 153,
+    "level": "A1",
+    "category": "Education",
+    "prompt": "Explain what you do to study for a test.",
+    "vocabulary": [
+      "study",
+      "test",
+      "review",
+      "notes",
+      "practice",
+      "prepare"
+    ],
+    "sentenceStarters": [
+      "To study for a test, I usually...",
+      "First, I...",
+      "Then, I..."
+    ],
+    "guidingQuestions": [
+      "How do you prepare for a test?",
+      "What method works best for you?",
+      "How do you feel before a test?"
+    ]
+  },
+  {
+    "id": 154,
+    "level": "A1",
+    "category": "Education",
+    "prompt": "Compare studying alone with studying with friends.",
+    "vocabulary": [
+      "compare",
+      "alone",
+      "friends",
+      "focus",
+      "help",
+      "distraction"
+    ],
+    "sentenceStarters": [
+      "Studying alone allows me to...",
+      "Studying with friends, however, means...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What are the benefits of studying alone?",
+      "What are the benefits of studying with friends?",
+      "Which do you prefer?"
+    ]
+  },
+  {
+    "id": 155,
+    "level": "A1",
+    "category": "Education",
+    "prompt": "Talk about a teacher who helped you learn something important.",
+    "vocabulary": [
+      "teacher",
+      "helped",
+      "learn",
+      "important",
+      "grateful",
+      "lesson"
+    ],
+    "sentenceStarters": [
+      "A teacher who helped me was...",
+      "They taught me...",
+      "I am grateful because..."
+    ],
+    "guidingQuestions": [
+      "What did this teacher teach you?",
+      "How did they help you?",
+      "Why was this lesson important?"
+    ]
+  },
+  {
+    "id": 156,
+    "level": "A2",
+    "category": "Education",
+    "prompt": "Narrate a memorable day at school.",
+    "vocabulary": [
+      "narrate",
+      "memorable",
+      "school",
+      "event",
+      "happened",
+      "remember"
+    ],
+    "sentenceStarters": [
+      "A memorable day at school was when...",
+      "It started when...",
+      "By the end of the day, ..."
+    ],
+    "guidingQuestions": [
+      "What happened that day?",
+      "Why do you remember it?",
+      "How did you feel?"
+    ]
+  },
+  {
+    "id": 157,
+    "level": "A2",
+    "category": "Education",
+    "prompt": "Explain why learning a new language is useful.",
+    "vocabulary": [
+      "explain",
+      "language",
+      "useful",
+      "communicate",
+      "opportunity",
+      "culture"
+    ],
+    "sentenceStarters": [
+      "Learning a new language is useful because...",
+      "For example, it allows you to...",
+      "It can also help you..."
+    ],
+    "guidingQuestions": [
+      "What benefits does learning a language bring?",
+      "Have you experienced any of these benefits?",
+      "What language would you like to learn?"
+    ]
+  },
+  {
+    "id": 158,
+    "level": "A2",
+    "category": "Education",
+    "prompt": "Compare school life now with school life when you were younger.",
+    "vocabulary": [
+      "compare",
+      "school",
+      "changed",
+      "younger",
+      "responsibility",
+      "different"
+    ],
+    "sentenceStarters": [
+      "When I was younger, school was...",
+      "Now, however, school is...",
+      "The biggest difference is..."
+    ],
+    "guidingQuestions": [
+      "What has changed about school for you?",
+      "What do you miss about being younger at school?",
+      "What do you prefer now?"
+    ]
+  },
+  {
+    "id": 159,
+    "level": "A2",
+    "category": "Education",
+    "prompt": "Justify why some subjects are more useful than others.",
+    "vocabulary": [
+      "justify",
+      "subject",
+      "useful",
+      "opinion",
+      "skill",
+      "practical"
+    ],
+    "sentenceStarters": [
+      "I think... is more useful because...",
+      "This subject teaches skills such as...",
+      "On the other hand, some subjects..."
+    ],
+    "guidingQuestions": [
+      "Which subject do you find most useful?",
+      "Why do you think it is more useful?",
+      "Do you think all subjects have value?"
+    ]
+  },
+  {
+    "id": 160,
+    "level": "A2",
+    "category": "Education",
+    "prompt": "Recommend a good study method to a classmate.",
+    "vocabulary": [
+      "recommend",
+      "study",
+      "method",
+      "effective",
+      "organize",
+      "practice"
+    ],
+    "sentenceStarters": [
+      "I would recommend that you...",
+      "This method works well because...",
+      "You could start by..."
+    ],
+    "guidingQuestions": [
+      "What study method would you recommend?",
+      "Why does it work well?",
+      "How can someone start using it?"
+    ]
+  },
+  {
+    "id": 161,
+    "level": "A1",
+    "category": "Environment",
+    "prompt": "Talk about the weather in your city during your favorite season.",
+    "vocabulary": [
+      "weather",
+      "season",
+      "sunny",
+      "rainy",
+      "cold",
+      "warm"
+    ],
+    "sentenceStarters": [
+      "My favorite season is...",
+      "The weather is usually...",
+      "I like it because..."
+    ],
+    "guidingQuestions": [
+      "What is your favorite season?",
+      "What is the weather like then?",
+      "What do you like to do during this season?"
+    ]
+  },
+  {
+    "id": 162,
+    "level": "A1",
+    "category": "Environment",
+    "prompt": "Describe a park or natural place you like to visit.",
+    "vocabulary": [
+      "park",
+      "nature",
+      "trees",
+      "peaceful",
+      "visit",
+      "walk"
+    ],
+    "sentenceStarters": [
+      "A place I like to visit is...",
+      "I go there to...",
+      "I enjoy it because..."
+    ],
+    "guidingQuestions": [
+      "What place are you describing?",
+      "What do you usually do there?",
+      "Why do you enjoy it?"
+    ]
+  },
+  {
+    "id": 163,
+    "level": "A1",
+    "category": "Environment",
+    "prompt": "Explain what you do to keep your home or classroom clean.",
+    "vocabulary": [
+      "clean",
+      "tidy",
+      "organize",
+      "responsibility",
+      "recycle",
+      "care"
+    ],
+    "sentenceStarters": [
+      "To keep my home clean, I usually...",
+      "I try to...",
+      "This is important because..."
+    ],
+    "guidingQuestions": [
+      "What do you do to keep things clean?",
+      "Who else helps?",
+      "Why is it important to you?"
+    ]
+  },
+  {
+    "id": 164,
+    "level": "A1",
+    "category": "Environment",
+    "prompt": "Compare living in the city with living in the countryside.",
+    "vocabulary": [
+      "compare",
+      "city",
+      "countryside",
+      "quiet",
+      "busy",
+      "nature"
+    ],
+    "sentenceStarters": [
+      "Living in the city usually means...",
+      "Living in the countryside, however, means...",
+      "I would prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What is different about these two places?",
+      "Which do you think is more peaceful?",
+      "Where would you rather live?"
+    ]
+  },
+  {
+    "id": 165,
+    "level": "A1",
+    "category": "Environment",
+    "prompt": "Talk about an animal or plant you would like to protect.",
+    "vocabulary": [
+      "protect",
+      "animal",
+      "plant",
+      "endangered",
+      "important",
+      "care"
+    ],
+    "sentenceStarters": [
+      "An animal or plant I would like to protect is...",
+      "It is important because...",
+      "People can help by..."
+    ],
+    "guidingQuestions": [
+      "What would you like to protect?",
+      "Why does it need protection?",
+      "What can be done to help?"
+    ]
+  },
+  {
+    "id": 166,
+    "level": "A2",
+    "category": "Environment",
+    "prompt": "Narrate a time you spent enjoying nature.",
+    "vocabulary": [
+      "narrate",
+      "nature",
+      "outdoors",
+      "peaceful",
+      "spent",
+      "memorable"
+    ],
+    "sentenceStarters": [
+      "I remember spending time in nature when...",
+      "We went to...",
+      "It was memorable because..."
+    ],
+    "guidingQuestions": [
+      "Where did you go?",
+      "What did you do there?",
+      "How did it make you feel?"
+    ]
+  },
+  {
+    "id": 167,
+    "level": "A2",
+    "category": "Environment",
+    "prompt": "Explain a simple way people can reduce waste at home.",
+    "vocabulary": [
+      "explain",
+      "reduce",
+      "waste",
+      "recycle",
+      "reuse",
+      "environment"
+    ],
+    "sentenceStarters": [
+      "One simple way is to...",
+      "This helps because...",
+      "People can also..."
+    ],
+    "guidingQuestions": [
+      "What way of reducing waste are you explaining?",
+      "How does it help the environment?",
+      "How easy is it to start doing this?"
+    ]
+  },
+  {
+    "id": 168,
+    "level": "A2",
+    "category": "Environment",
+    "prompt": "Compare the weather in your country during two different seasons.",
+    "vocabulary": [
+      "compare",
+      "weather",
+      "season",
+      "temperature",
+      "different",
+      "climate"
+    ],
+    "sentenceStarters": [
+      "During... the weather is usually...",
+      "In contrast, during..., it is...",
+      "The biggest difference is..."
+    ],
+    "guidingQuestions": [
+      "What two seasons are you comparing?",
+      "How does the weather change?",
+      "Which season do you prefer and why?"
+    ]
+  },
+  {
+    "id": 169,
+    "level": "A2",
+    "category": "Environment",
+    "prompt": "Justify why it is important to take care of the environment.",
+    "vocabulary": [
+      "justify",
+      "environment",
+      "important",
+      "future",
+      "protect",
+      "responsibility"
+    ],
+    "sentenceStarters": [
+      "I believe it is important because...",
+      "If we don't take care of it, ...",
+      "Everyone can help by..."
+    ],
+    "guidingQuestions": [
+      "Why do you think this matters?",
+      "What could happen if we don't act?",
+      "What is one thing you personally do?"
+    ]
+  },
+  {
+    "id": 170,
+    "level": "A2",
+    "category": "Environment",
+    "prompt": "Recommend an action people can take to help the planet.",
+    "vocabulary": [
+      "recommend",
+      "planet",
+      "action",
+      "sustainable",
+      "help",
+      "impact"
+    ],
+    "sentenceStarters": [
+      "I would recommend that people...",
+      "This action helps because...",
+      "Anyone can start by..."
+    ],
+    "guidingQuestions": [
+      "What action would you recommend?",
+      "Why does it make a difference?",
+      "How can someone start doing it today?"
+    ]
+  },
+  {
+    "id": 171,
+    "level": "A1",
+    "category": "Psychology",
+    "prompt": "Talk about something that makes you feel happy.",
+    "vocabulary": [
+      "happy",
+      "feeling",
+      "enjoy",
+      "makes me feel",
+      "smile",
+      "positive"
+    ],
+    "sentenceStarters": [
+      "Something that makes me happy is...",
+      "It makes me feel this way because...",
+      "I usually smile when..."
+    ],
+    "guidingQuestions": [
+      "What makes you feel happy?",
+      "How often does this happen?",
+      "How do you show that you feel happy?"
+    ]
+  },
+  {
+    "id": 172,
+    "level": "A1",
+    "category": "Psychology",
+    "prompt": "Describe how you feel on the first day of school or work.",
+    "vocabulary": [
+      "nervous",
+      "excited",
+      "feeling",
+      "new",
+      "first day",
+      "emotion"
+    ],
+    "sentenceStarters": [
+      "On the first day, I usually feel...",
+      "This is because...",
+      "To feel more comfortable, I..."
+    ],
+    "guidingQuestions": [
+      "How do you feel on a first day?",
+      "Why do you feel this way?",
+      "What helps you feel calmer?"
+    ]
+  },
+  {
+    "id": 173,
+    "level": "A1",
+    "category": "Psychology",
+    "prompt": "Explain what you do when you feel nervous.",
+    "vocabulary": [
+      "nervous",
+      "calm down",
+      "breathe",
+      "relax",
+      "manage",
+      "feeling"
+    ],
+    "sentenceStarters": [
+      "When I feel nervous, I usually...",
+      "This helps me because...",
+      "It is difficult for me when..."
+    ],
+    "guidingQuestions": [
+      "What do you do when you feel nervous?",
+      "Does it help?",
+      "When do you usually feel this way?"
+    ]
+  },
+  {
+    "id": 174,
+    "level": "A1",
+    "category": "Psychology",
+    "prompt": "Compare how you feel in the morning with how you feel at night.",
+    "vocabulary": [
+      "compare",
+      "morning",
+      "night",
+      "energy",
+      "mood",
+      "tired"
+    ],
+    "sentenceStarters": [
+      "In the morning, I usually feel...",
+      "At night, however, I feel...",
+      "The difference is because..."
+    ],
+    "guidingQuestions": [
+      "How do you feel in the morning?",
+      "How do you feel at night?",
+      "What causes this difference?"
+    ]
+  },
+  {
+    "id": 175,
+    "level": "A1",
+    "category": "Psychology",
+    "prompt": "Talk about a person who makes you feel calm and safe.",
+    "vocabulary": [
+      "calm",
+      "safe",
+      "trust",
+      "comfortable",
+      "support",
+      "important"
+    ],
+    "sentenceStarters": [
+      "A person who makes me feel calm is...",
+      "I feel this way because...",
+      "They help me by..."
+    ],
+    "guidingQuestions": [
+      "Who makes you feel calm and safe?",
+      "Why do you feel this way with them?",
+      "How do they support you?"
+    ]
+  },
+  {
+    "id": 176,
+    "level": "A2",
+    "category": "Psychology",
+    "prompt": "Narrate a time when you felt very proud of yourself.",
+    "vocabulary": [
+      "narrate",
+      "proud",
+      "achievement",
+      "accomplish",
+      "effort",
+      "success"
+    ],
+    "sentenceStarters": [
+      "I felt very proud when...",
+      "It happened after I...",
+      "This experience taught me..."
+    ],
+    "guidingQuestions": [
+      "What made you feel proud?",
+      "What did you do to achieve it?",
+      "How did this experience change you?"
+    ]
+  },
+  {
+    "id": 177,
+    "level": "A2",
+    "category": "Psychology",
+    "prompt": "Explain how you deal with stress or difficult days.",
+    "vocabulary": [
+      "stress",
+      "cope",
+      "manage",
+      "difficult",
+      "calm",
+      "strategy"
+    ],
+    "sentenceStarters": [
+      "When I feel stressed, I usually...",
+      "One strategy that helps me is...",
+      "This works because..."
+    ],
+    "guidingQuestions": [
+      "What strategies help you deal with stress?",
+      "When do you usually feel stressed?",
+      "How effective are these strategies?"
+    ]
+  },
+  {
+    "id": 178,
+    "level": "A2",
+    "category": "Psychology",
+    "prompt": "Compare how you felt as a child with how you feel now.",
+    "vocabulary": [
+      "compare",
+      "childhood",
+      "emotions",
+      "confidence",
+      "changed",
+      "mature"
+    ],
+    "sentenceStarters": [
+      "As a child, I used to feel...",
+      "Now, however, I feel...",
+      "This change happened because..."
+    ],
+    "guidingQuestions": [
+      "What emotions have changed the most?",
+      "What caused this change?",
+      "What do you miss about how you felt then?"
+    ]
+  },
+  {
+    "id": 179,
+    "level": "A2",
+    "category": "Psychology",
+    "prompt": "Justify why it's important to talk about your feelings with someone you trust.",
+    "vocabulary": [
+      "justify",
+      "feelings",
+      "trust",
+      "support",
+      "communicate",
+      "opinion"
+    ],
+    "sentenceStarters": [
+      "I believe it is important because...",
+      "Talking about feelings can help...",
+      "Without this support, ..."
+    ],
+    "guidingQuestions": [
+      "Why do you think this is important?",
+      "Who do you usually talk to?",
+      "How does it help you feel better?"
+    ]
+  },
+  {
+    "id": 180,
+    "level": "A2",
+    "category": "Psychology",
+    "prompt": "Speculate about how you might feel on an important day in your future.",
+    "vocabulary": [
+      "speculate",
+      "future",
+      "imagine",
+      "important",
+      "emotion",
+      "predict"
+    ],
+    "sentenceStarters": [
+      "On that day, I imagine I will feel...",
+      "This is because...",
+      "I might also feel..."
+    ],
+    "guidingQuestions": [
+      "What day are you imagining?",
+      "What emotions do you expect to feel?",
+      "How would you prepare for that day?"
+    ]
+  },
+  {
+    "id": 181,
+    "level": "A1",
+    "category": "Art",
+    "prompt": "Talk about your favorite color and where you see it often.",
+    "vocabulary": [
+      "color",
+      "favorite",
+      "bright",
+      "notice",
+      "everywhere",
+      "like"
+    ],
+    "sentenceStarters": [
+      "My favorite color is...",
+      "I like it because...",
+      "I often see it in..."
+    ],
+    "guidingQuestions": [
+      "What is your favorite color?",
+      "Why do you like it?",
+      "Where do you see it most often?"
+    ]
+  },
+  {
+    "id": 182,
+    "level": "A1",
+    "category": "Art",
+    "prompt": "Describe a drawing or picture you like.",
+    "vocabulary": [
+      "drawing",
+      "picture",
+      "colorful",
+      "detail",
+      "artist",
+      "beautiful"
+    ],
+    "sentenceStarters": [
+      "A drawing I like shows...",
+      "I like it because...",
+      "It makes me feel..."
+    ],
+    "guidingQuestions": [
+      "What does the drawing show?",
+      "Why do you like it?",
+      "How does it make you feel?"
+    ]
+  },
+  {
+    "id": 183,
+    "level": "A1",
+    "category": "Art",
+    "prompt": "Explain how you decorate your room or a special place.",
+    "vocabulary": [
+      "decorate",
+      "room",
+      "posters",
+      "colors",
+      "personal",
+      "arrange"
+    ],
+    "sentenceStarters": [
+      "I decorate my room with...",
+      "I chose these things because...",
+      "My favorite decoration is..."
+    ],
+    "guidingQuestions": [
+      "How is your room decorated?",
+      "Why did you choose these decorations?",
+      "What is your favorite item in the room?"
+    ]
+  },
+  {
+    "id": 184,
+    "level": "A1",
+    "category": "Art",
+    "prompt": "Compare drawing with painting.",
+    "vocabulary": [
+      "compare",
+      "drawing",
+      "painting",
+      "pencil",
+      "brush",
+      "colorful"
+    ],
+    "sentenceStarters": [
+      "Drawing usually involves...",
+      "Painting, on the other hand, involves...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What tools are used for drawing?",
+      "What tools are used for painting?",
+      "Which do you enjoy more?"
+    ]
+  },
+  {
+    "id": 185,
+    "level": "A1",
+    "category": "Art",
+    "prompt": "Talk about an artist or type of art you find beautiful.",
+    "vocabulary": [
+      "artist",
+      "beautiful",
+      "creative",
+      "style",
+      "admire",
+      "inspire"
+    ],
+    "sentenceStarters": [
+      "An artist or type of art I find beautiful is...",
+      "I admire it because...",
+      "It makes me feel..."
+    ],
+    "guidingQuestions": [
+      "What art or artist are you describing?",
+      "Why do you find it beautiful?",
+      "How does it make you feel?"
+    ]
+  },
+  {
+    "id": 186,
+    "level": "A2",
+    "category": "Art",
+    "prompt": "Narrate a time you visited a museum or art exhibition.",
+    "vocabulary": [
+      "narrate",
+      "museum",
+      "exhibition",
+      "artwork",
+      "impressed",
+      "visit"
+    ],
+    "sentenceStarters": [
+      "I visited a museum when...",
+      "I remember seeing...",
+      "What impressed me most was..."
+    ],
+    "guidingQuestions": [
+      "What museum or exhibition did you visit?",
+      "What did you see there?",
+      "What impressed you the most?"
+    ]
+  },
+  {
+    "id": 187,
+    "level": "A2",
+    "category": "Art",
+    "prompt": "Explain why art is important in people's lives.",
+    "vocabulary": [
+      "explain",
+      "art",
+      "important",
+      "express",
+      "emotion",
+      "culture"
+    ],
+    "sentenceStarters": [
+      "Art is important because...",
+      "For example, it allows people to...",
+      "Without art, ..."
+    ],
+    "guidingQuestions": [
+      "Why do you think art matters?",
+      "How does art affect people's emotions?",
+      "What role does art play in your life?"
+    ]
+  },
+  {
+    "id": 188,
+    "level": "A2",
+    "category": "Art",
+    "prompt": "Compare traditional art with modern art.",
+    "vocabulary": [
+      "compare",
+      "traditional",
+      "modern",
+      "style",
+      "technique",
+      "different"
+    ],
+    "sentenceStarters": [
+      "Traditional art usually...",
+      "Modern art, on the other hand, often...",
+      "One difference is..."
+    ],
+    "guidingQuestions": [
+      "What is different about traditional and modern art?",
+      "Which style do you prefer?",
+      "Can you give an example of each?"
+    ]
+  },
+  {
+    "id": 189,
+    "level": "A2",
+    "category": "Art",
+    "prompt": "Interpret what you think a piece of art might represent.",
+    "vocabulary": [
+      "interpret",
+      "represent",
+      "meaning",
+      "symbol",
+      "impression",
+      "emotion"
+    ],
+    "sentenceStarters": [
+      "I think this piece represents...",
+      "This is because...",
+      "It makes me feel..."
+    ],
+    "guidingQuestions": [
+      "What do you think the artwork represents?",
+      "What details support your interpretation?",
+      "How does it make you feel?"
+    ]
+  },
+  {
+    "id": 190,
+    "level": "A2",
+    "category": "Art",
+    "prompt": "Recommend a creative activity to someone who wants to relax.",
+    "vocabulary": [
+      "recommend",
+      "creative",
+      "relax",
+      "activity",
+      "calm",
+      "enjoyable"
+    ],
+    "sentenceStarters": [
+      "I would recommend trying...",
+      "It helps people relax because...",
+      "You can start by..."
+    ],
+    "guidingQuestions": [
+      "What activity would you recommend?",
+      "Why is it relaxing?",
+      "How can someone get started?"
+    ]
+  },
+  {
+    "id": 191,
+    "level": "A1",
+    "category": "Music",
+    "prompt": "Talk about your favorite song and why you like it.",
+    "vocabulary": [
+      "song",
+      "favorite",
+      "melody",
+      "lyrics",
+      "enjoy",
+      "listen"
+    ],
+    "sentenceStarters": [
+      "My favorite song is...",
+      "I like it because...",
+      "I usually listen to it when..."
+    ],
+    "guidingQuestions": [
+      "What is your favorite song?",
+      "Why do you like it?",
+      "When do you usually listen to it?"
+    ]
+  },
+  {
+    "id": 192,
+    "level": "A1",
+    "category": "Music",
+    "prompt": "Describe a type of music you enjoy listening to.",
+    "vocabulary": [
+      "type",
+      "music",
+      "genre",
+      "rhythm",
+      "enjoy",
+      "style"
+    ],
+    "sentenceStarters": [
+      "A type of music I enjoy is...",
+      "I like it because...",
+      "It usually makes me feel..."
+    ],
+    "guidingQuestions": [
+      "What type of music do you enjoy?",
+      "What do you like about it?",
+      "How does it make you feel?"
+    ]
+  },
+  {
+    "id": 193,
+    "level": "A1",
+    "category": "Music",
+    "prompt": "Explain when you usually listen to music.",
+    "vocabulary": [
+      "listen",
+      "usually",
+      "moment",
+      "background",
+      "focus",
+      "relax"
+    ],
+    "sentenceStarters": [
+      "I usually listen to music when...",
+      "It helps me...",
+      "I especially enjoy it during..."
+    ],
+    "guidingQuestions": [
+      "When do you listen to music the most?",
+      "Why do you listen to it then?",
+      "Does it help you in some way?"
+    ]
+  },
+  {
+    "id": 194,
+    "level": "A1",
+    "category": "Music",
+    "prompt": "Compare listening to music alone with listening with friends.",
+    "vocabulary": [
+      "compare",
+      "alone",
+      "friends",
+      "share",
+      "enjoy",
+      "experience"
+    ],
+    "sentenceStarters": [
+      "Listening to music alone allows me to...",
+      "Listening with friends, however, means...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What is different about listening alone or with friends?",
+      "Which do you prefer?",
+      "What do you enjoy about each?"
+    ]
+  },
+  {
+    "id": 195,
+    "level": "A1",
+    "category": "Music",
+    "prompt": "Talk about a musical instrument you would like to learn.",
+    "vocabulary": [
+      "instrument",
+      "learn",
+      "play",
+      "practice",
+      "sound",
+      "interested"
+    ],
+    "sentenceStarters": [
+      "An instrument I would like to learn is...",
+      "I am interested because...",
+      "If I learned it, I would..."
+    ],
+    "guidingQuestions": [
+      "What instrument interests you?",
+      "Why would you like to learn it?",
+      "Have you ever tried playing it?"
+    ]
+  },
+  {
+    "id": 196,
+    "level": "A2",
+    "category": "Music",
+    "prompt": "Narrate a memory connected to a specific song.",
+    "vocabulary": [
+      "narrate",
+      "memory",
+      "song",
+      "connected",
+      "remember",
+      "emotion"
+    ],
+    "sentenceStarters": [
+      "Whenever I hear this song, I remember...",
+      "It reminds me of a time when...",
+      "This memory makes me feel..."
+    ],
+    "guidingQuestions": [
+      "What song brings back a memory?",
+      "What is the memory about?",
+      "How does the song make you feel now?"
+    ]
+  },
+  {
+    "id": 197,
+    "level": "A2",
+    "category": "Music",
+    "prompt": "Explain how music can change someone's mood.",
+    "vocabulary": [
+      "explain",
+      "mood",
+      "emotion",
+      "influence",
+      "calm",
+      "energize"
+    ],
+    "sentenceStarters": [
+      "Music can change your mood by...",
+      "For example, fast music can...",
+      "Slow music, on the other hand, can..."
+    ],
+    "guidingQuestions": [
+      "How does music affect your mood?",
+      "Can you give an example?",
+      "What type of music helps you feel a certain way?"
+    ]
+  },
+  {
+    "id": 198,
+    "level": "A2",
+    "category": "Music",
+    "prompt": "Compare two different styles of music you know.",
+    "vocabulary": [
+      "compare",
+      "style",
+      "rhythm",
+      "instrument",
+      "similar",
+      "different"
+    ],
+    "sentenceStarters": [
+      "One style of music is...",
+      "The other style, however, is...",
+      "The main difference is..."
+    ],
+    "guidingQuestions": [
+      "What styles are you comparing?",
+      "What makes them different?",
+      "Which do you prefer?"
+    ]
+  },
+  {
+    "id": 199,
+    "level": "A2",
+    "category": "Music",
+    "prompt": "Justify why music is important in celebrations.",
+    "vocabulary": [
+      "justify",
+      "celebration",
+      "music",
+      "atmosphere",
+      "tradition",
+      "opinion"
+    ],
+    "sentenceStarters": [
+      "I think music is important in celebrations because...",
+      "It helps create...",
+      "Without music, celebrations would..."
+    ],
+    "guidingQuestions": [
+      "Why do you think music matters at celebrations?",
+      "Can you give an example?",
+      "What would a celebration be like without music?"
+    ]
+  },
+  {
+    "id": 200,
+    "level": "A2",
+    "category": "Music",
+    "prompt": "Recommend a song or artist to someone who is feeling sad.",
+    "vocabulary": [
+      "recommend",
+      "song",
+      "artist",
+      "comfort",
+      "uplifting",
+      "mood"
+    ],
+    "sentenceStarters": [
+      "I would recommend the song...",
+      "It might help because...",
+      "The lyrics talk about..."
+    ],
+    "guidingQuestions": [
+      "What song or artist would you recommend?",
+      "Why might it help someone feeling sad?",
+      "How does the song usually make people feel?"
+    ]
+  },
+  {
+    "id": 201,
+    "level": "A1",
+    "category": "Work",
+    "prompt": "Talk about a job someone in your family does.",
+    "vocabulary": [
+      "job",
+      "family",
+      "work",
+      "responsibility",
+      "daily",
+      "profession"
+    ],
+    "sentenceStarters": [
+      "A person in my family works as...",
+      "Their job involves...",
+      "I think this job is..."
+    ],
+    "guidingQuestions": [
+      "What job does this family member do?",
+      "What do they do every day?",
+      "Do you find this job interesting?"
+    ]
+  },
+  {
+    "id": 202,
+    "level": "A1",
+    "category": "Work",
+    "prompt": "Describe what you would like to do as a job in the future.",
+    "vocabulary": [
+      "job",
+      "future",
+      "career",
+      "interested",
+      "goal",
+      "profession"
+    ],
+    "sentenceStarters": [
+      "In the future, I would like to be a...",
+      "I am interested in this job because...",
+      "To do this job, I would need..."
+    ],
+    "guidingQuestions": [
+      "What job would you like to have?",
+      "Why does it interest you?",
+      "What would you need to learn?"
+    ]
+  },
+  {
+    "id": 203,
+    "level": "A1",
+    "category": "Work",
+    "prompt": "Explain what a good coworker or classmate is like.",
+    "vocabulary": [
+      "coworker",
+      "classmate",
+      "helpful",
+      "kind",
+      "cooperative",
+      "reliable"
+    ],
+    "sentenceStarters": [
+      "A good coworker or classmate is someone who...",
+      "They usually...",
+      "I appreciate this because..."
+    ],
+    "guidingQuestions": [
+      "What qualities make a good coworker?",
+      "Can you think of an example?",
+      "How do they help the group?"
+    ]
+  },
+  {
+    "id": 204,
+    "level": "A1",
+    "category": "Work",
+    "prompt": "Compare working indoors with working outdoors.",
+    "vocabulary": [
+      "compare",
+      "indoors",
+      "outdoors",
+      "environment",
+      "prefer",
+      "weather"
+    ],
+    "sentenceStarters": [
+      "Working indoors usually means...",
+      "Working outdoors, however, means...",
+      "I would prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What is different about these two work environments?",
+      "Which do you think you would enjoy more?",
+      "What jobs involve each type of work?"
+    ]
+  },
+  {
+    "id": 205,
+    "level": "A1",
+    "category": "Work",
+    "prompt": "Talk about something you are good at doing.",
+    "vocabulary": [
+      "good at",
+      "skill",
+      "talent",
+      "practice",
+      "confident",
+      "ability"
+    ],
+    "sentenceStarters": [
+      "Something I am good at is...",
+      "I became good at it by...",
+      "I feel confident when..."
+    ],
+    "guidingQuestions": [
+      "What are you good at?",
+      "How did you develop this skill?",
+      "How does it make you feel?"
+    ]
+  },
+  {
+    "id": 206,
+    "level": "A2",
+    "category": "Work",
+    "prompt": "Narrate a time you worked hard to finish a task.",
+    "vocabulary": [
+      "narrate",
+      "task",
+      "effort",
+      "difficult",
+      "finish",
+      "achievement"
+    ],
+    "sentenceStarters": [
+      "I remember working hard on...",
+      "It was difficult because...",
+      "In the end, I felt..."
+    ],
+    "guidingQuestions": [
+      "What task were you working on?",
+      "Why was it difficult?",
+      "How did you feel when you finished?"
+    ]
+  },
+  {
+    "id": 207,
+    "level": "A2",
+    "category": "Work",
+    "prompt": "Explain what skills are important for a job you are interested in.",
+    "vocabulary": [
+      "skills",
+      "important",
+      "job",
+      "communication",
+      "develop",
+      "profession"
+    ],
+    "sentenceStarters": [
+      "For this job, important skills include...",
+      "For example, you need to...",
+      "These skills can be developed by..."
+    ],
+    "guidingQuestions": [
+      "What job are you talking about?",
+      "What skills does it require?",
+      "How can someone develop these skills?"
+    ]
+  },
+  {
+    "id": 208,
+    "level": "A2",
+    "category": "Work",
+    "prompt": "Compare working full-time with working part-time.",
+    "vocabulary": [
+      "compare",
+      "full-time",
+      "part-time",
+      "schedule",
+      "balance",
+      "income"
+    ],
+    "sentenceStarters": [
+      "Working full-time usually means...",
+      "Working part-time, on the other hand, means...",
+      "I would prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What is different between these two types of work?",
+      "What are the advantages of each?",
+      "Which would suit you better right now?"
+    ]
+  },
+  {
+    "id": 209,
+    "level": "A2",
+    "category": "Work",
+    "prompt": "Justify why teamwork is important at work or school.",
+    "vocabulary": [
+      "justify",
+      "teamwork",
+      "cooperate",
+      "goal",
+      "communication",
+      "opinion"
+    ],
+    "sentenceStarters": [
+      "I believe teamwork is important because...",
+      "When people work together, ...",
+      "Without teamwork, ..."
+    ],
+    "guidingQuestions": [
+      "Why do you think teamwork matters?",
+      "Can you give an example of good teamwork?",
+      "What makes teamwork difficult sometimes?"
+    ]
+  },
+  {
+    "id": 210,
+    "level": "A2",
+    "category": "Work",
+    "prompt": "Speculate about what your job might be like in ten years.",
+    "vocabulary": [
+      "speculate",
+      "future",
+      "job",
+      "imagine",
+      "change",
+      "career"
+    ],
+    "sentenceStarters": [
+      "In ten years, my job might be...",
+      "I imagine that I will...",
+      "This could happen because..."
+    ],
+    "guidingQuestions": [
+      "What do you think your job will look like?",
+      "What changes might affect it?",
+      "How do you feel about this future?"
+    ]
+  },
+  {
+    "id": 211,
+    "level": "A1",
+    "category": "Relationships",
+    "prompt": "Talk about your best friend and what you like doing together.",
+    "vocabulary": [
+      "best friend",
+      "together",
+      "enjoy",
+      "activity",
+      "close",
+      "fun"
+    ],
+    "sentenceStarters": [
+      "My best friend is...",
+      "We like to...",
+      "I enjoy spending time with them because..."
+    ],
+    "guidingQuestions": [
+      "Who is your best friend?",
+      "What do you like doing together?",
+      "How long have you been friends?"
+    ]
+  },
+  {
+    "id": 212,
+    "level": "A1",
+    "category": "Relationships",
+    "prompt": "Describe a family member you are close to.",
+    "vocabulary": [
+      "family member",
+      "close",
+      "relationship",
+      "trust",
+      "spend time",
+      "important"
+    ],
+    "sentenceStarters": [
+      "A family member I am close to is...",
+      "We spend time together by...",
+      "I feel close to them because..."
+    ],
+    "guidingQuestions": [
+      "Who is this family member?",
+      "What do you do together?",
+      "Why are you close to them?"
+    ]
+  },
+  {
+    "id": 213,
+    "level": "A1",
+    "category": "Relationships",
+    "prompt": "Explain how you show someone you care about them.",
+    "vocabulary": [
+      "care",
+      "show",
+      "kindness",
+      "support",
+      "listen",
+      "help"
+    ],
+    "sentenceStarters": [
+      "I show someone I care by...",
+      "For example, I...",
+      "This is important because..."
+    ],
+    "guidingQuestions": [
+      "How do you show people you care?",
+      "Can you give an example?",
+      "Why is this important to you?"
+    ]
+  },
+  {
+    "id": 214,
+    "level": "A1",
+    "category": "Relationships",
+    "prompt": "Compare spending time with family and spending time with friends.",
+    "vocabulary": [
+      "compare",
+      "family",
+      "friends",
+      "different",
+      "enjoy",
+      "time"
+    ],
+    "sentenceStarters": [
+      "Spending time with family usually feels...",
+      "Spending time with friends, however, feels...",
+      "I enjoy both because..."
+    ],
+    "guidingQuestions": [
+      "What is different about time with family and friends?",
+      "What do you enjoy about each?",
+      "Which do you spend more time doing?"
+    ]
+  },
+  {
+    "id": 215,
+    "level": "A1",
+    "category": "Relationships",
+    "prompt": "Talk about a person who has taught you something important.",
+    "vocabulary": [
+      "taught",
+      "important",
+      "lesson",
+      "grateful",
+      "learn",
+      "influence"
+    ],
+    "sentenceStarters": [
+      "A person who taught me something important is...",
+      "They taught me that...",
+      "I am grateful because..."
+    ],
+    "guidingQuestions": [
+      "What did this person teach you?",
+      "How did they teach you?",
+      "How has it influenced your life?"
+    ]
+  },
+  {
+    "id": 216,
+    "level": "A2",
+    "category": "Relationships",
+    "prompt": "Narrate a fun memory you have with a close friend.",
+    "vocabulary": [
+      "narrate",
+      "memory",
+      "friend",
+      "fun",
+      "laugh",
+      "remember"
+    ],
+    "sentenceStarters": [
+      "A fun memory I have is when...",
+      "We were... and then...",
+      "We still laugh about it because..."
+    ],
+    "guidingQuestions": [
+      "What happened in this memory?",
+      "Why was it fun?",
+      "Do you still talk about it together?"
+    ]
+  },
+  {
+    "id": 217,
+    "level": "A2",
+    "category": "Relationships",
+    "prompt": "Explain what makes a good friendship.",
+    "vocabulary": [
+      "explain",
+      "friendship",
+      "trust",
+      "support",
+      "honest",
+      "qualities"
+    ],
+    "sentenceStarters": [
+      "A good friendship needs...",
+      "For example, friends should...",
+      "Without these things, a friendship..."
+    ],
+    "guidingQuestions": [
+      "What qualities make a good friendship?",
+      "Can you give an example from your own friendships?",
+      "What can damage a friendship?"
+    ]
+  },
+  {
+    "id": 218,
+    "level": "A2",
+    "category": "Relationships",
+    "prompt": "Compare your relationship with your friends now and when you were younger.",
+    "vocabulary": [
+      "compare",
+      "friendship",
+      "changed",
+      "younger",
+      "different",
+      "mature"
+    ],
+    "sentenceStarters": [
+      "When I was younger, my friendships were...",
+      "Now, however, they are...",
+      "This change happened because..."
+    ],
+    "guidingQuestions": [
+      "What has changed about your friendships?",
+      "What has stayed the same?",
+      "What do you value most in friends now?"
+    ]
+  },
+  {
+    "id": 219,
+    "level": "A2",
+    "category": "Relationships",
+    "prompt": "Justify why trust is important between friends.",
+    "vocabulary": [
+      "justify",
+      "trust",
+      "friendship",
+      "honest",
+      "reliable",
+      "opinion"
+    ],
+    "sentenceStarters": [
+      "I believe trust is important because...",
+      "Without trust, a friendship...",
+      "Trust is built by..."
+    ],
+    "guidingQuestions": [
+      "Why do you think trust matters in friendship?",
+      "How is trust built between friends?",
+      "What can break trust?"
+    ]
+  },
+  {
+    "id": 220,
+    "level": "A2",
+    "category": "Relationships",
+    "prompt": "Recommend an activity that helps people become better friends.",
+    "vocabulary": [
+      "recommend",
+      "activity",
+      "friendship",
+      "bond",
+      "connect",
+      "enjoyable"
+    ],
+    "sentenceStarters": [
+      "I would recommend doing...",
+      "This helps people connect because...",
+      "You could try it by..."
+    ],
+    "guidingQuestions": [
+      "What activity would you recommend?",
+      "Why does it help build friendship?",
+      "Have you tried it yourself?"
+    ]
+  },
+  {
+    "id": 221,
+    "level": "A1",
+    "category": "Current Events",
+    "prompt": "Talk about something interesting that happened in your city recently.",
+    "vocabulary": [
+      "recently",
+      "happened",
+      "interesting",
+      "city",
+      "news",
+      "notice"
+    ],
+    "sentenceStarters": [
+      "Recently, something interesting happened when...",
+      "I found out about it by...",
+      "I think it is interesting because..."
+    ],
+    "guidingQuestions": [
+      "What happened recently in your city?",
+      "How did you find out about it?",
+      "Why do you find it interesting?"
+    ]
+  },
+  {
+    "id": 222,
+    "level": "A1",
+    "category": "Current Events",
+    "prompt": "Describe an event or celebration happening in your community this month.",
+    "vocabulary": [
+      "event",
+      "celebration",
+      "community",
+      "happening",
+      "participate",
+      "excited"
+    ],
+    "sentenceStarters": [
+      "This month, my community is having...",
+      "It usually includes...",
+      "I am excited because..."
+    ],
+    "guidingQuestions": [
+      "What event is happening?",
+      "What does it usually include?",
+      "Are you planning to go?"
+    ]
+  },
+  {
+    "id": 223,
+    "level": "A1",
+    "category": "Current Events",
+    "prompt": "Explain how you find out what is happening in the world.",
+    "vocabulary": [
+      "find out",
+      "news",
+      "world",
+      "source",
+      "informed",
+      "check"
+    ],
+    "sentenceStarters": [
+      "I usually find out news by...",
+      "I check it...",
+      "This helps me because..."
+    ],
+    "guidingQuestions": [
+      "How do you usually get your news?",
+      "How often do you check it?",
+      "Why is it useful to stay informed?"
+    ]
+  },
+  {
+    "id": 224,
+    "level": "A1",
+    "category": "Current Events",
+    "prompt": "Compare good news with bad news you have heard recently.",
+    "vocabulary": [
+      "compare",
+      "good news",
+      "bad news",
+      "recently",
+      "feeling",
+      "react"
+    ],
+    "sentenceStarters": [
+      "Some good news I heard recently was...",
+      "In contrast, some bad news was...",
+      "I felt... when I heard each one."
+    ],
+    "guidingQuestions": [
+      "What good news have you heard recently?",
+      "What bad news have you heard?",
+      "How did each make you feel?"
+    ]
+  },
+  {
+    "id": 225,
+    "level": "A1",
+    "category": "Current Events",
+    "prompt": "Talk about something new you learned this week.",
+    "vocabulary": [
+      "learn",
+      "new",
+      "week",
+      "discover",
+      "interesting",
+      "surprised"
+    ],
+    "sentenceStarters": [
+      "This week, I learned...",
+      "I found out about it when...",
+      "I think it is useful because..."
+    ],
+    "guidingQuestions": [
+      "What did you learn this week?",
+      "How did you learn it?",
+      "Why is it useful or interesting?"
+    ]
+  },
+  {
+    "id": 226,
+    "level": "A2",
+    "category": "Current Events",
+    "prompt": "Narrate a recent event you heard about that surprised you.",
+    "vocabulary": [
+      "narrate",
+      "surprised",
+      "event",
+      "recent",
+      "unexpected",
+      "reaction"
+    ],
+    "sentenceStarters": [
+      "I recently heard about an event when...",
+      "It surprised me because...",
+      "My reaction was..."
+    ],
+    "guidingQuestions": [
+      "What event surprised you?",
+      "Why was it unexpected?",
+      "How did you react when you heard it?"
+    ]
+  },
+  {
+    "id": 227,
+    "level": "A2",
+    "category": "Current Events",
+    "prompt": "Explain why it is useful to stay informed about what is happening around you.",
+    "vocabulary": [
+      "explain",
+      "informed",
+      "useful",
+      "aware",
+      "decision",
+      "understand"
+    ],
+    "sentenceStarters": [
+      "Staying informed is useful because...",
+      "For example, it helps you...",
+      "Without this knowledge, ..."
+    ],
+    "guidingQuestions": [
+      "Why do you think staying informed matters?",
+      "How does it help in daily decisions?",
+      "How do you personally stay informed?"
+    ]
+  },
+  {
+    "id": 228,
+    "level": "A2",
+    "category": "Current Events",
+    "prompt": "Compare how people got news in the past with how they get news today.",
+    "vocabulary": [
+      "compare",
+      "news",
+      "past",
+      "today",
+      "technology",
+      "changed"
+    ],
+    "sentenceStarters": [
+      "In the past, people got news by...",
+      "Today, however, people usually...",
+      "The biggest change is..."
+    ],
+    "guidingQuestions": [
+      "How did people get news before?",
+      "How do people get news now?",
+      "Which method do you think is better?"
+    ]
+  },
+  {
+    "id": 229,
+    "level": "A2",
+    "category": "Current Events",
+    "prompt": "Justify why some news stories are more important to know than others.",
+    "vocabulary": [
+      "justify",
+      "important",
+      "news",
+      "priority",
+      "relevant",
+      "opinion"
+    ],
+    "sentenceStarters": [
+      "I think some news is more important because...",
+      "For example, stories about... matter because...",
+      "Other stories are less important since..."
+    ],
+    "guidingQuestions": [
+      "What makes a news story important to you?",
+      "Can you give an example?",
+      "How do you decide what news to follow?"
+    ]
+  },
+  {
+    "id": 230,
+    "level": "A2",
+    "category": "Current Events",
+    "prompt": "Speculate about an event you think might happen in your community soon.",
+    "vocabulary": [
+      "speculate",
+      "predict",
+      "community",
+      "soon",
+      "imagine",
+      "possible"
+    ],
+    "sentenceStarters": [
+      "I think that soon, my community might...",
+      "This could happen because...",
+      "If it happens, people will probably..."
+    ],
+    "guidingQuestions": [
+      "What event do you predict?",
+      "What makes you think this?",
+      "How would people react to it?"
     ]
   }
 ]

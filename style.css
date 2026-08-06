@@ -339,6 +339,18 @@ ul { margin: 0; padding: 0; list-style: none; }
   color: #fff;
 }
 
+.chip.is-disabled,
+.chip:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  border-style: dashed;
+}
+
+.chip.is-disabled:hover,
+.chip:disabled:hover {
+  border-color: var(--border);
+}
+
 .form-hint {
   min-height: 20px;
   font-size: 0.85rem;
