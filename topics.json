@@ -5548,5 +5548,4805 @@
       "What makes you think this?",
       "How would people react to it?"
     ]
+  },
+  {
+    "id": 231,
+    "level": "B1",
+    "category": "Daily Life",
+    "prompt": "Narrate a day when your usual routine was completely disrupted by something unexpected.",
+    "vocabulary": [
+      "disrupted",
+      "unexpected",
+      "routine",
+      "adapt",
+      "cope",
+      "manage"
+    ],
+    "sentenceStarters": [
+      "My routine was disrupted when...",
+      "At first, I had to...",
+      "In the end, I managed to..."
+    ],
+    "guidingQuestions": [
+      "What caused the disruption?",
+      "How did you adapt to the change?",
+      "What did you learn from that day?"
+    ]
+  },
+  {
+    "id": 232,
+    "level": "B1",
+    "category": "Daily Life",
+    "prompt": "Explain the strategies you use to balance personal time with daily responsibilities.",
+    "vocabulary": [
+      "balance",
+      "responsibility",
+      "strategy",
+      "prioritize",
+      "manage",
+      "personal time"
+    ],
+    "sentenceStarters": [
+      "To balance my time, I usually...",
+      "One strategy that works for me is...",
+      "This helps me because..."
+    ],
+    "guidingQuestions": [
+      "What responsibilities take up most of your time?",
+      "How do you make time for yourself?",
+      "What happens when the balance is off?"
+    ]
+  },
+  {
+    "id": 233,
+    "level": "B1",
+    "category": "Daily Life",
+    "prompt": "Compare the pace of life in a big city with the pace of life in a small town.",
+    "vocabulary": [
+      "pace",
+      "compare",
+      "hectic",
+      "relaxed",
+      "convenience",
+      "community"
+    ],
+    "sentenceStarters": [
+      "Life in a big city tends to be...",
+      "In a small town, however, life is usually...",
+      "One key difference is..."
+    ],
+    "guidingQuestions": [
+      "What is different about the pace in each place?",
+      "Which pace of life suits you better?",
+      "What would you miss if you moved from one to the other?"
+    ]
+  },
+  {
+    "id": 234,
+    "level": "B1",
+    "category": "Daily Life",
+    "prompt": "Reflect on how your priorities in daily life have shifted over the past few years.",
+    "vocabulary": [
+      "reflect",
+      "priorities",
+      "shifted",
+      "values",
+      "matured",
+      "important"
+    ],
+    "sentenceStarters": [
+      "A few years ago, my priority was...",
+      "Now, however, I focus more on...",
+      "This shift happened because..."
+    ],
+    "guidingQuestions": [
+      "What used to be your main priority?",
+      "What is your priority now?",
+      "What caused this change?"
+    ]
+  },
+  {
+    "id": 235,
+    "level": "B1",
+    "category": "Daily Life",
+    "prompt": "What would you do if you suddenly had an extra two hours every day?",
+    "vocabulary": [
+      "extra time",
+      "spend",
+      "opportunity",
+      "productive",
+      "leisure",
+      "decide"
+    ],
+    "sentenceStarters": [
+      "If I had two extra hours, I would probably...",
+      "I would use this time to...",
+      "This would benefit me because..."
+    ],
+    "guidingQuestions": [
+      "How would you spend this extra time?",
+      "Would you use it for work or leisure?",
+      "How might this change your daily life?"
+    ]
+  },
+  {
+    "id": 236,
+    "level": "B1",
+    "category": "Daily Life",
+    "prompt": "Justify why it is worth setting personal goals, even small ones, for everyday life.",
+    "vocabulary": [
+      "justify",
+      "personal goal",
+      "motivation",
+      "achieve",
+      "progress",
+      "worthwhile"
+    ],
+    "sentenceStarters": [
+      "I think setting goals is worth it because...",
+      "Even small goals can...",
+      "Without goals, people often..."
+    ],
+    "guidingQuestions": [
+      "Why do you think goals matter?",
+      "Can you give an example of a small goal?",
+      "How do goals affect motivation?"
+    ]
+  },
+  {
+    "id": 237,
+    "level": "B2",
+    "category": "Daily Life",
+    "prompt": "Analyze the factors that make some people more organized than others in their daily lives.",
+    "vocabulary": [
+      "analyze",
+      "organized",
+      "factor",
+      "discipline",
+      "habit",
+      "structure"
+    ],
+    "sentenceStarters": [
+      "One key factor seems to be...",
+      "Another important influence is...",
+      "Overall, organization often depends on..."
+    ],
+    "guidingQuestions": [
+      "What habits do organized people usually share?",
+      "How much of this is personality versus habit?",
+      "Can disorganized people realistically change?"
+    ]
+  },
+  {
+    "id": 238,
+    "level": "B2",
+    "category": "Daily Life",
+    "prompt": "Evaluate whether modern life leaves people with enough time for themselves.",
+    "vocabulary": [
+      "evaluate",
+      "modern life",
+      "sufficient",
+      "demand",
+      "leisure",
+      "overwhelmed"
+    ],
+    "sentenceStarters": [
+      "In my view, modern life...",
+      "On one hand, ..., but on the other hand...",
+      "Overall, I would say that..."
+    ],
+    "guidingQuestions": [
+      "What demands take up most people's time today?",
+      "Do you think this is different from previous generations?",
+      "What could help people find more time for themselves?"
+    ]
+  },
+  {
+    "id": 239,
+    "level": "B2",
+    "category": "Daily Life",
+    "prompt": "Argue for or against the idea that a strict daily routine leads to a more successful life.",
+    "vocabulary": [
+      "argue",
+      "strict routine",
+      "discipline",
+      "flexibility",
+      "successful",
+      "structure"
+    ],
+    "sentenceStarters": [
+      "I would argue that a strict routine...",
+      "One reason for this view is...",
+      "However, some might disagree because..."
+    ],
+    "guidingQuestions": [
+      "What are the benefits of a strict routine?",
+      "What are the drawbacks?",
+      "Do you think success depends more on routine or flexibility?"
+    ]
+  },
+  {
+    "id": 240,
+    "level": "B2",
+    "category": "Daily Life",
+    "prompt": "Hypothesize how your daily life would be different if you lived in a completely different climate.",
+    "vocabulary": [
+      "hypothesize",
+      "climate",
+      "adapt",
+      "lifestyle",
+      "imagine",
+      "adjust"
+    ],
+    "sentenceStarters": [
+      "If I lived in a different climate, I imagine that...",
+      "My routine would probably change because...",
+      "One thing I would have to adjust is..."
+    ],
+    "guidingQuestions": [
+      "What climate are you imagining?",
+      "What daily habits would need to change?",
+      "What would you miss most about your current climate?"
+    ]
+  },
+  {
+    "id": 241,
+    "level": "B2",
+    "category": "Daily Life",
+    "prompt": "Interpret what someone's daily habits might reveal about their personality.",
+    "vocabulary": [
+      "interpret",
+      "habit",
+      "personality",
+      "reveal",
+      "reflect",
+      "trait"
+    ],
+    "sentenceStarters": [
+      "I think someone's habits can reveal...",
+      "For example, a person who always... might be...",
+      "This is because daily habits often reflect..."
+    ],
+    "guidingQuestions": [
+      "What habit do you think reveals the most about a person?",
+      "Do you agree that habits reflect personality?",
+      "Can habits be misleading indicators?"
+    ]
+  },
+  {
+    "id": 242,
+    "level": "B2",
+    "category": "Daily Life",
+    "prompt": "Reflect on a lesson about time management that you learned the hard way.",
+    "vocabulary": [
+      "reflect",
+      "time management",
+      "lesson",
+      "mistake",
+      "learn",
+      "consequence"
+    ],
+    "sentenceStarters": [
+      "I learned an important lesson when...",
+      "At the time, I didn't realize that...",
+      "Since then, I have..."
+    ],
+    "guidingQuestions": [
+      "What happened that taught you this lesson?",
+      "How did it affect you at the time?",
+      "How has it changed your behavior since?"
+    ]
+  },
+  {
+    "id": 243,
+    "level": "B1",
+    "category": "Food",
+    "prompt": "Narrate an experience of trying a food you were initially unsure about.",
+    "vocabulary": [
+      "initially",
+      "unsure",
+      "taste",
+      "unfamiliar",
+      "surprised",
+      "reaction"
+    ],
+    "sentenceStarters": [
+      "I remember trying... for the first time.",
+      "At first, I felt unsure because...",
+      "In the end, my reaction was..."
+    ],
+    "guidingQuestions": [
+      "What food are you describing?",
+      "Why were you unsure about it at first?",
+      "Would you try it again?"
+    ]
+  },
+  {
+    "id": 244,
+    "level": "B1",
+    "category": "Food",
+    "prompt": "Explain how food traditions are passed down within families.",
+    "vocabulary": [
+      "tradition",
+      "passed down",
+      "generation",
+      "recipe",
+      "family",
+      "custom"
+    ],
+    "sentenceStarters": [
+      "Food traditions are usually passed down by...",
+      "For example, in my family, ...",
+      "This helps preserve..."
+    ],
+    "guidingQuestions": [
+      "How are food traditions shared in your family?",
+      "What role do older generations play?",
+      "Why do you think this matters?"
+    ]
+  },
+  {
+    "id": 245,
+    "level": "B1",
+    "category": "Food",
+    "prompt": "Compare fresh, home-cooked meals with pre-packaged convenience food.",
+    "vocabulary": [
+      "compare",
+      "home-cooked",
+      "convenience",
+      "nutritious",
+      "preparation",
+      "quality"
+    ],
+    "sentenceStarters": [
+      "Home-cooked meals are usually...",
+      "Convenience food, on the other hand, is...",
+      "The main trade-off is..."
+    ],
+    "guidingQuestions": [
+      "What are the advantages of home-cooked meals?",
+      "What makes convenience food appealing?",
+      "Which do you choose more often, and why?"
+    ]
+  },
+  {
+    "id": 246,
+    "level": "B1",
+    "category": "Food",
+    "prompt": "Speculate about how eating habits might change as more people move to cities.",
+    "vocabulary": [
+      "speculate",
+      "urban",
+      "eating habit",
+      "shift",
+      "convenience",
+      "lifestyle"
+    ],
+    "sentenceStarters": [
+      "As more people move to cities, eating habits might...",
+      "This could happen because...",
+      "One possible result is..."
+    ],
+    "guidingQuestions": [
+      "What changes do you predict?",
+      "Why might city life affect what people eat?",
+      "Do you think this change would be positive or negative?"
+    ]
+  },
+  {
+    "id": 247,
+    "level": "B1",
+    "category": "Food",
+    "prompt": "Give your opinion on whether cooking is a skill everyone should learn.",
+    "vocabulary": [
+      "opinion",
+      "essential skill",
+      "independence",
+      "necessity",
+      "learn",
+      "basic"
+    ],
+    "sentenceStarters": [
+      "In my opinion, cooking is...",
+      "I think this because...",
+      "However, some people might argue that..."
+    ],
+    "guidingQuestions": [
+      "Why do you think cooking is or isn't essential?",
+      "At what age should people learn to cook?",
+      "What are the consequences of not knowing how to cook?"
+    ]
+  },
+  {
+    "id": 248,
+    "level": "B1",
+    "category": "Food",
+    "prompt": "What advice would you give someone who wants to eat healthier but has very little time to cook?",
+    "vocabulary": [
+      "advice",
+      "healthy eating",
+      "time-saving",
+      "practical",
+      "solution",
+      "meal prep"
+    ],
+    "sentenceStarters": [
+      "My advice would be to...",
+      "One practical solution is...",
+      "This works well because..."
+    ],
+    "guidingQuestions": [
+      "What is the biggest obstacle for this person?",
+      "What simple change could make the biggest difference?",
+      "How realistic is your advice for a busy schedule?"
+    ]
+  },
+  {
+    "id": 249,
+    "level": "B2",
+    "category": "Food",
+    "prompt": "Analyze why food often plays such an important role in cultural identity.",
+    "vocabulary": [
+      "analyze",
+      "cultural identity",
+      "significance",
+      "heritage",
+      "symbolic",
+      "belonging"
+    ],
+    "sentenceStarters": [
+      "Food plays a role in identity because...",
+      "For instance, certain dishes symbolize...",
+      "This connection is strong because..."
+    ],
+    "guidingQuestions": [
+      "Can you give an example from your own culture?",
+      "How does sharing food strengthen identity?",
+      "Does this connection change as cultures mix?"
+    ]
+  },
+  {
+    "id": 250,
+    "level": "B2",
+    "category": "Food",
+    "prompt": "Evaluate the environmental impact of the food choices people make every day.",
+    "vocabulary": [
+      "evaluate",
+      "environmental impact",
+      "sustainable",
+      "footprint",
+      "consumption",
+      "resource"
+    ],
+    "sentenceStarters": [
+      "The environmental impact of food choices is...",
+      "For example, producing... requires...",
+      "Overall, I would evaluate this as..."
+    ],
+    "guidingQuestions": [
+      "Which food choices have the biggest environmental impact?",
+      "How aware are most people of this impact?",
+      "What changes could reduce this impact?"
+    ]
+  },
+  {
+    "id": 251,
+    "level": "B2",
+    "category": "Food",
+    "prompt": "Argue for or against the claim that fast food culture has weakened family mealtime traditions.",
+    "vocabulary": [
+      "argue",
+      "fast food culture",
+      "tradition",
+      "convenience",
+      "weaken",
+      "claim"
+    ],
+    "sentenceStarters": [
+      "I would argue that fast food culture has...",
+      "One piece of evidence for this is...",
+      "On the other hand, some would say..."
+    ],
+    "guidingQuestions": [
+      "How has fast food changed daily routines?",
+      "Do you think family mealtimes are less common now?",
+      "What other factors might explain this change?"
+    ]
+  },
+  {
+    "id": 252,
+    "level": "B2",
+    "category": "Food",
+    "prompt": "Hypothesize how global food trends might look twenty years from now.",
+    "vocabulary": [
+      "hypothesize",
+      "global trend",
+      "future",
+      "innovation",
+      "sustainable",
+      "shift"
+    ],
+    "sentenceStarters": [
+      "Twenty years from now, food trends might...",
+      "This could be driven by...",
+      "One likely change is..."
+    ],
+    "guidingQuestions": [
+      "What forces are shaping food trends today?",
+      "How might technology influence what we eat?",
+      "Do you think these changes will be positive?"
+    ]
+  },
+  {
+    "id": 253,
+    "level": "B2",
+    "category": "Food",
+    "prompt": "Interpret why certain dishes become popular across different countries and cultures.",
+    "vocabulary": [
+      "interpret",
+      "popularity",
+      "global appeal",
+      "adapt",
+      "cultural exchange",
+      "trend"
+    ],
+    "sentenceStarters": [
+      "I think dishes become globally popular because...",
+      "For example, ... has spread because...",
+      "This suggests that..."
+    ],
+    "guidingQuestions": [
+      "Can you think of a dish that became popular worldwide?",
+      "What made it appealing outside its original culture?",
+      "Does global popularity change the dish itself?"
+    ]
+  },
+  {
+    "id": 254,
+    "level": "B2",
+    "category": "Food",
+    "prompt": "Reflect on how your own taste in food has evolved as you have grown older.",
+    "vocabulary": [
+      "reflect",
+      "evolved",
+      "taste",
+      "preference",
+      "changed",
+      "maturity"
+    ],
+    "sentenceStarters": [
+      "When I was younger, I used to prefer...",
+      "Now, however, my taste has changed because...",
+      "I think this happened because..."
+    ],
+    "guidingQuestions": [
+      "What foods did you dislike as a child but enjoy now?",
+      "What caused this change in taste?",
+      "Do you think your taste will keep changing?"
+    ]
+  },
+  {
+    "id": 255,
+    "level": "B1",
+    "category": "Travel",
+    "prompt": "Narrate a journey where things did not go according to plan.",
+    "vocabulary": [
+      "journey",
+      "according to plan",
+      "unexpected",
+      "delay",
+      "adjust",
+      "resolve"
+    ],
+    "sentenceStarters": [
+      "During this journey, something went wrong when...",
+      "At that moment, I had to...",
+      "In the end, the situation was resolved by..."
+    ],
+    "guidingQuestions": [
+      "What went wrong during the journey?",
+      "How did you handle the situation?",
+      "What did you learn from the experience?"
+    ]
+  },
+  {
+    "id": 256,
+    "level": "B1",
+    "category": "Travel",
+    "prompt": "Explain what you consider before deciding on a travel destination.",
+    "vocabulary": [
+      "consider",
+      "destination",
+      "budget",
+      "climate",
+      "priority",
+      "research"
+    ],
+    "sentenceStarters": [
+      "Before choosing a destination, I usually consider...",
+      "One important factor is...",
+      "I also think about..."
+    ],
+    "guidingQuestions": [
+      "What factors matter most to you?",
+      "How much research do you usually do beforehand?",
+      "Has this changed how you choose destinations over time?"
+    ]
+  },
+  {
+    "id": 257,
+    "level": "B1",
+    "category": "Travel",
+    "prompt": "Compare the experience of traveling for leisure with traveling for work.",
+    "vocabulary": [
+      "compare",
+      "leisure",
+      "business travel",
+      "relaxing",
+      "structured",
+      "purpose"
+    ],
+    "sentenceStarters": [
+      "Traveling for leisure usually feels...",
+      "Traveling for work, however, tends to be...",
+      "The main difference for me is..."
+    ],
+    "guidingQuestions": [
+      "What makes leisure travel different from work travel?",
+      "Which do you find more enjoyable?",
+      "Can work travel ever feel like leisure?"
+    ]
+  },
+  {
+    "id": 258,
+    "level": "B1",
+    "category": "Travel",
+    "prompt": "Speculate about how travel might change if long-distance transportation became much cheaper.",
+    "vocabulary": [
+      "speculate",
+      "long-distance",
+      "transportation",
+      "affordable",
+      "accessible",
+      "impact"
+    ],
+    "sentenceStarters": [
+      "If transportation became cheaper, travel might...",
+      "This could lead to...",
+      "One likely effect would be..."
+    ],
+    "guidingQuestions": [
+      "How would cheaper transportation change people's habits?",
+      "What positive effects might this bring?",
+      "What challenges could arise from this change?"
+    ]
+  },
+  {
+    "id": 259,
+    "level": "B1",
+    "category": "Travel",
+    "prompt": "Recommend a type of trip for someone who has never traveled outside their own country.",
+    "vocabulary": [
+      "recommend",
+      "first-time traveler",
+      "comfortable",
+      "guided",
+      "experience",
+      "confidence"
+    ],
+    "sentenceStarters": [
+      "I would recommend that they start with...",
+      "This type of trip works well because...",
+      "It would help them feel..."
+    ],
+    "guidingQuestions": [
+      "What type of trip would you recommend?",
+      "Why is it a good starting point?",
+      "What advice would help them feel more confident?"
+    ]
+  },
+  {
+    "id": 260,
+    "level": "B1",
+    "category": "Travel",
+    "prompt": "Give your opinion on whether it is better to plan a trip in detail or travel spontaneously.",
+    "vocabulary": [
+      "opinion",
+      "plan",
+      "spontaneous",
+      "flexibility",
+      "structure",
+      "prefer"
+    ],
+    "sentenceStarters": [
+      "In my opinion, it is better to...",
+      "I think this because...",
+      "However, the other approach also has..."
+    ],
+    "guidingQuestions": [
+      "What are the advantages of planning ahead?",
+      "What are the advantages of spontaneity?",
+      "Which approach do you usually prefer?"
+    ]
+  },
+  {
+    "id": 261,
+    "level": "B2",
+    "category": "Travel",
+    "prompt": "Analyze the reasons why some people prefer guided tours while others prefer independent travel.",
+    "vocabulary": [
+      "analyze",
+      "guided tour",
+      "independent travel",
+      "preference",
+      "structure",
+      "autonomy"
+    ],
+    "sentenceStarters": [
+      "People who prefer guided tours often value...",
+      "Those who travel independently, on the other hand, tend to...",
+      "This difference likely comes from..."
+    ],
+    "guidingQuestions": [
+      "What does each type of traveler value most?",
+      "Which type of traveler are you, and why?",
+      "Does the destination affect which style is better?"
+    ]
+  },
+  {
+    "id": 262,
+    "level": "B2",
+    "category": "Travel",
+    "prompt": "Evaluate the benefits and drawbacks of tourism for local communities.",
+    "vocabulary": [
+      "evaluate",
+      "tourism",
+      "local community",
+      "economy",
+      "drawback",
+      "sustainable"
+    ],
+    "sentenceStarters": [
+      "Tourism can benefit local communities by...",
+      "However, it can also cause problems such as...",
+      "Overall, I would evaluate the impact as..."
+    ],
+    "guidingQuestions": [
+      "What benefits does tourism typically bring?",
+      "What negative effects can tourism have?",
+      "How can these drawbacks be reduced?"
+    ]
+  },
+  {
+    "id": 263,
+    "level": "B2",
+    "category": "Travel",
+    "prompt": "Argue for or against the idea that travel genuinely broadens a person's perspective.",
+    "vocabulary": [
+      "argue",
+      "broaden",
+      "perspective",
+      "exposure",
+      "genuine",
+      "assumption"
+    ],
+    "sentenceStarters": [
+      "I would argue that travel genuinely...",
+      "One reason for this is...",
+      "On the other hand, some might say that..."
+    ],
+    "guidingQuestions": [
+      "Does simply visiting a place change how someone thinks?",
+      "What kind of travel is most likely to broaden perspective?",
+      "Can someone travel without gaining new understanding?"
+    ]
+  },
+  {
+    "id": 264,
+    "level": "B2",
+    "category": "Travel",
+    "prompt": "Hypothesize how tourism in your country might change over the next decade.",
+    "vocabulary": [
+      "hypothesize",
+      "tourism",
+      "trend",
+      "decade",
+      "forecast",
+      "development"
+    ],
+    "sentenceStarters": [
+      "Over the next decade, tourism might...",
+      "This could be influenced by...",
+      "One likely change is..."
+    ],
+    "guidingQuestions": [
+      "What trends are already visible in tourism today?",
+      "What could drive changes in the next decade?",
+      "How might local communities be affected?"
+    ]
+  },
+  {
+    "id": 265,
+    "level": "B2",
+    "category": "Travel",
+    "prompt": "Interpret what a person's choice of travel destination might say about their personality.",
+    "vocabulary": [
+      "interpret",
+      "personality",
+      "destination",
+      "adventurous",
+      "preference",
+      "reveal"
+    ],
+    "sentenceStarters": [
+      "I think someone who chooses... might be...",
+      "This is because this kind of trip usually requires...",
+      "On the other hand, someone who prefers... might value..."
+    ],
+    "guidingQuestions": [
+      "What does an adventurous destination suggest about a traveler?",
+      "What does a relaxing destination suggest?",
+      "Do you think this interpretation is always accurate?"
+    ]
+  },
+  {
+    "id": 266,
+    "level": "B2",
+    "category": "Travel",
+    "prompt": "Reflect on a trip that changed the way you see the world in some way.",
+    "vocabulary": [
+      "reflect",
+      "perspective",
+      "meaningful",
+      "insight",
+      "change",
+      "impact"
+    ],
+    "sentenceStarters": [
+      "A trip that changed my perspective was...",
+      "Before this trip, I used to think...",
+      "Afterward, I realized..."
+    ],
+    "guidingQuestions": [
+      "What happened during this trip?",
+      "What did you understand differently afterward?",
+      "How has this affected your life since?"
+    ]
+  },
+  {
+    "id": 267,
+    "level": "B1",
+    "category": "Technology",
+    "prompt": "Narrate a situation where technology made a task much easier for you.",
+    "vocabulary": [
+      "situation",
+      "task",
+      "simplify",
+      "efficient",
+      "convenient",
+      "solution"
+    ],
+    "sentenceStarters": [
+      "Recently, technology helped me when...",
+      "Before using it, the task was...",
+      "Afterward, everything became..."
+    ],
+    "guidingQuestions": [
+      "What task were you trying to complete?",
+      "How did technology help?",
+      "How much time or effort did it save?"
+    ]
+  },
+  {
+    "id": 268,
+    "level": "B1",
+    "category": "Technology",
+    "prompt": "Explain how you decide whether a new gadget or app is worth using.",
+    "vocabulary": [
+      "decide",
+      "gadget",
+      "worth",
+      "practical",
+      "review",
+      "necessity"
+    ],
+    "sentenceStarters": [
+      "Before trying a new gadget, I usually...",
+      "I consider factors such as...",
+      "If it doesn't meet my needs, I..."
+    ],
+    "guidingQuestions": [
+      "What factors matter most to you?",
+      "Do you read reviews before deciding?",
+      "Have you ever regretted a purchase?"
+    ]
+  },
+  {
+    "id": 269,
+    "level": "B1",
+    "category": "Technology",
+    "prompt": "Compare how people your age use technology with how older generations use it.",
+    "vocabulary": [
+      "compare",
+      "generation",
+      "usage",
+      "familiarity",
+      "adapt",
+      "habit"
+    ],
+    "sentenceStarters": [
+      "People my age tend to use technology for...",
+      "Older generations, however, often use it for...",
+      "One key difference is..."
+    ],
+    "guidingQuestions": [
+      "What differences have you noticed?",
+      "Why do you think these differences exist?",
+      "Do you think this gap is shrinking?"
+    ]
+  },
+  {
+    "id": 270,
+    "level": "B1",
+    "category": "Technology",
+    "prompt": "Speculate about a piece of technology that might become common in the next ten years.",
+    "vocabulary": [
+      "speculate",
+      "innovation",
+      "common",
+      "prediction",
+      "emerge",
+      "future"
+    ],
+    "sentenceStarters": [
+      "In the next ten years, I think... will become common.",
+      "This could happen because...",
+      "It would likely change..."
+    ],
+    "guidingQuestions": [
+      "What technology are you predicting?",
+      "What makes you think it will become common?",
+      "How might it change daily life?"
+    ]
+  },
+  {
+    "id": 271,
+    "level": "B1",
+    "category": "Technology",
+    "prompt": "Give your opinion on whether people rely too much on technology in daily life.",
+    "vocabulary": [
+      "opinion",
+      "rely",
+      "dependent",
+      "balance",
+      "excessive",
+      "necessary"
+    ],
+    "sentenceStarters": [
+      "In my opinion, people rely on technology...",
+      "For example, many people cannot...",
+      "However, technology also allows us to..."
+    ],
+    "guidingQuestions": [
+      "In what ways do people rely on technology most?",
+      "Is this reliance a problem, in your view?",
+      "How could people find a better balance?"
+    ]
+  },
+  {
+    "id": 272,
+    "level": "B1",
+    "category": "Technology",
+    "prompt": "What would you suggest to someone who feels overwhelmed by constant notifications?",
+    "vocabulary": [
+      "suggest",
+      "overwhelmed",
+      "notification",
+      "manage",
+      "reduce",
+      "focus"
+    ],
+    "sentenceStarters": [
+      "I would suggest that they...",
+      "This could help because...",
+      "A simple first step would be..."
+    ],
+    "guidingQuestions": [
+      "Why do notifications feel overwhelming for many people?",
+      "What practical steps could help?",
+      "How might this improve their daily life?"
+    ]
+  },
+  {
+    "id": 273,
+    "level": "B2",
+    "category": "Technology",
+    "prompt": "Analyze how technology has changed the way people build and maintain relationships.",
+    "vocabulary": [
+      "analyze",
+      "relationship",
+      "maintain",
+      "connection",
+      "communication",
+      "impact"
+    ],
+    "sentenceStarters": [
+      "Technology has changed relationships by...",
+      "For example, it now allows people to...",
+      "However, it may also affect relationships by..."
+    ],
+    "guidingQuestions": [
+      "What positive changes have occurred?",
+      "What potential downsides exist?",
+      "Do you think relationships today are stronger or weaker because of technology?"
+    ]
+  },
+  {
+    "id": 274,
+    "level": "B2",
+    "category": "Technology",
+    "prompt": "Evaluate whether the convenience technology offers outweighs the problems it creates.",
+    "vocabulary": [
+      "evaluate",
+      "convenience",
+      "outweigh",
+      "drawback",
+      "trade-off",
+      "balance"
+    ],
+    "sentenceStarters": [
+      "Technology offers convenience such as...",
+      "However, it also creates problems like...",
+      "Overall, I would evaluate this by saying..."
+    ],
+    "guidingQuestions": [
+      "What conveniences do you value most?",
+      "What problems concern you most?",
+      "How would you weigh these against each other?"
+    ]
+  },
+  {
+    "id": 275,
+    "level": "B2",
+    "category": "Technology",
+    "prompt": "Argue for or against stricter limits on screen time for teenagers.",
+    "vocabulary": [
+      "argue",
+      "screen time",
+      "limit",
+      "regulation",
+      "responsibility",
+      "wellbeing"
+    ],
+    "sentenceStarters": [
+      "I would argue that stricter limits are...",
+      "One reason for this position is...",
+      "However, opponents might argue that..."
+    ],
+    "guidingQuestions": [
+      "What effects can excessive screen time have?",
+      "Who should be responsible for setting limits?",
+      "Are strict rules the best solution?"
+    ]
+  },
+  {
+    "id": 276,
+    "level": "B2",
+    "category": "Technology",
+    "prompt": "Hypothesize how a major technological breakthrough might change everyday life.",
+    "vocabulary": [
+      "hypothesize",
+      "breakthrough",
+      "transform",
+      "everyday life",
+      "impact",
+      "scenario"
+    ],
+    "sentenceStarters": [
+      "If this breakthrough happened, everyday life might...",
+      "One major change would likely be...",
+      "This could also affect..."
+    ],
+    "guidingQuestions": [
+      "What kind of breakthrough are you imagining?",
+      "How would it change daily routines?",
+      "What challenges might it create?"
+    ]
+  },
+  {
+    "id": 277,
+    "level": "B2",
+    "category": "Technology",
+    "prompt": "Interpret why some people resist adopting new technology even when it seems beneficial.",
+    "vocabulary": [
+      "interpret",
+      "resist",
+      "adopt",
+      "hesitation",
+      "comfort zone",
+      "reason"
+    ],
+    "sentenceStarters": [
+      "I think people resist new technology because...",
+      "For some, the main reason is...",
+      "This resistance often comes from..."
+    ],
+    "guidingQuestions": [
+      "What reasons might explain this resistance?",
+      "Is this resistance always unreasonable?",
+      "How could this hesitation be addressed?"
+    ]
+  },
+  {
+    "id": 278,
+    "level": "B2",
+    "category": "Technology",
+    "prompt": "Reflect on how your relationship with technology has changed over time.",
+    "vocabulary": [
+      "reflect",
+      "relationship with technology",
+      "changed",
+      "dependence",
+      "awareness",
+      "habit"
+    ],
+    "sentenceStarters": [
+      "A few years ago, I used technology mainly for...",
+      "Now, however, my use has changed because...",
+      "I have become more aware of..."
+    ],
+    "guidingQuestions": [
+      "How has your use of technology evolved?",
+      "What caused this change?",
+      "Are you satisfied with your current relationship with technology?"
+    ]
+  },
+  {
+    "id": 279,
+    "level": "B1",
+    "category": "Health",
+    "prompt": "Narrate a time when you made a real effort to improve a health habit.",
+    "vocabulary": [
+      "effort",
+      "improve",
+      "habit",
+      "commitment",
+      "progress",
+      "challenge"
+    ],
+    "sentenceStarters": [
+      "I decided to improve my health when...",
+      "The biggest challenge was...",
+      "Over time, I noticed..."
+    ],
+    "guidingQuestions": [
+      "What habit did you try to improve?",
+      "What motivated you to start?",
+      "What results did you notice?"
+    ]
+  },
+  {
+    "id": 280,
+    "level": "B1",
+    "category": "Health",
+    "prompt": "Explain the connection between good sleep and daily performance.",
+    "vocabulary": [
+      "connection",
+      "sleep",
+      "performance",
+      "concentration",
+      "energy",
+      "affect"
+    ],
+    "sentenceStarters": [
+      "Good sleep affects performance by...",
+      "When I don't sleep well, I notice that...",
+      "This is because sleep helps..."
+    ],
+    "guidingQuestions": [
+      "How does sleep affect your own performance?",
+      "What happens when you don't get enough sleep?",
+      "What helps you sleep better?"
+    ]
+  },
+  {
+    "id": 281,
+    "level": "B1",
+    "category": "Health",
+    "prompt": "Compare traditional exercise like running with newer trends like fitness apps or classes.",
+    "vocabulary": [
+      "compare",
+      "traditional exercise",
+      "fitness trend",
+      "motivation",
+      "structure",
+      "convenience"
+    ],
+    "sentenceStarters": [
+      "Traditional exercise like running is usually...",
+      "Newer trends, such as fitness apps, tend to be...",
+      "I personally prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What are the advantages of traditional exercise?",
+      "What are the advantages of newer fitness trends?",
+      "Which motivates you more?"
+    ]
+  },
+  {
+    "id": 282,
+    "level": "B1",
+    "category": "Health",
+    "prompt": "Speculate about how people's attitudes toward health might change in the future.",
+    "vocabulary": [
+      "speculate",
+      "attitude",
+      "future",
+      "awareness",
+      "shift",
+      "priority"
+    ],
+    "sentenceStarters": [
+      "In the future, people's attitudes toward health might...",
+      "This could happen because...",
+      "One likely change is..."
+    ],
+    "guidingQuestions": [
+      "What is already changing about how people view health?",
+      "What might drive further change?",
+      "Would this change be positive overall?"
+    ]
+  },
+  {
+    "id": 283,
+    "level": "B1",
+    "category": "Health",
+    "prompt": "Give your opinion on whether mental health should be discussed as openly as physical health.",
+    "vocabulary": [
+      "opinion",
+      "mental health",
+      "stigma",
+      "openly",
+      "awareness",
+      "support"
+    ],
+    "sentenceStarters": [
+      "In my opinion, mental health should be discussed...",
+      "I believe this because...",
+      "However, some people might feel..."
+    ],
+    "guidingQuestions": [
+      "Why do you think this topic is sometimes avoided?",
+      "What benefits come from talking about it openly?",
+      "How has this changed in recent years?"
+    ]
+  },
+  {
+    "id": 284,
+    "level": "B1",
+    "category": "Health",
+    "prompt": "What would you recommend to someone who wants to be more active but dislikes going to the gym?",
+    "vocabulary": [
+      "recommend",
+      "active",
+      "alternative",
+      "enjoyable",
+      "motivation",
+      "practical"
+    ],
+    "sentenceStarters": [
+      "I would recommend that they try...",
+      "This alternative works well because...",
+      "It could also help them by..."
+    ],
+    "guidingQuestions": [
+      "What alternatives to the gym exist?",
+      "Why might these alternatives suit this person better?",
+      "How can someone stay motivated without a gym?"
+    ]
+  },
+  {
+    "id": 285,
+    "level": "B2",
+    "category": "Health",
+    "prompt": "Analyze why stress affects people differently depending on their lifestyle.",
+    "vocabulary": [
+      "analyze",
+      "stress",
+      "lifestyle",
+      "resilience",
+      "coping mechanism",
+      "impact"
+    ],
+    "sentenceStarters": [
+      "Stress affects people differently because...",
+      "For example, someone with... might experience...",
+      "This suggests that lifestyle plays a role by..."
+    ],
+    "guidingQuestions": [
+      "What lifestyle factors influence how people handle stress?",
+      "Can you give an example from your own experience?",
+      "What coping methods seem most effective?"
+    ]
+  },
+  {
+    "id": 286,
+    "level": "B2",
+    "category": "Health",
+    "prompt": "Evaluate whether workplaces do enough to support employees' mental health.",
+    "vocabulary": [
+      "evaluate",
+      "workplace",
+      "support",
+      "mental health",
+      "policy",
+      "responsibility"
+    ],
+    "sentenceStarters": [
+      "Many workplaces currently offer...",
+      "However, this is often not enough because...",
+      "Overall, I would evaluate current efforts as..."
+    ],
+    "guidingQuestions": [
+      "What support do workplaces typically provide?",
+      "What is still missing, in your view?",
+      "What changes would make a real difference?"
+    ]
+  },
+  {
+    "id": 287,
+    "level": "B2",
+    "category": "Health",
+    "prompt": "Argue for or against the idea that a healthy lifestyle should be a personal choice rather than something encouraged by governments.",
+    "vocabulary": [
+      "argue",
+      "personal choice",
+      "government",
+      "encourage",
+      "responsibility",
+      "policy"
+    ],
+    "sentenceStarters": [
+      "I would argue that this should be...",
+      "One reason for this position is...",
+      "On the other hand, some would argue that..."
+    ],
+    "guidingQuestions": [
+      "What role should individuals play in their own health?",
+      "What role, if any, should governments play?",
+      "Where should the line be drawn?"
+    ]
+  },
+  {
+    "id": 288,
+    "level": "B2",
+    "category": "Health",
+    "prompt": "Hypothesize how healthcare might change if wearable devices become part of everyday medical monitoring.",
+    "vocabulary": [
+      "hypothesize",
+      "wearable device",
+      "monitoring",
+      "healthcare",
+      "prevention",
+      "data"
+    ],
+    "sentenceStarters": [
+      "If wearable devices became common in healthcare, doctors might...",
+      "This could allow patients to...",
+      "One possible benefit would be..."
+    ],
+    "guidingQuestions": [
+      "How could constant monitoring change diagnosis and treatment?",
+      "What concerns might this raise?",
+      "Would you be comfortable using such a device?"
+    ]
+  },
+  {
+    "id": 289,
+    "level": "B2",
+    "category": "Health",
+    "prompt": "Interpret what it might mean when someone consistently neglects their own health.",
+    "vocabulary": [
+      "interpret",
+      "neglect",
+      "consistently",
+      "underlying",
+      "priority",
+      "signal"
+    ],
+    "sentenceStarters": [
+      "I think this behavior might suggest...",
+      "It could also be a sign that...",
+      "This is often connected to..."
+    ],
+    "guidingQuestions": [
+      "What underlying reasons might explain this behavior?",
+      "How could someone be encouraged to change this pattern?",
+      "Have you seen this pattern in someone you know?"
+    ]
+  },
+  {
+    "id": 290,
+    "level": "B2",
+    "category": "Health",
+    "prompt": "Reflect on a moment when you realized the importance of taking care of your health.",
+    "vocabulary": [
+      "reflect",
+      "realize",
+      "importance",
+      "turning point",
+      "priority",
+      "awareness"
+    ],
+    "sentenceStarters": [
+      "I realized this was important when...",
+      "Before that moment, I used to...",
+      "Since then, I have..."
+    ],
+    "guidingQuestions": [
+      "What happened that made you realize this?",
+      "How did your behavior change afterward?",
+      "What advice would you give your younger self?"
+    ]
+  },
+  {
+    "id": 291,
+    "level": "B1",
+    "category": "Books",
+    "prompt": "Narrate the experience of finishing a book that stayed with you long after you finished it.",
+    "vocabulary": [
+      "stayed with you",
+      "impact",
+      "memorable",
+      "finish",
+      "reflect",
+      "impression"
+    ],
+    "sentenceStarters": [
+      "I remember finishing... and feeling...",
+      "The story stayed with me because...",
+      "Even now, I still think about..."
+    ],
+    "guidingQuestions": [
+      "What was the book about?",
+      "Why do you think it had such an impact?",
+      "What part of it do you remember most?"
+    ]
+  },
+  {
+    "id": 292,
+    "level": "B1",
+    "category": "Books",
+    "prompt": "Explain what draws you to a particular genre of books.",
+    "vocabulary": [
+      "genre",
+      "draws",
+      "attract",
+      "preference",
+      "engaging",
+      "escape"
+    ],
+    "sentenceStarters": [
+      "I am drawn to this genre because...",
+      "It usually offers...",
+      "Compared to other genres, it..."
+    ],
+    "guidingQuestions": [
+      "What genre do you enjoy most?",
+      "What specifically attracts you to it?",
+      "How did you discover this preference?"
+    ]
+  },
+  {
+    "id": 293,
+    "level": "B1",
+    "category": "Books",
+    "prompt": "Compare reading fiction with reading non-fiction.",
+    "vocabulary": [
+      "compare",
+      "fiction",
+      "non-fiction",
+      "imagination",
+      "factual",
+      "purpose"
+    ],
+    "sentenceStarters": [
+      "Reading fiction usually offers...",
+      "Reading non-fiction, on the other hand, provides...",
+      "I read each one when..."
+    ],
+    "guidingQuestions": [
+      "What do you gain from fiction?",
+      "What do you gain from non-fiction?",
+      "Which do you read more often?"
+    ]
+  },
+  {
+    "id": 294,
+    "level": "B1",
+    "category": "Books",
+    "prompt": "Speculate about how reading habits might change as more books become available digitally.",
+    "vocabulary": [
+      "speculate",
+      "digital",
+      "e-book",
+      "habit",
+      "accessibility",
+      "shift"
+    ],
+    "sentenceStarters": [
+      "As digital books become more common, reading habits might...",
+      "This could lead to...",
+      "One possible effect is..."
+    ],
+    "guidingQuestions": [
+      "How have your own reading habits changed?",
+      "What might be lost with fully digital reading?",
+      "What might be gained?"
+    ]
+  },
+  {
+    "id": 295,
+    "level": "B1",
+    "category": "Books",
+    "prompt": "Give your opinion on whether films based on books are usually as good as the original.",
+    "vocabulary": [
+      "opinion",
+      "adaptation",
+      "compare",
+      "faithful",
+      "expectation",
+      "original"
+    ],
+    "sentenceStarters": [
+      "In my opinion, film adaptations are usually...",
+      "One reason for this is...",
+      "However, some adaptations manage to..."
+    ],
+    "guidingQuestions": [
+      "Can you think of a good or bad adaptation?",
+      "What is often lost when a book becomes a film?",
+      "Can a film ever improve on the book?"
+    ]
+  },
+  {
+    "id": 296,
+    "level": "B2",
+    "category": "Books",
+    "prompt": "Analyze why certain books remain popular across generations.",
+    "vocabulary": [
+      "analyze",
+      "timeless",
+      "generation",
+      "relevance",
+      "theme",
+      "enduring"
+    ],
+    "sentenceStarters": [
+      "These books often remain popular because...",
+      "For example, their themes tend to...",
+      "This suggests that lasting appeal depends on..."
+    ],
+    "guidingQuestions": [
+      "What qualities make a book timeless?",
+      "Can you think of an example?",
+      "Do you think today's popular books will last as long?"
+    ]
+  },
+  {
+    "id": 297,
+    "level": "B2",
+    "category": "Books",
+    "prompt": "Evaluate whether school reading lists should be updated more often to include contemporary authors.",
+    "vocabulary": [
+      "evaluate",
+      "reading list",
+      "contemporary",
+      "curriculum",
+      "relevance",
+      "tradition"
+    ],
+    "sentenceStarters": [
+      "I would evaluate current reading lists as...",
+      "On one hand, classic books offer...",
+      "On the other hand, contemporary authors provide..."
+    ],
+    "guidingQuestions": [
+      "What are the benefits of studying classic literature?",
+      "What are the benefits of studying contemporary authors?",
+      "How could schools balance both?"
+    ]
+  },
+  {
+    "id": 298,
+    "level": "B2",
+    "category": "Books",
+    "prompt": "Argue for or against the idea that audiobooks provide the same experience as reading a printed book.",
+    "vocabulary": [
+      "argue",
+      "audiobook",
+      "printed book",
+      "experience",
+      "engagement",
+      "comprehension"
+    ],
+    "sentenceStarters": [
+      "I would argue that audiobooks...",
+      "One reason for this is...",
+      "However, some would disagree because..."
+    ],
+    "guidingQuestions": [
+      "What might be different between listening and reading?",
+      "Does the format affect how well you understand a story?",
+      "Which do you personally prefer, and why?"
+    ]
+  },
+  {
+    "id": 299,
+    "level": "B2",
+    "category": "Books",
+    "prompt": "Interpret what a person's favorite book might reveal about their values.",
+    "vocabulary": [
+      "interpret",
+      "reveal",
+      "values",
+      "reflect",
+      "personality",
+      "meaning"
+    ],
+    "sentenceStarters": [
+      "I think someone's favorite book can reveal...",
+      "For example, a person who loves... might value...",
+      "This is because the themes of the book often..."
+    ],
+    "guidingQuestions": [
+      "What does your own favorite book reveal about you?",
+      "Can this interpretation be misleading?",
+      "Do people's favorite books often change over time?"
+    ]
+  },
+  {
+    "id": 300,
+    "level": "B2",
+    "category": "Books",
+    "prompt": "Reflect on how a book you read changed the way you thought about something.",
+    "vocabulary": [
+      "reflect",
+      "changed",
+      "perspective",
+      "thought-provoking",
+      "insight",
+      "understanding"
+    ],
+    "sentenceStarters": [
+      "A book that changed my thinking was...",
+      "Before reading it, I believed...",
+      "Afterward, my perspective shifted because..."
+    ],
+    "guidingQuestions": [
+      "What was your original view before reading it?",
+      "What specifically changed your mind?",
+      "How has this new perspective affected you since?"
+    ]
+  },
+  {
+    "id": 301,
+    "level": "B1",
+    "category": "Movies",
+    "prompt": "Narrate the plot of a film that surprised you with an unexpected ending.",
+    "vocabulary": [
+      "plot",
+      "surprised",
+      "unexpected ending",
+      "twist",
+      "reveal",
+      "reaction"
+    ],
+    "sentenceStarters": [
+      "The film begins with...",
+      "Near the end, something unexpected happened when...",
+      "My reaction was..."
+    ],
+    "guidingQuestions": [
+      "What was the film about?",
+      "What made the ending surprising?",
+      "Did you enjoy the twist, or did it disappoint you?"
+    ]
+  },
+  {
+    "id": 302,
+    "level": "B1",
+    "category": "Movies",
+    "prompt": "Explain what makes a movie worth watching more than once.",
+    "vocabulary": [
+      "worth watching",
+      "detail",
+      "rewatch",
+      "appreciate",
+      "layer",
+      "enjoyable"
+    ],
+    "sentenceStarters": [
+      "A movie is worth rewatching when...",
+      "For example, you might notice...",
+      "This keeps the film..."
+    ],
+    "guidingQuestions": [
+      "What movie do you enjoy watching repeatedly?",
+      "What new details do you notice each time?",
+      "Why do you think it stays enjoyable?"
+    ]
+  },
+  {
+    "id": 303,
+    "level": "B1",
+    "category": "Movies",
+    "prompt": "Compare watching a series with watching a single film.",
+    "vocabulary": [
+      "compare",
+      "series",
+      "single film",
+      "commitment",
+      "pacing",
+      "development"
+    ],
+    "sentenceStarters": [
+      "Watching a series usually allows for...",
+      "A single film, on the other hand, offers...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What are the advantages of a series?",
+      "What are the advantages of a single film?",
+      "Which format do you usually choose?"
+    ]
+  },
+  {
+    "id": 304,
+    "level": "B1",
+    "category": "Movies",
+    "prompt": "Speculate about how the movie industry might change in the coming years.",
+    "vocabulary": [
+      "speculate",
+      "movie industry",
+      "streaming",
+      "trend",
+      "shift",
+      "future"
+    ],
+    "sentenceStarters": [
+      "In the coming years, the movie industry might...",
+      "This could be influenced by...",
+      "One likely change is..."
+    ],
+    "guidingQuestions": [
+      "What changes are already happening in the industry?",
+      "What might drive further changes?",
+      "How might this affect how we watch movies?"
+    ]
+  },
+  {
+    "id": 305,
+    "level": "B1",
+    "category": "Movies",
+    "prompt": "Give your opinion on whether remakes of classic films are usually necessary.",
+    "vocabulary": [
+      "opinion",
+      "remake",
+      "classic",
+      "necessary",
+      "originality",
+      "update"
+    ],
+    "sentenceStarters": [
+      "In my opinion, remakes are...",
+      "I think this because...",
+      "However, some remakes manage to..."
+    ],
+    "guidingQuestions": [
+      "Can you think of a remake you liked or disliked?",
+      "What can a remake add to the original?",
+      "What risks come with remaking a classic film?"
+    ]
+  },
+  {
+    "id": 306,
+    "level": "B2",
+    "category": "Movies",
+    "prompt": "Analyze how music and sound affect the way an audience experiences a film.",
+    "vocabulary": [
+      "analyze",
+      "soundtrack",
+      "atmosphere",
+      "emotion",
+      "audience",
+      "enhance"
+    ],
+    "sentenceStarters": [
+      "Music and sound affect the experience by...",
+      "For example, a tense scene often uses...",
+      "Without effective sound, a film might..."
+    ],
+    "guidingQuestions": [
+      "Can you think of a film with a memorable soundtrack?",
+      "How did the music shape your emotions?",
+      "Would the film be as effective without it?"
+    ]
+  },
+  {
+    "id": 307,
+    "level": "B2",
+    "category": "Movies",
+    "prompt": "Evaluate whether streaming platforms have improved or harmed the quality of films being made.",
+    "vocabulary": [
+      "evaluate",
+      "streaming platform",
+      "quality",
+      "production",
+      "impact",
+      "industry"
+    ],
+    "sentenceStarters": [
+      "I would evaluate the impact of streaming as...",
+      "On one hand, streaming has allowed...",
+      "On the other hand, it may have caused..."
+    ],
+    "guidingQuestions": [
+      "What positive changes has streaming brought?",
+      "What negative effects have you noticed?",
+      "Overall, has the impact been positive or negative?"
+    ]
+  },
+  {
+    "id": 308,
+    "level": "B2",
+    "category": "Movies",
+    "prompt": "Argue for or against the idea that special effects matter more than storytelling in modern cinema.",
+    "vocabulary": [
+      "argue",
+      "special effects",
+      "storytelling",
+      "priority",
+      "substance",
+      "spectacle"
+    ],
+    "sentenceStarters": [
+      "I would argue that storytelling matters more because...",
+      "One example that supports this is...",
+      "However, some would argue that effects..."
+    ],
+    "guidingQuestions": [
+      "Can a film succeed with great effects but a weak story?",
+      "Can a film succeed with a great story but few effects?",
+      "Which do you personally value more?"
+    ]
+  },
+  {
+    "id": 309,
+    "level": "B2",
+    "category": "Movies",
+    "prompt": "Interpret why certain film genres become especially popular during difficult times in society.",
+    "vocabulary": [
+      "interpret",
+      "genre",
+      "escapism",
+      "society",
+      "reflect",
+      "comfort"
+    ],
+    "sentenceStarters": [
+      "I think certain genres become popular because...",
+      "For example, during difficult times, people often seek...",
+      "This suggests that films can serve as..."
+    ],
+    "guidingQuestions": [
+      "What genre do you associate with difficult times?",
+      "Why might people be drawn to this kind of film?",
+      "Do you think this pattern still holds true today?"
+    ]
+  },
+  {
+    "id": 310,
+    "level": "B2",
+    "category": "Movies",
+    "prompt": "Reflect on a film that made you see a familiar topic from a new angle.",
+    "vocabulary": [
+      "reflect",
+      "familiar topic",
+      "new angle",
+      "perspective",
+      "insight",
+      "impact"
+    ],
+    "sentenceStarters": [
+      "A film that changed my view was...",
+      "Before watching it, I thought...",
+      "Afterward, I began to see it as..."
+    ],
+    "guidingQuestions": [
+      "What topic did the film explore?",
+      "What new perspective did it offer?",
+      "How has this affected how you think about the topic now?"
+    ]
+  },
+  {
+    "id": 311,
+    "level": "B1",
+    "category": "Science",
+    "prompt": "Narrate a moment when a scientific fact or discovery genuinely surprised you.",
+    "vocabulary": [
+      "scientific fact",
+      "discovery",
+      "surprised",
+      "genuinely",
+      "learned",
+      "reaction"
+    ],
+    "sentenceStarters": [
+      "I remember being surprised when I learned that...",
+      "At first, I thought...",
+      "This changed how I..."
+    ],
+    "guidingQuestions": [
+      "What fact or discovery surprised you?",
+      "Why was it surprising to you?",
+      "Did it change how you think about something?"
+    ]
+  },
+  {
+    "id": 312,
+    "level": "B1",
+    "category": "Science",
+    "prompt": "Explain why some scientific ideas are difficult for the public to understand.",
+    "vocabulary": [
+      "explain",
+      "scientific idea",
+      "complex",
+      "public",
+      "communicate",
+      "simplify"
+    ],
+    "sentenceStarters": [
+      "Some scientific ideas are difficult because...",
+      "For example, concepts like... require...",
+      "This is why scientists sometimes need to..."
+    ],
+    "guidingQuestions": [
+      "What makes a scientific idea hard to explain?",
+      "How could scientists communicate more clearly?",
+      "Can you think of an idea that is often misunderstood?"
+    ]
+  },
+  {
+    "id": 313,
+    "level": "B1",
+    "category": "Science",
+    "prompt": "Compare the value of studying space exploration with studying ocean exploration.",
+    "vocabulary": [
+      "compare",
+      "space exploration",
+      "ocean exploration",
+      "value",
+      "discovery",
+      "resource"
+    ],
+    "sentenceStarters": [
+      "Studying space exploration offers...",
+      "Studying ocean exploration, on the other hand, offers...",
+      "In my view, both are valuable because..."
+    ],
+    "guidingQuestions": [
+      "What can we learn from each field?",
+      "Which do you think deserves more funding?",
+      "What discoveries have come from each?"
+    ]
+  },
+  {
+    "id": 314,
+    "level": "B1",
+    "category": "Science",
+    "prompt": "Speculate about a scientific problem you would like to see solved in your lifetime.",
+    "vocabulary": [
+      "speculate",
+      "scientific problem",
+      "solve",
+      "lifetime",
+      "hope",
+      "breakthrough"
+    ],
+    "sentenceStarters": [
+      "A problem I would like to see solved is...",
+      "If it were solved, it would...",
+      "This matters to me because..."
+    ],
+    "guidingQuestions": [
+      "What problem would you choose?",
+      "How would solving it change the world?",
+      "Do you think it is likely to be solved soon?"
+    ]
+  },
+  {
+    "id": 315,
+    "level": "B1",
+    "category": "Science",
+    "prompt": "Give your opinion on whether science classes at school prepare students well for real life.",
+    "vocabulary": [
+      "opinion",
+      "prepare",
+      "real life",
+      "curriculum",
+      "practical",
+      "relevant"
+    ],
+    "sentenceStarters": [
+      "In my opinion, science classes...",
+      "I think this because...",
+      "However, they could be improved by..."
+    ],
+    "guidingQuestions": [
+      "What did you find useful about science class?",
+      "What was missing or less relevant?",
+      "How could science education be improved?"
+    ]
+  },
+  {
+    "id": 316,
+    "level": "B2",
+    "category": "Science",
+    "prompt": "Analyze why public trust in science can vary so much between different topics.",
+    "vocabulary": [
+      "analyze",
+      "public trust",
+      "vary",
+      "topic",
+      "credibility",
+      "skepticism"
+    ],
+    "sentenceStarters": [
+      "Trust in science varies because...",
+      "For example, people tend to trust... more than...",
+      "This may be explained by..."
+    ],
+    "guidingQuestions": [
+      "What topics tend to receive more public trust?",
+      "What factors influence this trust?",
+      "How could scientists build greater trust?"
+    ]
+  },
+  {
+    "id": 317,
+    "level": "B2",
+    "category": "Science",
+    "prompt": "Evaluate the role that scientific research plays in shaping government policy.",
+    "vocabulary": [
+      "evaluate",
+      "scientific research",
+      "government policy",
+      "influence",
+      "evidence-based",
+      "decision-making"
+    ],
+    "sentenceStarters": [
+      "Scientific research influences policy by...",
+      "However, this influence is sometimes limited because...",
+      "Overall, I would evaluate this role as..."
+    ],
+    "guidingQuestions": [
+      "Can you think of a policy shaped by research?",
+      "What limits the influence of science on policy?",
+      "Should research have more or less influence?"
+    ]
+  },
+  {
+    "id": 318,
+    "level": "B2",
+    "category": "Science",
+    "prompt": "Argue for or against increasing funding for space exploration instead of other priorities.",
+    "vocabulary": [
+      "argue",
+      "funding",
+      "space exploration",
+      "priority",
+      "resource allocation",
+      "justify"
+    ],
+    "sentenceStarters": [
+      "I would argue that funding should...",
+      "One reason for this is...",
+      "However, others might argue that..."
+    ],
+    "guidingQuestions": [
+      "What benefits could space exploration bring?",
+      "What other priorities might compete for funding?",
+      "How would you decide between them?"
+    ]
+  },
+  {
+    "id": 319,
+    "level": "B2",
+    "category": "Science",
+    "prompt": "Hypothesize how a major scientific breakthrough might affect society over the next fifty years.",
+    "vocabulary": [
+      "hypothesize",
+      "breakthrough",
+      "affect society",
+      "fifty years",
+      "transform",
+      "consequence"
+    ],
+    "sentenceStarters": [
+      "If this breakthrough occurred, society might...",
+      "One major consequence could be...",
+      "This would likely also affect..."
+    ],
+    "guidingQuestions": [
+      "What kind of breakthrough are you imagining?",
+      "How would daily life be affected?",
+      "What challenges might this create?"
+    ]
+  },
+  {
+    "id": 320,
+    "level": "B2",
+    "category": "Science",
+    "prompt": "Interpret why some people are more skeptical of scientific findings than others.",
+    "vocabulary": [
+      "interpret",
+      "skeptical",
+      "scientific finding",
+      "distrust",
+      "reason",
+      "perspective"
+    ],
+    "sentenceStarters": [
+      "I think this skepticism comes from...",
+      "For some people, the main reason is...",
+      "This is often connected to..."
+    ],
+    "guidingQuestions": [
+      "What factors contribute to skepticism about science?",
+      "Is skepticism always unreasonable?",
+      "How could this skepticism be addressed?"
+    ]
+  },
+  {
+    "id": 321,
+    "level": "B1",
+    "category": "Culture",
+    "prompt": "Narrate a moment when you learned something surprising about another culture.",
+    "vocabulary": [
+      "surprising",
+      "another culture",
+      "learned",
+      "unexpected",
+      "perspective",
+      "curious"
+    ],
+    "sentenceStarters": [
+      "I remember learning that...",
+      "This surprised me because...",
+      "It made me think differently about..."
+    ],
+    "guidingQuestions": [
+      "What did you learn?",
+      "How did you find out about it?",
+      "How did it change your view?"
+    ]
+  },
+  {
+    "id": 322,
+    "level": "B1",
+    "category": "Culture",
+    "prompt": "Explain how cultural values are usually passed from one generation to the next.",
+    "vocabulary": [
+      "cultural value",
+      "generation",
+      "pass down",
+      "tradition",
+      "influence",
+      "example"
+    ],
+    "sentenceStarters": [
+      "Cultural values are usually passed down through...",
+      "For example, parents often teach children by...",
+      "This process is important because..."
+    ],
+    "guidingQuestions": [
+      "How are values passed down in your family?",
+      "Who plays the biggest role in this process?",
+      "Do you think this process is changing?"
+    ]
+  },
+  {
+    "id": 323,
+    "level": "B1",
+    "category": "Culture",
+    "prompt": "Compare how weddings are typically celebrated in your culture with celebrations elsewhere.",
+    "vocabulary": [
+      "compare",
+      "wedding",
+      "celebrate",
+      "custom",
+      "elsewhere",
+      "tradition"
+    ],
+    "sentenceStarters": [
+      "In my culture, weddings usually involve...",
+      "In other cultures, however, weddings might...",
+      "One difference I find interesting is..."
+    ],
+    "guidingQuestions": [
+      "What is unique about weddings in your culture?",
+      "What have you learned about weddings elsewhere?",
+      "What do you think they have in common?"
+    ]
+  },
+  {
+    "id": 324,
+    "level": "B1",
+    "category": "Culture",
+    "prompt": "Speculate about how cultural traditions might evolve as societies become more connected.",
+    "vocabulary": [
+      "speculate",
+      "cultural tradition",
+      "evolve",
+      "globalization",
+      "connected",
+      "adapt"
+    ],
+    "sentenceStarters": [
+      "As societies become more connected, traditions might...",
+      "This could happen because...",
+      "One possible result is..."
+    ],
+    "guidingQuestions": [
+      "What changes have you already noticed?",
+      "What might drive further changes?",
+      "Do you think this evolution is positive?"
+    ]
+  },
+  {
+    "id": 325,
+    "level": "B1",
+    "category": "Culture",
+    "prompt": "Give your opinion on whether it is important to learn about cultures different from your own.",
+    "vocabulary": [
+      "opinion",
+      "important",
+      "learn",
+      "different culture",
+      "understanding",
+      "broaden"
+    ],
+    "sentenceStarters": [
+      "In my opinion, this is important because...",
+      "For example, it helps people...",
+      "Without this understanding, ..."
+    ],
+    "guidingQuestions": [
+      "Why do you think this matters?",
+      "How have you learned about other cultures?",
+      "What benefits come from this understanding?"
+    ]
+  },
+  {
+    "id": 326,
+    "level": "B2",
+    "category": "Culture",
+    "prompt": "Analyze how migration influences the way cultures change over time.",
+    "vocabulary": [
+      "analyze",
+      "migration",
+      "influence",
+      "cultural change",
+      "blend",
+      "adapt"
+    ],
+    "sentenceStarters": [
+      "Migration influences culture by...",
+      "For example, when people move, they often bring...",
+      "Over time, this leads to..."
+    ],
+    "guidingQuestions": [
+      "Can you think of an example of this influence?",
+      "How does this process affect the receiving culture?",
+      "How does it affect the culture people leave behind?"
+    ]
+  },
+  {
+    "id": 327,
+    "level": "B2",
+    "category": "Culture",
+    "prompt": "Evaluate whether increased global connection is helping or harming cultural diversity.",
+    "vocabulary": [
+      "evaluate",
+      "global connection",
+      "cultural diversity",
+      "homogenize",
+      "preserve",
+      "impact"
+    ],
+    "sentenceStarters": [
+      "Global connection can help diversity by...",
+      "However, it may also harm diversity because...",
+      "Overall, I would evaluate this as..."
+    ],
+    "guidingQuestions": [
+      "What evidence supports each side?",
+      "Can you think of a specific example?",
+      "What could help preserve diversity in a connected world?"
+    ]
+  },
+  {
+    "id": 328,
+    "level": "B2",
+    "category": "Culture",
+    "prompt": "Argue for or against the idea that certain traditions should adapt to modern values.",
+    "vocabulary": [
+      "argue",
+      "tradition",
+      "adapt",
+      "modern values",
+      "evolve",
+      "preserve"
+    ],
+    "sentenceStarters": [
+      "I would argue that traditions should...",
+      "One reason for this is...",
+      "However, others might argue that..."
+    ],
+    "guidingQuestions": [
+      "What traditions do you think should stay the same?",
+      "What traditions might need to change?",
+      "Who should decide whether a tradition changes?"
+    ]
+  },
+  {
+    "id": 329,
+    "level": "B2",
+    "category": "Culture",
+    "prompt": "Interpret what a society's popular celebrations reveal about what it values most.",
+    "vocabulary": [
+      "interpret",
+      "celebration",
+      "reveal",
+      "value",
+      "priority",
+      "reflect"
+    ],
+    "sentenceStarters": [
+      "I think a society's celebrations reveal...",
+      "For example, a celebration focused on... suggests...",
+      "This is because celebrations often reflect..."
+    ],
+    "guidingQuestions": [
+      "What does a popular celebration in your society reveal?",
+      "Can celebrations be misleading indicators of values?",
+      "How do celebrations change as values shift?"
+    ]
+  },
+  {
+    "id": 330,
+    "level": "B2",
+    "category": "Culture",
+    "prompt": "Reflect on how exposure to a different culture has shaped your own perspective.",
+    "vocabulary": [
+      "reflect",
+      "exposure",
+      "shaped",
+      "perspective",
+      "understanding",
+      "growth"
+    ],
+    "sentenceStarters": [
+      "My perspective was shaped when I encountered...",
+      "Before this experience, I used to think...",
+      "Since then, I have..."
+    ],
+    "guidingQuestions": [
+      "What experience are you reflecting on?",
+      "What specifically changed your perspective?",
+      "How has this affected how you see your own culture?"
+    ]
+  },
+  {
+    "id": 331,
+    "level": "B1",
+    "category": "History",
+    "prompt": "Narrate an event from history that you find particularly memorable.",
+    "vocabulary": [
+      "event",
+      "memorable",
+      "significant",
+      "impact",
+      "remember",
+      "history"
+    ],
+    "sentenceStarters": [
+      "An event I find memorable is...",
+      "It happened when...",
+      "I find it memorable because..."
+    ],
+    "guidingQuestions": [
+      "What event are you describing?",
+      "Why does it stand out to you?",
+      "What impact did it have?"
+    ]
+  },
+  {
+    "id": 332,
+    "level": "B1",
+    "category": "History",
+    "prompt": "Explain why certain historical figures are remembered while others are forgotten.",
+    "vocabulary": [
+      "historical figure",
+      "remembered",
+      "forgotten",
+      "legacy",
+      "influence",
+      "recognition"
+    ],
+    "sentenceStarters": [
+      "Some figures are remembered because...",
+      "Others, however, are forgotten because...",
+      "This often depends on..."
+    ],
+    "guidingQuestions": [
+      "What makes a historical figure memorable?",
+      "Can you think of someone who deserves more recognition?",
+      "Does being remembered mean someone was more important?"
+    ]
+  },
+  {
+    "id": 333,
+    "level": "B1",
+    "category": "History",
+    "prompt": "Compare how a historical event is taught in schools with how you imagine it actually happened.",
+    "vocabulary": [
+      "compare",
+      "taught",
+      "imagine",
+      "actually happened",
+      "perspective",
+      "textbook"
+    ],
+    "sentenceStarters": [
+      "In school, this event is usually taught as...",
+      "However, I imagine that in reality...",
+      "The difference might be because..."
+    ],
+    "guidingQuestions": [
+      "What event are you comparing?",
+      "What details do you think are missing from the school version?",
+      "Why might textbooks simplify history?"
+    ]
+  },
+  {
+    "id": 334,
+    "level": "B1",
+    "category": "History",
+    "prompt": "Speculate about how future generations might view an important event happening today.",
+    "vocabulary": [
+      "speculate",
+      "future generation",
+      "view",
+      "important event",
+      "perspective",
+      "judge"
+    ],
+    "sentenceStarters": [
+      "Future generations might view this event as...",
+      "This is because...",
+      "They may also consider..."
+    ],
+    "guidingQuestions": [
+      "What event are you thinking of?",
+      "How might future generations judge it differently than we do?",
+      "What information might change their view?"
+    ]
+  },
+  {
+    "id": 335,
+    "level": "B1",
+    "category": "History",
+    "prompt": "Give your opinion on whether learning history is essential for understanding the present.",
+    "vocabulary": [
+      "opinion",
+      "essential",
+      "understanding",
+      "present",
+      "connection",
+      "context"
+    ],
+    "sentenceStarters": [
+      "In my opinion, learning history is...",
+      "I believe this because...",
+      "For example, understanding the past helps us..."
+    ],
+    "guidingQuestions": [
+      "Why do you think history matters, or doesn't?",
+      "Can you give an example connecting past and present?",
+      "What happens when people ignore historical lessons?"
+    ]
+  },
+  {
+    "id": 336,
+    "level": "B2",
+    "category": "History",
+    "prompt": "Analyze why some historical events are remembered so differently depending on who is telling the story.",
+    "vocabulary": [
+      "analyze",
+      "perspective",
+      "narrative",
+      "bias",
+      "interpretation",
+      "differ"
+    ],
+    "sentenceStarters": [
+      "Historical accounts often differ because...",
+      "For example, one perspective might emphasize...",
+      "This shows that history is often..."
+    ],
+    "guidingQuestions": [
+      "Can you think of an event with conflicting accounts?",
+      "Why might different groups tell the story differently?",
+      "How can we get a more complete picture?"
+    ]
+  },
+  {
+    "id": 337,
+    "level": "B2",
+    "category": "History",
+    "prompt": "Evaluate whether enough is done to preserve historical sites for future generations.",
+    "vocabulary": [
+      "evaluate",
+      "preserve",
+      "historical site",
+      "future generation",
+      "responsibility",
+      "funding"
+    ],
+    "sentenceStarters": [
+      "Efforts to preserve historical sites are currently...",
+      "On one hand, ..., but on the other hand...",
+      "Overall, I would evaluate this as..."
+    ],
+    "guidingQuestions": [
+      "What challenges make preservation difficult?",
+      "Who should be responsible for this?",
+      "What could be done differently?"
+    ]
+  },
+  {
+    "id": 338,
+    "level": "B2",
+    "category": "History",
+    "prompt": "Argue for or against the idea that history tends to repeat itself.",
+    "vocabulary": [
+      "argue",
+      "repeat itself",
+      "pattern",
+      "cycle",
+      "lesson",
+      "evidence"
+    ],
+    "sentenceStarters": [
+      "I would argue that history...",
+      "One example that supports this is...",
+      "However, some would say that..."
+    ],
+    "guidingQuestions": [
+      "Can you think of an example that supports this idea?",
+      "Can you think of an example that contradicts it?",
+      "What can we learn from historical patterns?"
+    ]
+  },
+  {
+    "id": 339,
+    "level": "B2",
+    "category": "History",
+    "prompt": "Hypothesize how a key decision in history might have changed the world if it had gone differently.",
+    "vocabulary": [
+      "hypothesize",
+      "key decision",
+      "alternative outcome",
+      "consequence",
+      "changed",
+      "imagine"
+    ],
+    "sentenceStarters": [
+      "If this decision had gone differently, the world might...",
+      "One likely consequence would have been...",
+      "This would have also affected..."
+    ],
+    "guidingQuestions": [
+      "What decision are you imagining being different?",
+      "What would have changed as a result?",
+      "Do you think the overall outcome would have been better or worse?"
+    ]
+  },
+  {
+    "id": 340,
+    "level": "B2",
+    "category": "History",
+    "prompt": "Interpret why certain periods of history capture public imagination more than others.",
+    "vocabulary": [
+      "interpret",
+      "capture imagination",
+      "period",
+      "fascination",
+      "appeal",
+      "reason"
+    ],
+    "sentenceStarters": [
+      "I think this period captures attention because...",
+      "For example, it involves themes of...",
+      "This appeal often comes from..."
+    ],
+    "guidingQuestions": [
+      "What historical period fascinates you most?",
+      "Why do you think it appeals to so many people?",
+      "Does popular interest reflect the period's true importance?"
+    ]
+  },
+  {
+    "id": 341,
+    "level": "B1",
+    "category": "Business",
+    "prompt": "Narrate a customer service experience that stood out to you, positively or negatively.",
+    "vocabulary": [
+      "customer service",
+      "stood out",
+      "positively",
+      "negatively",
+      "experience",
+      "impression"
+    ],
+    "sentenceStarters": [
+      "I remember an experience when...",
+      "What stood out was...",
+      "This left me with the impression that..."
+    ],
+    "guidingQuestions": [
+      "What happened during this experience?",
+      "Why did it stand out to you?",
+      "How did it affect your view of the business?"
+    ]
+  },
+  {
+    "id": 342,
+    "level": "B1",
+    "category": "Business",
+    "prompt": "Explain the qualities that make a business successful in a competitive market.",
+    "vocabulary": [
+      "quality",
+      "successful",
+      "competitive market",
+      "advantage",
+      "customer",
+      "strategy"
+    ],
+    "sentenceStarters": [
+      "A successful business usually has...",
+      "For example, it focuses on...",
+      "This gives it an advantage because..."
+    ],
+    "guidingQuestions": [
+      "What qualities matter most, in your view?",
+      "Can you think of a successful business example?",
+      "How do businesses stand out from competitors?"
+    ]
+  },
+  {
+    "id": 343,
+    "level": "B1",
+    "category": "Business",
+    "prompt": "Compare the experience of buying from a small local business with buying from a large company.",
+    "vocabulary": [
+      "compare",
+      "local business",
+      "large company",
+      "personal",
+      "variety",
+      "price"
+    ],
+    "sentenceStarters": [
+      "Buying from a small business usually feels...",
+      "Buying from a large company, however, offers...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What do you value about small businesses?",
+      "What do you value about large companies?",
+      "Where do you usually prefer to shop?"
+    ]
+  },
+  {
+    "id": 344,
+    "level": "B1",
+    "category": "Business",
+    "prompt": "Speculate about how shopping habits might continue to change in the future.",
+    "vocabulary": [
+      "speculate",
+      "shopping habit",
+      "continue",
+      "change",
+      "trend",
+      "future"
+    ],
+    "sentenceStarters": [
+      "In the future, shopping habits might...",
+      "This could be driven by...",
+      "One likely change is..."
+    ],
+    "guidingQuestions": [
+      "What changes have you already noticed?",
+      "What might drive further changes?",
+      "How do you think this will affect local businesses?"
+    ]
+  },
+  {
+    "id": 345,
+    "level": "B1",
+    "category": "Business",
+    "prompt": "Give your opinion on whether advertising influences people more than they realize.",
+    "vocabulary": [
+      "opinion",
+      "advertising",
+      "influence",
+      "realize",
+      "persuade",
+      "aware"
+    ],
+    "sentenceStarters": [
+      "In my opinion, advertising influences people...",
+      "I think this because...",
+      "However, some people believe..."
+    ],
+    "guidingQuestions": [
+      "Can you think of an example of this influence?",
+      "Are you aware of when advertising affects your choices?",
+      "How can people become more aware of this influence?"
+    ]
+  },
+  {
+    "id": 346,
+    "level": "B2",
+    "category": "Business",
+    "prompt": "Analyze why some companies manage to stay successful for decades while others fail quickly.",
+    "vocabulary": [
+      "analyze",
+      "sustain success",
+      "decade",
+      "fail",
+      "adapt",
+      "strategy"
+    ],
+    "sentenceStarters": [
+      "Companies that last usually...",
+      "In contrast, companies that fail often...",
+      "This suggests that long-term success depends on..."
+    ],
+    "guidingQuestions": [
+      "What qualities help a company survive over decades?",
+      "What mistakes cause companies to fail quickly?",
+      "Can you think of an example of each?"
+    ]
+  },
+  {
+    "id": 347,
+    "level": "B2",
+    "category": "Business",
+    "prompt": "Evaluate whether businesses today take enough responsibility for their impact on society.",
+    "vocabulary": [
+      "evaluate",
+      "responsibility",
+      "impact",
+      "society",
+      "accountability",
+      "practice"
+    ],
+    "sentenceStarters": [
+      "Businesses today take responsibility by...",
+      "However, many still fail to...",
+      "Overall, I would evaluate this as..."
+    ],
+    "guidingQuestions": [
+      "What responsibilities should businesses have?",
+      "Can you think of a business doing this well?",
+      "What could encourage greater responsibility?"
+    ]
+  },
+  {
+    "id": 348,
+    "level": "B2",
+    "category": "Business",
+    "prompt": "Argue for or against prioritizing rapid growth over long-term sustainability in business.",
+    "vocabulary": [
+      "argue",
+      "rapid growth",
+      "sustainability",
+      "priority",
+      "long-term",
+      "risk"
+    ],
+    "sentenceStarters": [
+      "I would argue that businesses should prioritize...",
+      "One reason for this is...",
+      "However, others might argue that..."
+    ],
+    "guidingQuestions": [
+      "What are the risks of prioritizing rapid growth?",
+      "What are the risks of prioritizing sustainability?",
+      "Which approach do you think leads to more lasting success?"
+    ]
+  },
+  {
+    "id": 349,
+    "level": "B2",
+    "category": "Business",
+    "prompt": "Hypothesize how a small local business might grow if it decided to expand internationally.",
+    "vocabulary": [
+      "hypothesize",
+      "expand",
+      "internationally",
+      "growth",
+      "challenge",
+      "opportunity"
+    ],
+    "sentenceStarters": [
+      "If this business expanded internationally, it might...",
+      "One major challenge would be...",
+      "However, it could also benefit from..."
+    ],
+    "guidingQuestions": [
+      "What challenges might this business face?",
+      "What opportunities might expansion bring?",
+      "What would the business need to change?"
+    ]
+  },
+  {
+    "id": 350,
+    "level": "B2",
+    "category": "Business",
+    "prompt": "Interpret what a company's advertising strategy might reveal about its target audience.",
+    "vocabulary": [
+      "interpret",
+      "advertising strategy",
+      "target audience",
+      "reveal",
+      "reflect",
+      "approach"
+    ],
+    "sentenceStarters": [
+      "I think this strategy reveals that the target audience is...",
+      "For example, using... suggests they value...",
+      "This approach makes sense because..."
+    ],
+    "guidingQuestions": [
+      "Can you think of an advertisement and its target audience?",
+      "What clues reveal who the ad is aimed at?",
+      "Does the strategy usually succeed in reaching that audience?"
+    ]
+  },
+  {
+    "id": 351,
+    "level": "B1",
+    "category": "Education",
+    "prompt": "Narrate a moment when you understood something after struggling with it for a while.",
+    "vocabulary": [
+      "struggling",
+      "understood",
+      "breakthrough",
+      "effort",
+      "persistence",
+      "moment"
+    ],
+    "sentenceStarters": [
+      "I had been struggling with... for a while.",
+      "Then, one day, I finally understood when...",
+      "This happened because..."
+    ],
+    "guidingQuestions": [
+      "What were you struggling to understand?",
+      "What helped you finally understand it?",
+      "How did it feel once you understood?"
+    ]
+  },
+  {
+    "id": 352,
+    "level": "B1",
+    "category": "Education",
+    "prompt": "Explain what makes a lesson or class genuinely engaging.",
+    "vocabulary": [
+      "engaging",
+      "lesson",
+      "interactive",
+      "interesting",
+      "involve",
+      "motivate"
+    ],
+    "sentenceStarters": [
+      "A lesson is engaging when...",
+      "For example, teachers can make it interesting by...",
+      "This keeps students..."
+    ],
+    "guidingQuestions": [
+      "What makes a class engaging for you?",
+      "Can you think of a specific example?",
+      "What makes a class boring, in contrast?"
+    ]
+  },
+  {
+    "id": 353,
+    "level": "B1",
+    "category": "Education",
+    "prompt": "Compare traditional classroom learning with online learning.",
+    "vocabulary": [
+      "compare",
+      "classroom",
+      "online learning",
+      "interaction",
+      "flexibility",
+      "structure"
+    ],
+    "sentenceStarters": [
+      "Traditional classroom learning usually offers...",
+      "Online learning, on the other hand, offers...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What are the advantages of classroom learning?",
+      "What are the advantages of online learning?",
+      "Which do you find more effective?"
+    ]
+  },
+  {
+    "id": 354,
+    "level": "B1",
+    "category": "Education",
+    "prompt": "Speculate about how classrooms might look different in twenty years.",
+    "vocabulary": [
+      "speculate",
+      "classroom",
+      "twenty years",
+      "technology",
+      "transform",
+      "predict"
+    ],
+    "sentenceStarters": [
+      "In twenty years, classrooms might...",
+      "This could happen because...",
+      "One likely change is..."
+    ],
+    "guidingQuestions": [
+      "What changes are already happening in education?",
+      "What might drive further changes?",
+      "Do you think these changes will improve learning?"
+    ]
+  },
+  {
+    "id": 355,
+    "level": "B1",
+    "category": "Education",
+    "prompt": "Give your opinion on whether grades accurately reflect how much a student has learned.",
+    "vocabulary": [
+      "opinion",
+      "grade",
+      "accurately reflect",
+      "learned",
+      "assessment",
+      "measure"
+    ],
+    "sentenceStarters": [
+      "In my opinion, grades...",
+      "I think this because...",
+      "However, grades sometimes fail to..."
+    ],
+    "guidingQuestions": [
+      "Do you think grades measure learning fairly?",
+      "What else might affect a student's grades?",
+      "What alternative might work better?"
+    ]
+  },
+  {
+    "id": 356,
+    "level": "B2",
+    "category": "Education",
+    "prompt": "Analyze why students often learn better through some teaching methods than others.",
+    "vocabulary": [
+      "analyze",
+      "teaching method",
+      "effective",
+      "learning style",
+      "engagement",
+      "retention"
+    ],
+    "sentenceStarters": [
+      "Some teaching methods work better because...",
+      "For example, students often respond well to...",
+      "This suggests that effective teaching depends on..."
+    ],
+    "guidingQuestions": [
+      "What teaching methods have worked well for you?",
+      "Why do you think they were effective?",
+      "Should teaching methods be adapted to individual students?"
+    ]
+  },
+  {
+    "id": 357,
+    "level": "B2",
+    "category": "Education",
+    "prompt": "Evaluate whether standardized testing is a fair way to measure a student's ability.",
+    "vocabulary": [
+      "evaluate",
+      "standardized testing",
+      "fair",
+      "measure",
+      "ability",
+      "assessment"
+    ],
+    "sentenceStarters": [
+      "Standardized testing can be fair because...",
+      "However, it may be unfair because...",
+      "Overall, I would evaluate this system as..."
+    ],
+    "guidingQuestions": [
+      "What are the strengths of standardized testing?",
+      "What are its weaknesses?",
+      "What could be a fairer alternative?"
+    ]
+  },
+  {
+    "id": 358,
+    "level": "B2",
+    "category": "Education",
+    "prompt": "Argue for or against making certain subjects, like financial literacy, mandatory in schools.",
+    "vocabulary": [
+      "argue",
+      "mandatory",
+      "financial literacy",
+      "curriculum",
+      "practical",
+      "necessity"
+    ],
+    "sentenceStarters": [
+      "I would argue that this subject should be...",
+      "One reason for this is...",
+      "However, some might argue that..."
+    ],
+    "guidingQuestions": [
+      "Why might this subject be considered essential?",
+      "What subjects might be removed to make room for it?",
+      "How would this change prepare students for adult life?"
+    ]
+  },
+  {
+    "id": 359,
+    "level": "B2",
+    "category": "Education",
+    "prompt": "Hypothesize how education might change if access to technology became equal everywhere.",
+    "vocabulary": [
+      "hypothesize",
+      "equal access",
+      "technology",
+      "education",
+      "opportunity",
+      "gap"
+    ],
+    "sentenceStarters": [
+      "If access became equal, education might...",
+      "This could reduce...",
+      "One likely benefit would be..."
+    ],
+    "guidingQuestions": [
+      "What barriers currently prevent equal access?",
+      "How would equal access change learning outcomes?",
+      "What challenges might remain even with equal access?"
+    ]
+  },
+  {
+    "id": 360,
+    "level": "B2",
+    "category": "Education",
+    "prompt": "Interpret why some students thrive under pressure while others struggle with it.",
+    "vocabulary": [
+      "interpret",
+      "thrive",
+      "pressure",
+      "struggle",
+      "reason",
+      "coping"
+    ],
+    "sentenceStarters": [
+      "I think this difference comes from...",
+      "For some students, pressure can...",
+      "This might depend on factors such as..."
+    ],
+    "guidingQuestions": [
+      "What factors might explain this difference?",
+      "How do you personally respond to pressure?",
+      "How could teachers support both types of students?"
+    ]
+  },
+  {
+    "id": 361,
+    "level": "B1",
+    "category": "Environment",
+    "prompt": "Narrate an experience that made you more aware of environmental issues.",
+    "vocabulary": [
+      "experience",
+      "aware",
+      "environmental issue",
+      "impact",
+      "notice",
+      "realize"
+    ],
+    "sentenceStarters": [
+      "I became more aware when...",
+      "This experience showed me that...",
+      "Since then, I have..."
+    ],
+    "guidingQuestions": [
+      "What experience are you describing?",
+      "What did it teach you?",
+      "How has it changed your behavior?"
+    ]
+  },
+  {
+    "id": 362,
+    "level": "B1",
+    "category": "Environment",
+    "prompt": "Explain a simple change a household could make to reduce its environmental impact.",
+    "vocabulary": [
+      "household",
+      "reduce",
+      "environmental impact",
+      "simple change",
+      "practical",
+      "habit"
+    ],
+    "sentenceStarters": [
+      "A simple change households can make is...",
+      "This helps because...",
+      "It is easy to start by..."
+    ],
+    "guidingQuestions": [
+      "What change are you suggesting?",
+      "Why is it effective?",
+      "How easy is it for most families to adopt?"
+    ]
+  },
+  {
+    "id": 363,
+    "level": "B1",
+    "category": "Environment",
+    "prompt": "Compare life in a place with a mild climate to life in a place with extreme weather.",
+    "vocabulary": [
+      "compare",
+      "mild climate",
+      "extreme weather",
+      "lifestyle",
+      "adapt",
+      "challenge"
+    ],
+    "sentenceStarters": [
+      "Life in a mild climate usually means...",
+      "Life in extreme weather, however, requires...",
+      "One key difference is..."
+    ],
+    "guidingQuestions": [
+      "What challenges come with extreme weather?",
+      "What benefits come with a mild climate?",
+      "Which would you prefer to live in?"
+    ]
+  },
+  {
+    "id": 364,
+    "level": "B1",
+    "category": "Environment",
+    "prompt": "Speculate about how cities might need to change to cope with a changing climate.",
+    "vocabulary": [
+      "speculate",
+      "city",
+      "changing climate",
+      "adapt",
+      "infrastructure",
+      "cope"
+    ],
+    "sentenceStarters": [
+      "Cities might need to change by...",
+      "This could include...",
+      "One likely adaptation is..."
+    ],
+    "guidingQuestions": [
+      "What changes are cities already making?",
+      "What further changes might be needed?",
+      "Who should be responsible for making these changes?"
+    ]
+  },
+  {
+    "id": 365,
+    "level": "B1",
+    "category": "Environment",
+    "prompt": "Give your opinion on whether individuals or companies bear more responsibility for protecting the environment.",
+    "vocabulary": [
+      "opinion",
+      "individual",
+      "company",
+      "responsibility",
+      "protect environment",
+      "balance"
+    ],
+    "sentenceStarters": [
+      "In my opinion, ... bear more responsibility because...",
+      "For example, companies can...",
+      "However, individuals can also..."
+    ],
+    "guidingQuestions": [
+      "What can individuals realistically do?",
+      "What can companies realistically do?",
+      "How should this responsibility be shared?"
+    ]
+  },
+  {
+    "id": 366,
+    "level": "B2",
+    "category": "Environment",
+    "prompt": "Analyze why environmental problems are often difficult to solve even when solutions are known.",
+    "vocabulary": [
+      "analyze",
+      "environmental problem",
+      "solution",
+      "obstacle",
+      "implement",
+      "cost"
+    ],
+    "sentenceStarters": [
+      "These problems are difficult to solve because...",
+      "For example, implementing solutions often requires...",
+      "This suggests that the obstacle is often..."
+    ],
+    "guidingQuestions": [
+      "What obstacles prevent solutions from being implemented?",
+      "Who benefits from maintaining the status quo?",
+      "What could help overcome these obstacles?"
+    ]
+  },
+  {
+    "id": 367,
+    "level": "B2",
+    "category": "Environment",
+    "prompt": "Evaluate whether current efforts to protect the environment are effective enough.",
+    "vocabulary": [
+      "evaluate",
+      "current effort",
+      "protect environment",
+      "effective",
+      "sufficient",
+      "progress"
+    ],
+    "sentenceStarters": [
+      "Current efforts include...",
+      "However, these efforts may not be enough because...",
+      "Overall, I would evaluate progress as..."
+    ],
+    "guidingQuestions": [
+      "What efforts are currently being made?",
+      "What evidence suggests they are or aren't working?",
+      "What additional steps would you recommend?"
+    ]
+  },
+  {
+    "id": 368,
+    "level": "B2",
+    "category": "Environment",
+    "prompt": "Argue for or against stronger regulations on industries that damage the environment.",
+    "vocabulary": [
+      "argue",
+      "regulation",
+      "industry",
+      "damage",
+      "enforce",
+      "balance"
+    ],
+    "sentenceStarters": [
+      "I would argue that stronger regulations are...",
+      "One reason for this is...",
+      "However, opponents might argue that..."
+    ],
+    "guidingQuestions": [
+      "What are the benefits of stronger regulations?",
+      "What are the potential downsides?",
+      "How could regulations be designed fairly?"
+    ]
+  },
+  {
+    "id": 369,
+    "level": "B2",
+    "category": "Environment",
+    "prompt": "Hypothesize how daily life might change if a city ran completely on renewable energy.",
+    "vocabulary": [
+      "hypothesize",
+      "renewable energy",
+      "city",
+      "transform",
+      "sustainable",
+      "consequence"
+    ],
+    "sentenceStarters": [
+      "If a city ran fully on renewable energy, daily life might...",
+      "One noticeable change would be...",
+      "This could also affect..."
+    ],
+    "guidingQuestions": [
+      "What changes would residents likely notice?",
+      "What challenges might arise during the transition?",
+      "Would this change how people think about energy use?"
+    ]
+  },
+  {
+    "id": 370,
+    "level": "B2",
+    "category": "Environment",
+    "prompt": "Interpret why environmental awareness has grown so much in recent years.",
+    "vocabulary": [
+      "interpret",
+      "environmental awareness",
+      "grown",
+      "recent years",
+      "reason",
+      "shift"
+    ],
+    "sentenceStarters": [
+      "I think awareness has grown because...",
+      "For example, people are now more exposed to...",
+      "This shift is largely due to..."
+    ],
+    "guidingQuestions": [
+      "What factors have driven this growing awareness?",
+      "Has this awareness led to real change?",
+      "Do you think this trend will continue?"
+    ]
+  },
+  {
+    "id": 371,
+    "level": "B1",
+    "category": "Psychology",
+    "prompt": "Narrate a situation where understanding someone else's perspective changed how you reacted.",
+    "vocabulary": [
+      "perspective",
+      "changed",
+      "reacted",
+      "situation",
+      "understand",
+      "empathy"
+    ],
+    "sentenceStarters": [
+      "In this situation, I initially felt...",
+      "Once I understood their perspective, I...",
+      "This changed my reaction because..."
+    ],
+    "guidingQuestions": [
+      "What was the situation?",
+      "How did your understanding shift?",
+      "How did this affect the outcome?"
+    ]
+  },
+  {
+    "id": 372,
+    "level": "B1",
+    "category": "Psychology",
+    "prompt": "Explain why people sometimes react differently to the same stressful situation.",
+    "vocabulary": [
+      "react",
+      "differently",
+      "stressful situation",
+      "personality",
+      "coping",
+      "explain"
+    ],
+    "sentenceStarters": [
+      "People react differently because...",
+      "For example, one person might...",
+      "This depends on factors such as..."
+    ],
+    "guidingQuestions": [
+      "What factors influence how someone reacts to stress?",
+      "Can you give an example of two different reactions?",
+      "How do you usually react to stress?"
+    ]
+  },
+  {
+    "id": 373,
+    "level": "B1",
+    "category": "Psychology",
+    "prompt": "Compare how you handle disappointment now with how you handled it when you were younger.",
+    "vocabulary": [
+      "compare",
+      "disappointment",
+      "handle",
+      "younger",
+      "maturity",
+      "changed"
+    ],
+    "sentenceStarters": [
+      "When I was younger, I used to handle disappointment by...",
+      "Now, however, I tend to...",
+      "This change happened because..."
+    ],
+    "guidingQuestions": [
+      "How did you handle disappointment as a child?",
+      "How do you handle it now?",
+      "What caused this change?"
+    ]
+  },
+  {
+    "id": 374,
+    "level": "B1",
+    "category": "Psychology",
+    "prompt": "Speculate about how a person's environment might shape their personality.",
+    "vocabulary": [
+      "speculate",
+      "environment",
+      "shape",
+      "personality",
+      "influence",
+      "development"
+    ],
+    "sentenceStarters": [
+      "A person's environment might shape their personality by...",
+      "For example, growing up in... could lead to...",
+      "This suggests that personality is influenced by..."
+    ],
+    "guidingQuestions": [
+      "What aspects of environment matter most?",
+      "Can personality change if the environment changes?",
+      "Do you think environment matters more than genetics?"
+    ]
+  },
+  {
+    "id": 375,
+    "level": "B1",
+    "category": "Psychology",
+    "prompt": "Give your opinion on whether people can really change deeply rooted habits.",
+    "vocabulary": [
+      "opinion",
+      "change",
+      "deeply rooted",
+      "habit",
+      "possible",
+      "effort"
+    ],
+    "sentenceStarters": [
+      "In my opinion, people can change habits if...",
+      "I believe this because...",
+      "However, it is often difficult because..."
+    ],
+    "guidingQuestions": [
+      "What makes changing a habit difficult?",
+      "Have you successfully changed a habit before?",
+      "What factors help someone succeed?"
+    ]
+  },
+  {
+    "id": 376,
+    "level": "B2",
+    "category": "Psychology",
+    "prompt": "Analyze why some people are naturally more resilient than others when facing challenges.",
+    "vocabulary": [
+      "analyze",
+      "resilient",
+      "facing challenges",
+      "naturally",
+      "factor",
+      "cope"
+    ],
+    "sentenceStarters": [
+      "Resilience often comes from...",
+      "For example, resilient people tend to...",
+      "This suggests that resilience is shaped by..."
+    ],
+    "guidingQuestions": [
+      "What factors contribute to resilience?",
+      "Can resilience be developed, or is it innate?",
+      "Can you think of someone you consider resilient?"
+    ]
+  },
+  {
+    "id": 377,
+    "level": "B2",
+    "category": "Psychology",
+    "prompt": "Evaluate whether social media has a positive or negative overall effect on self-esteem.",
+    "vocabulary": [
+      "evaluate",
+      "social media",
+      "self-esteem",
+      "overall effect",
+      "comparison",
+      "validation"
+    ],
+    "sentenceStarters": [
+      "Social media can boost self-esteem by...",
+      "However, it can also harm self-esteem because...",
+      "Overall, I would evaluate the effect as..."
+    ],
+    "guidingQuestions": [
+      "What positive effects can social media have?",
+      "What negative effects have you noticed?",
+      "How could people use social media more mindfully?"
+    ]
+  },
+  {
+    "id": 378,
+    "level": "B2",
+    "category": "Psychology",
+    "prompt": "Argue for or against the idea that childhood experiences determine most of a person's adult personality.",
+    "vocabulary": [
+      "argue",
+      "childhood experience",
+      "determine",
+      "adult personality",
+      "influence",
+      "nature versus nurture"
+    ],
+    "sentenceStarters": [
+      "I would argue that childhood experiences...",
+      "One reason for this is...",
+      "However, others might argue that..."
+    ],
+    "guidingQuestions": [
+      "What childhood experiences do you think matter most?",
+      "Can adults meaningfully change despite their upbringing?",
+      "What role does personal choice play?"
+    ]
+  },
+  {
+    "id": 379,
+    "level": "B2",
+    "category": "Psychology",
+    "prompt": "Hypothesize how someone's behavior might change if they suddenly had unlimited free time.",
+    "vocabulary": [
+      "hypothesize",
+      "unlimited free time",
+      "behavior",
+      "change",
+      "imagine",
+      "adjust"
+    ],
+    "sentenceStarters": [
+      "If someone had unlimited free time, they might...",
+      "At first, they might feel...",
+      "Over time, their behavior could..."
+    ],
+    "guidingQuestions": [
+      "How do you imagine this would affect motivation?",
+      "Would this be positive or negative overall?",
+      "How would you personally respond?"
+    ]
+  },
+  {
+    "id": 380,
+    "level": "B2",
+    "category": "Psychology",
+    "prompt": "Interpret what it might mean when someone avoids talking about their own achievements.",
+    "vocabulary": [
+      "interpret",
+      "avoids",
+      "achievement",
+      "reveal",
+      "humility",
+      "insecurity"
+    ],
+    "sentenceStarters": [
+      "I think this behavior might suggest...",
+      "It could also mean that...",
+      "This is often connected to..."
+    ],
+    "guidingQuestions": [
+      "What reasons might explain this behavior?",
+      "Is this always a sign of humility?",
+      "How does culture influence this behavior?"
+    ]
+  },
+  {
+    "id": 381,
+    "level": "B1",
+    "category": "Art",
+    "prompt": "Narrate an experience of creating something artistic, even if you don't consider yourself an artist.",
+    "vocabulary": [
+      "creating",
+      "artistic",
+      "experience",
+      "attempt",
+      "express",
+      "process"
+    ],
+    "sentenceStarters": [
+      "I remember creating... when...",
+      "The process felt...",
+      "In the end, I felt..."
+    ],
+    "guidingQuestions": [
+      "What did you create?",
+      "What was the process like?",
+      "How did you feel about the result?"
+    ]
+  },
+  {
+    "id": 382,
+    "level": "B1",
+    "category": "Art",
+    "prompt": "Explain why art can affect people even without any words being used.",
+    "vocabulary": [
+      "affect",
+      "wordless",
+      "emotion",
+      "visual",
+      "communicate",
+      "expression"
+    ],
+    "sentenceStarters": [
+      "Art can affect people because...",
+      "For example, a painting can communicate...",
+      "This happens without words because..."
+    ],
+    "guidingQuestions": [
+      "Can you think of an example of wordless art affecting you?",
+      "What emotions can visual art express?",
+      "Why do you think this connection is so powerful?"
+    ]
+  },
+  {
+    "id": 383,
+    "level": "B1",
+    "category": "Art",
+    "prompt": "Compare art that focuses on realistic detail with art that focuses on abstract ideas.",
+    "vocabulary": [
+      "compare",
+      "realistic",
+      "abstract",
+      "detail",
+      "interpretation",
+      "style"
+    ],
+    "sentenceStarters": [
+      "Realistic art usually focuses on...",
+      "Abstract art, on the other hand, focuses on...",
+      "I personally prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What do you appreciate about realistic art?",
+      "What do you appreciate about abstract art?",
+      "Which is more challenging to create, in your view?"
+    ]
+  },
+  {
+    "id": 384,
+    "level": "B1",
+    "category": "Art",
+    "prompt": "Speculate about how art might change as digital tools become more advanced.",
+    "vocabulary": [
+      "speculate",
+      "digital tool",
+      "advanced",
+      "art",
+      "transform",
+      "creative"
+    ],
+    "sentenceStarters": [
+      "As digital tools advance, art might...",
+      "This could lead to...",
+      "One likely change is..."
+    ],
+    "guidingQuestions": [
+      "What changes have you already noticed in digital art?",
+      "What might traditional artists gain or lose?",
+      "Do you think digital art is as valuable as traditional art?"
+    ]
+  },
+  {
+    "id": 385,
+    "level": "B1",
+    "category": "Art",
+    "prompt": "Give your opinion on whether art should always have a clear meaning.",
+    "vocabulary": [
+      "opinion",
+      "clear meaning",
+      "interpretation",
+      "ambiguous",
+      "purpose",
+      "value"
+    ],
+    "sentenceStarters": [
+      "In my opinion, art should...",
+      "I believe this because...",
+      "However, some art succeeds without..."
+    ],
+    "guidingQuestions": [
+      "Do you think all art needs a clear message?",
+      "Can you think of art you found meaningful without understanding it?",
+      "What is lost or gained by ambiguity in art?"
+    ]
+  },
+  {
+    "id": 386,
+    "level": "B2",
+    "category": "Art",
+    "prompt": "Analyze why certain works of art provoke strong reactions while others go unnoticed.",
+    "vocabulary": [
+      "analyze",
+      "provoke",
+      "strong reaction",
+      "unnoticed",
+      "impact",
+      "resonate"
+    ],
+    "sentenceStarters": [
+      "Some works provoke strong reactions because...",
+      "For example, they often challenge...",
+      "This suggests that impactful art tends to..."
+    ],
+    "guidingQuestions": [
+      "What qualities make art provocative?",
+      "Can you think of a work that provoked a strong reaction?",
+      "Why do some works fail to resonate at all?"
+    ]
+  },
+  {
+    "id": 387,
+    "level": "B2",
+    "category": "Art",
+    "prompt": "Evaluate whether public funding for the arts is a worthwhile use of resources.",
+    "vocabulary": [
+      "evaluate",
+      "public funding",
+      "the arts",
+      "worthwhile",
+      "resource",
+      "priority"
+    ],
+    "sentenceStarters": [
+      "Public funding for the arts benefits society by...",
+      "However, some argue that resources should instead go to...",
+      "Overall, I would evaluate this funding as..."
+    ],
+    "guidingQuestions": [
+      "What benefits does public arts funding provide?",
+      "What are the arguments against it?",
+      "How would you prioritize this funding?"
+    ]
+  },
+  {
+    "id": 388,
+    "level": "B2",
+    "category": "Art",
+    "prompt": "Argue for or against the idea that anyone can be an artist, regardless of formal training.",
+    "vocabulary": [
+      "argue",
+      "anyone",
+      "artist",
+      "formal training",
+      "talent",
+      "skill"
+    ],
+    "sentenceStarters": [
+      "I would argue that anyone can be an artist because...",
+      "One reason for this is...",
+      "However, some would argue that training..."
+    ],
+    "guidingQuestions": [
+      "What role does training play in becoming an artist?",
+      "Can natural talent replace formal training?",
+      "What defines someone as an 'artist'?"
+    ]
+  },
+  {
+    "id": 389,
+    "level": "B2",
+    "category": "Art",
+    "prompt": "Interpret why an artist might choose to leave the meaning of their work open to interpretation.",
+    "vocabulary": [
+      "interpret",
+      "open to interpretation",
+      "artist's choice",
+      "ambiguity",
+      "engage",
+      "audience"
+    ],
+    "sentenceStarters": [
+      "I think artists do this because...",
+      "This choice allows the audience to...",
+      "It might also reflect the artist's belief that..."
+    ],
+    "guidingQuestions": [
+      "What does this openness add to the experience?",
+      "Can you think of an example of ambiguous art?",
+      "Do you personally prefer clear or open-ended meaning?"
+    ]
+  },
+  {
+    "id": 390,
+    "level": "B2",
+    "category": "Art",
+    "prompt": "Reflect on a piece of art or a creative work that changed how you see something.",
+    "vocabulary": [
+      "reflect",
+      "creative work",
+      "changed",
+      "perspective",
+      "insight",
+      "impact"
+    ],
+    "sentenceStarters": [
+      "A work that changed my view was...",
+      "Before encountering it, I thought...",
+      "Afterward, I began to see it differently because..."
+    ],
+    "guidingQuestions": [
+      "What work are you reflecting on?",
+      "What specifically shifted your perspective?",
+      "How has this affected you since?"
+    ]
+  },
+  {
+    "id": 391,
+    "level": "B1",
+    "category": "Music",
+    "prompt": "Narrate a memory of discovering an artist or band that became important to you.",
+    "vocabulary": [
+      "discovering",
+      "artist",
+      "became important",
+      "memory",
+      "connect",
+      "impact"
+    ],
+    "sentenceStarters": [
+      "I discovered this artist when...",
+      "At first, I felt...",
+      "Since then, their music has..."
+    ],
+    "guidingQuestions": [
+      "How did you discover this artist?",
+      "Why did their music matter to you?",
+      "Do you still listen to them regularly?"
+    ]
+  },
+  {
+    "id": 392,
+    "level": "B1",
+    "category": "Music",
+    "prompt": "Explain how music can help people express feelings that are hard to put into words.",
+    "vocabulary": [
+      "express",
+      "feeling",
+      "hard to put into words",
+      "emotion",
+      "connect",
+      "release"
+    ],
+    "sentenceStarters": [
+      "Music helps people express feelings by...",
+      "For example, a song can communicate...",
+      "This is powerful because..."
+    ],
+    "guidingQuestions": [
+      "Can you think of a song that expressed something you felt?",
+      "Why might music succeed where words fail?",
+      "How do you use music to express your own feelings?"
+    ]
+  },
+  {
+    "id": 393,
+    "level": "B1",
+    "category": "Music",
+    "prompt": "Compare listening to live music with listening to recorded music.",
+    "vocabulary": [
+      "compare",
+      "live music",
+      "recorded music",
+      "atmosphere",
+      "experience",
+      "energy"
+    ],
+    "sentenceStarters": [
+      "Listening to live music usually feels...",
+      "Listening to recorded music, however, offers...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What makes live music special?",
+      "What are the advantages of recorded music?",
+      "Which do you experience more often?"
+    ]
+  },
+  {
+    "id": 394,
+    "level": "B1",
+    "category": "Music",
+    "prompt": "Speculate about how streaming has changed the way musicians make a living.",
+    "vocabulary": [
+      "speculate",
+      "streaming",
+      "changed",
+      "musicians",
+      "income",
+      "industry"
+    ],
+    "sentenceStarters": [
+      "Streaming has probably changed things by...",
+      "This could mean that musicians now need to...",
+      "One likely effect is..."
+    ],
+    "guidingQuestions": [
+      "How do you think musicians earn money today?",
+      "How is this different from the past?",
+      "Do you think streaming is fair to musicians?"
+    ]
+  },
+  {
+    "id": 395,
+    "level": "B1",
+    "category": "Music",
+    "prompt": "Give your opinion on whether lyrics matter as much as the melody of a song.",
+    "vocabulary": [
+      "opinion",
+      "lyrics",
+      "melody",
+      "matter",
+      "importance",
+      "balance"
+    ],
+    "sentenceStarters": [
+      "In my opinion, lyrics are...",
+      "I think this because...",
+      "However, melody also plays a role by..."
+    ],
+    "guidingQuestions": [
+      "Which do you notice first, lyrics or melody?",
+      "Can a song succeed with weak lyrics but a strong melody?",
+      "Which matters more to you personally?"
+    ]
+  },
+  {
+    "id": 396,
+    "level": "B2",
+    "category": "Music",
+    "prompt": "Analyze why certain songs become associated with entire generations.",
+    "vocabulary": [
+      "analyze",
+      "song",
+      "associated",
+      "generation",
+      "cultural moment",
+      "resonate"
+    ],
+    "sentenceStarters": [
+      "Certain songs become generational anthems because...",
+      "For example, they often capture...",
+      "This connection is strengthened by..."
+    ],
+    "guidingQuestions": [
+      "Can you think of a song associated with a generation?",
+      "What made it resonate so widely?",
+      "Do you think today's music will be remembered the same way?"
+    ]
+  },
+  {
+    "id": 397,
+    "level": "B2",
+    "category": "Music",
+    "prompt": "Evaluate whether streaming services have been good or bad for musicians overall.",
+    "vocabulary": [
+      "evaluate",
+      "streaming service",
+      "musician",
+      "overall impact",
+      "income",
+      "accessibility"
+    ],
+    "sentenceStarters": [
+      "Streaming has benefited musicians by...",
+      "However, it has also created problems such as...",
+      "Overall, I would evaluate the impact as..."
+    ],
+    "guidingQuestions": [
+      "What benefits do streaming services provide artists?",
+      "What criticisms do artists have of streaming?",
+      "What changes might improve the situation?"
+    ]
+  },
+  {
+    "id": 398,
+    "level": "B2",
+    "category": "Music",
+    "prompt": "Argue for or against the idea that music education should be a required part of school curriculums.",
+    "vocabulary": [
+      "argue",
+      "music education",
+      "required",
+      "curriculum",
+      "benefit",
+      "priority"
+    ],
+    "sentenceStarters": [
+      "I would argue that music education should be...",
+      "One reason for this is...",
+      "However, some might argue that..."
+    ],
+    "guidingQuestions": [
+      "What benefits does music education provide?",
+      "What might be sacrificed to make room for it?",
+      "Should it be required for all students or optional?"
+    ]
+  },
+  {
+    "id": 399,
+    "level": "B2",
+    "category": "Music",
+    "prompt": "Interpret why some genres of music become closely tied to particular social or cultural movements.",
+    "vocabulary": [
+      "interpret",
+      "genre",
+      "tied to",
+      "social movement",
+      "identity",
+      "expression"
+    ],
+    "sentenceStarters": [
+      "I think this connection happens because...",
+      "For example, this genre often expresses...",
+      "This is why the genre became associated with..."
+    ],
+    "guidingQuestions": [
+      "Can you think of a genre connected to a movement?",
+      "What made this connection so strong?",
+      "Does music still play this role in movements today?"
+    ]
+  },
+  {
+    "id": 400,
+    "level": "B2",
+    "category": "Music",
+    "prompt": "Reflect on how your musical taste has changed as you have grown older.",
+    "vocabulary": [
+      "reflect",
+      "musical taste",
+      "changed",
+      "grown older",
+      "evolve",
+      "preference"
+    ],
+    "sentenceStarters": [
+      "When I was younger, I mostly listened to...",
+      "Now, however, I tend to prefer...",
+      "This change happened because..."
+    ],
+    "guidingQuestions": [
+      "What music did you enjoy when you were younger?",
+      "What do you enjoy now?",
+      "What caused this shift in taste?"
+    ]
+  },
+  {
+    "id": 401,
+    "level": "B1",
+    "category": "Work",
+    "prompt": "Narrate a moment at work or school when teamwork made a real difference.",
+    "vocabulary": [
+      "teamwork",
+      "made a difference",
+      "moment",
+      "collaborate",
+      "achieve",
+      "support"
+    ],
+    "sentenceStarters": [
+      "I remember a time when teamwork helped us...",
+      "Without working together, we would have...",
+      "This experience showed me that..."
+    ],
+    "guidingQuestions": [
+      "What was the task or challenge?",
+      "How did teamwork help?",
+      "What did you learn about working with others?"
+    ]
+  },
+  {
+    "id": 402,
+    "level": "B1",
+    "category": "Work",
+    "prompt": "Explain what motivates you to do your best in a task or job.",
+    "vocabulary": [
+      "motivates",
+      "do your best",
+      "task",
+      "drive",
+      "purpose",
+      "reward"
+    ],
+    "sentenceStarters": [
+      "I am motivated by...",
+      "For example, when I know that..., I try harder.",
+      "This motivation comes from..."
+    ],
+    "guidingQuestions": [
+      "What motivates you most?",
+      "Does this motivation change depending on the task?",
+      "What happens when you lack motivation?"
+    ]
+  },
+  {
+    "id": 403,
+    "level": "B1",
+    "category": "Work",
+    "prompt": "Compare working under a strict schedule with working with flexible hours.",
+    "vocabulary": [
+      "compare",
+      "strict schedule",
+      "flexible hours",
+      "structure",
+      "freedom",
+      "productivity"
+    ],
+    "sentenceStarters": [
+      "Working under a strict schedule usually means...",
+      "Working with flexible hours, on the other hand, allows...",
+      "I prefer... because..."
+    ],
+    "guidingQuestions": [
+      "What are the benefits of a strict schedule?",
+      "What are the benefits of flexible hours?",
+      "Which suits your working style better?"
+    ]
+  },
+  {
+    "id": 404,
+    "level": "B1",
+    "category": "Work",
+    "prompt": "Speculate about how careers in your field of interest might change in the future.",
+    "vocabulary": [
+      "speculate",
+      "career",
+      "field of interest",
+      "future",
+      "evolve",
+      "predict"
+    ],
+    "sentenceStarters": [
+      "In the future, careers in this field might...",
+      "This could be influenced by...",
+      "One likely change is..."
+    ],
+    "guidingQuestions": [
+      "What field are you thinking about?",
+      "What changes are already visible in this field?",
+      "How might you need to adapt?"
+    ]
+  },
+  {
+    "id": 405,
+    "level": "B1",
+    "category": "Work",
+    "prompt": "Give your opinion on whether it's better to specialize in one skill or develop many different ones.",
+    "vocabulary": [
+      "opinion",
+      "specialize",
+      "develop",
+      "versatile",
+      "expertise",
+      "prefer"
+    ],
+    "sentenceStarters": [
+      "In my opinion, it is better to...",
+      "I think this because...",
+      "However, the other approach also has..."
+    ],
+    "guidingQuestions": [
+      "What are the advantages of specializing?",
+      "What are the advantages of being versatile?",
+      "Which approach fits your goals better?"
+    ]
+  },
+  {
+    "id": 406,
+    "level": "B2",
+    "category": "Work",
+    "prompt": "Analyze why some people find meaning in their work while others see it purely as a means of income.",
+    "vocabulary": [
+      "analyze",
+      "meaning",
+      "purely a means of income",
+      "motivation",
+      "fulfillment",
+      "perspective"
+    ],
+    "sentenceStarters": [
+      "Some people find meaning in work because...",
+      "Others, however, see it mainly as...",
+      "This difference often depends on..."
+    ],
+    "guidingQuestions": [
+      "What factors influence whether work feels meaningful?",
+      "Can any job become meaningful, in your view?",
+      "Which perspective do you personally relate to?"
+    ]
+  },
+  {
+    "id": 407,
+    "level": "B2",
+    "category": "Work",
+    "prompt": "Evaluate whether companies should prioritize employee well-being over productivity.",
+    "vocabulary": [
+      "evaluate",
+      "prioritize",
+      "employee well-being",
+      "productivity",
+      "balance",
+      "policy"
+    ],
+    "sentenceStarters": [
+      "Prioritizing well-being can benefit companies by...",
+      "However, focusing too much on this might...",
+      "Overall, I would evaluate this trade-off as..."
+    ],
+    "guidingQuestions": [
+      "What is the relationship between well-being and productivity?",
+      "Can you think of a company that balances both well?",
+      "What policies could support both goals?"
+    ]
+  },
+  {
+    "id": 408,
+    "level": "B2",
+    "category": "Work",
+    "prompt": "Argue for or against the idea that career success requires personal sacrifice.",
+    "vocabulary": [
+      "argue",
+      "career success",
+      "personal sacrifice",
+      "trade-off",
+      "balance",
+      "necessity"
+    ],
+    "sentenceStarters": [
+      "I would argue that success requires...",
+      "One reason for this is...",
+      "However, others might argue that..."
+    ],
+    "guidingQuestions": [
+      "What kinds of sacrifices are often required?",
+      "Can success be achieved without major sacrifice?",
+      "What sacrifices would you be willing to make?"
+    ]
+  },
+  {
+    "id": 409,
+    "level": "B2",
+    "category": "Work",
+    "prompt": "Hypothesize how careers might look different for the next generation entering the workforce.",
+    "vocabulary": [
+      "hypothesize",
+      "career",
+      "next generation",
+      "workforce",
+      "transform",
+      "expectation"
+    ],
+    "sentenceStarters": [
+      "For the next generation, careers might...",
+      "This could be shaped by...",
+      "One likely difference is..."
+    ],
+    "guidingQuestions": [
+      "What trends are already shaping the future workforce?",
+      "How might expectations about work change?",
+      "What skills might become more valuable?"
+    ]
+  },
+  {
+    "id": 410,
+    "level": "B2",
+    "category": "Work",
+    "prompt": "Interpret what someone's choice of career might reveal about what they value.",
+    "vocabulary": [
+      "interpret",
+      "choice of career",
+      "reveal",
+      "value",
+      "priority",
+      "reflect"
+    ],
+    "sentenceStarters": [
+      "I think a career choice can reveal...",
+      "For example, someone who chooses... likely values...",
+      "This is because career choices often reflect..."
+    ],
+    "guidingQuestions": [
+      "What does your own career choice or interest reveal about you?",
+      "Can career choices be misleading indicators of values?",
+      "Do people's priorities in choosing a career change over time?"
+    ]
+  },
+  {
+    "id": 411,
+    "level": "B1",
+    "category": "Relationships",
+    "prompt": "Narrate a time when a misunderstanding with someone was eventually resolved.",
+    "vocabulary": [
+      "misunderstanding",
+      "resolved",
+      "eventually",
+      "conflict",
+      "communicate",
+      "outcome"
+    ],
+    "sentenceStarters": [
+      "The misunderstanding began when...",
+      "At first, we both felt...",
+      "Eventually, it was resolved when..."
+    ],
+    "guidingQuestions": [
+      "What caused the misunderstanding?",
+      "How was it eventually resolved?",
+      "What did you learn from the experience?"
+    ]
+  },
+  {
+    "id": 412,
+    "level": "B1",
+    "category": "Relationships",
+    "prompt": "Explain what you think makes long-distance friendships or relationships work.",
+    "vocabulary": [
+      "long-distance",
+      "friendship",
+      "relationship",
+      "communication",
+      "effort",
+      "trust"
+    ],
+    "sentenceStarters": [
+      "I think long-distance relationships work when...",
+      "For example, both people need to...",
+      "Without this effort, it can become..."
+    ],
+    "guidingQuestions": [
+      "What challenges do long-distance relationships face?",
+      "What helps them succeed?",
+      "Have you experienced this yourself?"
+    ]
+  },
+  {
+    "id": 413,
+    "level": "B1",
+    "category": "Relationships",
+    "prompt": "Compare the way you communicate with close friends now to how you did a few years ago.",
+    "vocabulary": [
+      "compare",
+      "communicate",
+      "close friends",
+      "changed",
+      "method",
+      "frequency"
+    ],
+    "sentenceStarters": [
+      "A few years ago, I used to communicate by...",
+      "Now, however, I tend to...",
+      "This change happened because..."
+    ],
+    "guidingQuestions": [
+      "How has your way of communicating changed?",
+      "What caused this change?",
+      "Do you think this change is positive or negative?"
+    ]
+  },
+  {
+    "id": 414,
+    "level": "B1",
+    "category": "Relationships",
+    "prompt": "Speculate about how relationships might be affected by people spending more time online.",
+    "vocabulary": [
+      "speculate",
+      "relationship",
+      "affected",
+      "spending time online",
+      "impact",
+      "connection"
+    ],
+    "sentenceStarters": [
+      "Spending more time online might affect relationships by...",
+      "This could lead to...",
+      "One possible effect is..."
+    ],
+    "guidingQuestions": [
+      "What effects have you already noticed?",
+      "Could this trend have any positive effects?",
+      "How can people balance online time with real relationships?"
+    ]
+  },
+  {
+    "id": 415,
+    "level": "B1",
+    "category": "Relationships",
+    "prompt": "Give your opinion on whether it's easier to make friends as a child than as an adult.",
+    "vocabulary": [
+      "opinion",
+      "make friends",
+      "child",
+      "adult",
+      "easier",
+      "reason"
+    ],
+    "sentenceStarters": [
+      "In my opinion, it is easier to make friends as...",
+      "I think this because...",
+      "However, adults can still..."
+    ],
+    "guidingQuestions": [
+      "Why might it be easier or harder at each stage?",
+      "What obstacles do adults face in making new friends?",
+      "How has your own experience of making friends changed?"
+    ]
+  },
+  {
+    "id": 416,
+    "level": "B2",
+    "category": "Relationships",
+    "prompt": "Analyze why some friendships last a lifetime while others fade over time.",
+    "vocabulary": [
+      "analyze",
+      "friendship",
+      "last a lifetime",
+      "fade",
+      "factor",
+      "maintain"
+    ],
+    "sentenceStarters": [
+      "Friendships that last usually share...",
+      "In contrast, friendships that fade often lack...",
+      "This suggests that lasting friendships depend on..."
+    ],
+    "guidingQuestions": [
+      "What qualities help a friendship last?",
+      "What usually causes friendships to fade?",
+      "Can you think of an example from your own life?"
+    ]
+  },
+  {
+    "id": 417,
+    "level": "B2",
+    "category": "Relationships",
+    "prompt": "Evaluate whether social media strengthens or weakens real-life relationships.",
+    "vocabulary": [
+      "evaluate",
+      "social media",
+      "strengthen",
+      "weaken",
+      "real-life relationship",
+      "connection"
+    ],
+    "sentenceStarters": [
+      "Social media can strengthen relationships by...",
+      "However, it can also weaken them because...",
+      "Overall, I would evaluate its effect as..."
+    ],
+    "guidingQuestions": [
+      "What positive effects has social media had on your relationships?",
+      "What negative effects have you noticed?",
+      "How could people use it more thoughtfully?"
+    ]
+  },
+  {
+    "id": 418,
+    "level": "B2",
+    "category": "Relationships",
+    "prompt": "Argue for or against the idea that honesty is always the best policy in relationships.",
+    "vocabulary": [
+      "argue",
+      "honesty",
+      "best policy",
+      "relationship",
+      "always",
+      "consequence"
+    ],
+    "sentenceStarters": [
+      "I would argue that honesty is...",
+      "One reason for this is...",
+      "However, some situations might require..."
+    ],
+    "guidingQuestions": [
+      "Can honesty ever cause harm in a relationship?",
+      "Are there situations where a small untruth is acceptable?",
+      "What role does trust play in this debate?"
+    ]
+  },
+  {
+    "id": 419,
+    "level": "B2",
+    "category": "Relationships",
+    "prompt": "Interpret what it might mean when two people rarely disagree with each other.",
+    "vocabulary": [
+      "interpret",
+      "rarely disagree",
+      "reveal",
+      "relationship dynamic",
+      "conflict avoidance",
+      "harmony"
+    ],
+    "sentenceStarters": [
+      "I think this could mean...",
+      "It might also suggest that...",
+      "This pattern is often connected to..."
+    ],
+    "guidingQuestions": [
+      "Could this always be a positive sign?",
+      "What might this reveal about how the relationship handles conflict?",
+      "Have you noticed this pattern in a relationship you know?"
+    ]
+  },
+  {
+    "id": 420,
+    "level": "B2",
+    "category": "Relationships",
+    "prompt": "Reflect on a relationship that taught you something important about yourself.",
+    "vocabulary": [
+      "reflect",
+      "relationship",
+      "taught",
+      "important",
+      "self-awareness",
+      "growth"
+    ],
+    "sentenceStarters": [
+      "A relationship that taught me something was...",
+      "Through it, I realized that...",
+      "This understanding has helped me..."
+    ],
+    "guidingQuestions": [
+      "What relationship are you reflecting on?",
+      "What did you learn about yourself?",
+      "How has this understanding changed you?"
+    ]
+  },
+  {
+    "id": 421,
+    "level": "B1",
+    "category": "Current Events",
+    "prompt": "Narrate how you first heard about a recent development that interested you.",
+    "vocabulary": [
+      "recent development",
+      "interested",
+      "first heard",
+      "source",
+      "reaction",
+      "curious"
+    ],
+    "sentenceStarters": [
+      "I first heard about this when...",
+      "My initial reaction was...",
+      "Since then, I have..."
+    ],
+    "guidingQuestions": [
+      "What development are you describing?",
+      "How did you first hear about it?",
+      "Why did it interest you?"
+    ]
+  },
+  {
+    "id": 422,
+    "level": "B1",
+    "category": "Current Events",
+    "prompt": "Explain why certain topics receive more media attention than others.",
+    "vocabulary": [
+      "media attention",
+      "topic",
+      "receive",
+      "coverage",
+      "priority",
+      "audience"
+    ],
+    "sentenceStarters": [
+      "Certain topics receive more attention because...",
+      "For example, media outlets often focus on...",
+      "This might be explained by..."
+    ],
+    "guidingQuestions": [
+      "What kinds of topics tend to get the most coverage?",
+      "Why do you think this happens?",
+      "Do you think this is fair?"
+    ]
+  },
+  {
+    "id": 423,
+    "level": "B1",
+    "category": "Current Events",
+    "prompt": "Compare the way a story is reported in different types of media.",
+    "vocabulary": [
+      "compare",
+      "reported",
+      "different media",
+      "perspective",
+      "coverage",
+      "bias"
+    ],
+    "sentenceStarters": [
+      "In one type of media, a story is usually reported as...",
+      "In another type of media, however, it might be...",
+      "One difference I notice is..."
+    ],
+    "guidingQuestions": [
+      "What types of media are you comparing?",
+      "What differences have you noticed?",
+      "How does this affect how people understand the story?"
+    ]
+  },
+  {
+    "id": 424,
+    "level": "B1",
+    "category": "Current Events",
+    "prompt": "Speculate about a trend you have noticed that might become more significant in the future.",
+    "vocabulary": [
+      "speculate",
+      "trend",
+      "noticed",
+      "significant",
+      "future",
+      "develop"
+    ],
+    "sentenceStarters": [
+      "A trend I have noticed is...",
+      "I think it might become more significant because...",
+      "In the future, this could lead to..."
+    ],
+    "guidingQuestions": [
+      "What trend are you describing?",
+      "Why do you think it will grow?",
+      "How might it affect daily life?"
+    ]
+  },
+  {
+    "id": 425,
+    "level": "B1",
+    "category": "Current Events",
+    "prompt": "Give your opinion on whether people today are better informed than in the past.",
+    "vocabulary": [
+      "opinion",
+      "informed",
+      "past",
+      "access to information",
+      "compare",
+      "believe"
+    ],
+    "sentenceStarters": [
+      "In my opinion, people today are...",
+      "I think this because...",
+      "However, there are also challenges such as..."
+    ],
+    "guidingQuestions": [
+      "What has changed about how people access information?",
+      "Does more access mean better understanding?",
+      "What challenges come with today's information access?"
+    ]
+  },
+  {
+    "id": 426,
+    "level": "B2",
+    "category": "Current Events",
+    "prompt": "Analyze why some issues capture public attention quickly while others are largely ignored.",
+    "vocabulary": [
+      "analyze",
+      "capture attention",
+      "quickly",
+      "ignored",
+      "factor",
+      "priority"
+    ],
+    "sentenceStarters": [
+      "Some issues capture attention quickly because...",
+      "In contrast, other issues are ignored because...",
+      "This suggests that public attention depends on..."
+    ],
+    "guidingQuestions": [
+      "What factors make an issue attention-grabbing?",
+      "Can you think of an important issue that is often overlooked?",
+      "What could help bring more attention to overlooked issues?"
+    ]
+  },
+  {
+    "id": 427,
+    "level": "B2",
+    "category": "Current Events",
+    "prompt": "Evaluate the role social media plays in shaping how people understand current issues.",
+    "vocabulary": [
+      "evaluate",
+      "social media",
+      "shaping",
+      "understand",
+      "current issue",
+      "perspective"
+    ],
+    "sentenceStarters": [
+      "Social media shapes understanding by...",
+      "On one hand, it allows people to...",
+      "On the other hand, it can also..."
+    ],
+    "guidingQuestions": [
+      "How has social media changed how you learn about issues?",
+      "What are the risks of relying on social media for news?",
+      "How could people use it more critically?"
+    ]
+  },
+  {
+    "id": 428,
+    "level": "B2",
+    "category": "Current Events",
+    "prompt": "Argue for or against the idea that constant access to news improves people's understanding of the world.",
+    "vocabulary": [
+      "argue",
+      "constant access",
+      "news",
+      "improve understanding",
+      "overload",
+      "clarity"
+    ],
+    "sentenceStarters": [
+      "I would argue that constant access...",
+      "One reason for this is...",
+      "However, others might argue that..."
+    ],
+    "guidingQuestions": [
+      "Does more news always mean better understanding?",
+      "What downsides might come from constant exposure to news?",
+      "How do you personally manage your news consumption?"
+    ]
+  },
+  {
+    "id": 429,
+    "level": "B2",
+    "category": "Current Events",
+    "prompt": "Hypothesize how public awareness of an issue might change how it develops in the future.",
+    "vocabulary": [
+      "hypothesize",
+      "public awareness",
+      "develop",
+      "influence",
+      "pressure",
+      "outcome"
+    ],
+    "sentenceStarters": [
+      "If public awareness grows, this issue might...",
+      "This could lead to...",
+      "One likely effect is..."
+    ],
+    "guidingQuestions": [
+      "What issue are you thinking about?",
+      "How might increased awareness change its trajectory?",
+      "What role does public pressure play in these situations?"
+    ]
+  },
+  {
+    "id": 430,
+    "level": "B2",
+    "category": "Current Events",
+    "prompt": "Interpret why people often trust some sources of information more than others.",
+    "vocabulary": [
+      "interpret",
+      "trust",
+      "source of information",
+      "credibility",
+      "reason",
+      "reliable"
+    ],
+    "sentenceStarters": [
+      "I think people trust these sources because...",
+      "For example, a source seems reliable when...",
+      "This trust is often based on..."
+    ],
+    "guidingQuestions": [
+      "What makes a source trustworthy to you?",
+      "Have you ever changed your trust in a source? Why?",
+      "How can people evaluate sources more carefully?"
+    ]
   }
 ]
