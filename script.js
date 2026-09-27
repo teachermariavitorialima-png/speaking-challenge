@@ -96,6 +96,164 @@ const Sound = {
 };
 
 /* ---------------------------------------------------------
+   Recorder — thin wrapper around getUserMedia/MediaRecorder.
+   Records entirely in-browser; nothing is ever sent anywhere.
+   The resulting Blob only lives in memory for the current
+   session and is discarded when a new session starts.
+--------------------------------------------------------- */
+const Recorder = {
+  stream: null,
+  mediaRecorder: null,
+  chunks: [],
+  blob: null,
+  blobUrl: null,
+  mimeType: "",
+  active: false,
+
+  isSupported() {
+    return !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && typeof MediaRecorder !== "undefined");
+  },
+
+  /** Picks the first MIME type this browser actually supports; never assumes one format works everywhere. */
+  getSupportedMimeType() {
+    if (typeof MediaRecorder === "undefined" || !MediaRecorder.isTypeSupported) return "";
+    const candidates = ["audio/webm;codecs=opus", "audio/webm", "audio/ogg;codecs=opus", "audio/ogg", "audio/mp4"];
+    return candidates.find((type) => MediaRecorder.isTypeSupported(type)) || "";
+  },
+
+  /** Requests the microphone and starts recording. Throws if permission is denied or recording can't start. */
+  async start() {
+    this.discard();
+    if (!this.isSupported()) throw new Error("unsupported");
+
+    this.stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    this.mimeType = this.getSupportedMimeType();
+    const options = this.mimeType ? { mimeType: this.mimeType } : undefined;
+
+    this.mediaRecorder = new MediaRecorder(this.stream, options);
+    this.chunks = [];
+
+    this.mediaRecorder.addEventListener("dataavailable", (e) => {
+      if (e.data && e.data.size > 0) this.chunks.push(e.data);
+    });
+    this.mediaRecorder.addEventListener("error", (e) => {
+      console.warn("Recording error:", e);
+    });
+
+    this.mediaRecorder.start();
+    this.active = true;
+  },
+
+  pause() {
+    if (this.active && this.mediaRecorder && this.mediaRecorder.state === "recording" && typeof this.mediaRecorder.pause === "function") {
+      try { this.mediaRecorder.pause(); } catch (e) { /* not critical */ }
+    }
+  },
+
+  resume() {
+    if (this.active && this.mediaRecorder && this.mediaRecorder.state === "paused" && typeof this.mediaRecorder.resume === "function") {
+      try { this.mediaRecorder.resume(); } catch (e) { /* not critical */ }
+    }
+  },
+
+  /** Stops recording, releases the microphone, and resolves with the finished recording (or null if there is none). */
+  stop() {
+    return new Promise((resolve) => {
+      if (!this.active || !this.mediaRecorder) {
+        resolve(null);
+        return;
+      }
+      const recorder = this.mediaRecorder;
+      recorder.addEventListener("stop", () => {
+        this._releaseStream();
+        if (!this.chunks.length) {
+          resolve(null);
+          return;
+        }
+        const blobType = this.mimeType || "audio/webm";
+        const blob = new Blob(this.chunks, { type: blobType });
+        this.chunks = [];
+        if (!blob.size) {
+          resolve(null);
+          return;
+        }
+        this.blob = blob;
+        this.blobUrl = URL.createObjectURL(blob);
+        resolve({ blob: this.blob, blobUrl: this.blobUrl, mimeType: blobType });
+      }, { once: true });
+
+      try {
+        if (recorder.state !== "inactive") recorder.stop();
+        else resolve(null);
+      } catch (e) {
+        resolve(null);
+      }
+      this.active = false;
+    });
+  },
+
+  _releaseStream() {
+    if (this.stream) {
+      this.stream.getTracks().forEach((track) => track.stop());
+      this.stream = null;
+    }
+  },
+
+  /** Discards any in-progress or previously finished recording and frees the microphone. Called at the start of every new session. */
+  discard() {
+    if (this.mediaRecorder && this.active) {
+      try { this.mediaRecorder.stop(); } catch (e) { /* no-op */ }
+    }
+    this._releaseStream();
+    if (this.blobUrl) {
+      URL.revokeObjectURL(this.blobUrl);
+    }
+    this.blobUrl = null;
+    this.blob = null;
+    this.chunks = [];
+    this.mediaRecorder = null;
+    this.active = false;
+  }
+};
+
+/* ---------------------------------------------------------
+   ReflectionQuestions — exactly 5 CEFR-adapted self-reflection
+   questions per level group (4 rated 1–5, 1 open response).
+   Language and focus scale with the session's CEFR level.
+--------------------------------------------------------- */
+const ReflectionQuestions = {
+  bank: {
+    A1_A2: [
+      { type: "scale", text: "How easy was it for you to keep speaking without stopping?" },
+      { type: "scale", text: "Could you explain your main idea clearly?" },
+      { type: "scale", text: "How clear was your pronunciation?" },
+      { type: "scale", text: "Was your speaking speed comfortable for you?" },
+      { type: "open", text: "What is one thing you would like to improve next time?" }
+    ],
+    B1_B2: [
+      { type: "scale", text: "How smoothly did your ideas come together?" },
+      { type: "scale", text: "How well did you manage hesitations and pauses?" },
+      { type: "scale", text: "How clearly did you connect your ideas?" },
+      { type: "scale", text: "How clear was your pronunciation?" },
+      { type: "open", text: "What is one thing you would like to improve next time?" }
+    ],
+    C1_C2: [
+      { type: "scale", text: "How natural and fluent did you sound?" },
+      { type: "scale", text: "How effectively did you connect and develop your ideas?" },
+      { type: "scale", text: "How natural did your connected speech sound?" },
+      { type: "scale", text: "How clear and precise was your pronunciation?" },
+      { type: "open", text: "What specific aspect of your delivery would you refine most next time, and why?" }
+    ]
+  },
+
+  getForLevel(level) {
+    if (level === "A1" || level === "A2") return this.bank.A1_A2;
+    if (level === "B1" || level === "B2") return this.bank.B1_B2;
+    return this.bank.C1_C2;
+  }
+};
+
+/* ---------------------------------------------------------
    Timer — timestamp based so it never drifts, survives tab
    backgrounding, and stays correct across screen rotation.
 --------------------------------------------------------- */
@@ -257,6 +415,10 @@ const App = {
   prepTimer: null,
   speakTimer: null,
 
+  // Recording feature state (added)
+  isRecordingSession: false,
+  recordingResult: null, // { blob, blobUrl, mimeType } | null
+
   el: {},
 
   async init() {
@@ -303,6 +465,22 @@ const App = {
     this.el.practiceAgainBtn = document.getElementById("practiceAgainBtn");
     this.el.newTopicBtn = document.getElementById("newTopicBtn");
     this.el.backHomeBtn = document.getElementById("backHomeBtn");
+
+    // Recording feature (added; does not replace any existing element)
+    this.el.recordingIndicator = document.getElementById("recordingIndicator");
+    this.el.recordPromptOverlay = document.getElementById("recordPromptOverlay");
+    this.el.recordYesBtn = document.getElementById("recordYesBtn");
+    this.el.recordNoBtn = document.getElementById("recordNoBtn");
+    this.el.recordHint = document.getElementById("recordHint");
+
+    this.el.reflectionCard = document.getElementById("reflectionCard");
+    this.el.reflectionAudio = document.getElementById("reflectionAudio");
+    this.el.recordingPlayer = document.getElementById("recordingPlayer");
+    this.el.audioPlayBtn = document.getElementById("audioPlayBtn");
+    this.el.audioProgress = document.getElementById("audioProgress");
+    this.el.audioTime = document.getElementById("audioTime");
+    this.el.downloadRecordingBtn = document.getElementById("downloadRecordingBtn");
+    this.el.reflectionQuestionsList = document.getElementById("reflectionQuestionsList");
   },
 
   /* ---------------- Theme ---------------- */
@@ -416,21 +594,77 @@ const App = {
     if (this.prepTimer) this.prepTimer.stop();
     this.el.prepPauseBtn.textContent = "Pause";
 
+    // A new preparation phase means a new session: any recording from a
+    // previous attempt is discarded and the microphone is released.
+    this.discardRecording();
+    this.el.reflectionCard.hidden = true;
+
     this.prepTimer = new Timer(
       this.settings.prepTime,
       (remaining, total) => this.updateRing(this.el.prepRingProgress, this.el.prepReadout, remaining, total),
       () => {
         Sound.playChime("prep");
-        this.startSpeakingPhase();
+        this.showRecordPrompt();
       }
     );
     this.prepTimer.start();
   },
 
+  /* ---------------- Recording prompt (shown when prep time ends) ---------------- */
+  showRecordPrompt() {
+    this.el.recordYesBtn.disabled = false;
+    this.el.recordNoBtn.disabled = false;
+    this.el.recordHint.textContent = "";
+    this.el.recordPromptOverlay.hidden = false;
+    this.el.recordYesBtn.focus();
+  },
+
+  hideRecordPrompt() {
+    this.el.recordPromptOverlay.hidden = true;
+  },
+
+  delay(ms) {
+    return new Promise((resolve) => setTimeout(resolve, ms));
+  },
+
+  async handleRecordChoice(wantsRecording) {
+    if (!wantsRecording) {
+      this.hideRecordPrompt();
+      this.startSpeakingPhase(false);
+      return;
+    }
+
+    this.el.recordYesBtn.disabled = true;
+    this.el.recordNoBtn.disabled = true;
+
+    if (!Recorder.isSupported()) {
+      this.el.recordHint.textContent = "Recording isn't supported on this device. Continuing without recording.";
+      await this.delay(1400);
+      this.hideRecordPrompt();
+      this.startSpeakingPhase(false);
+      return;
+    }
+
+    this.el.recordHint.textContent = "Requesting microphone access…";
+    try {
+      await Recorder.start();
+      this.hideRecordPrompt();
+      this.startSpeakingPhase(true);
+    } catch (e) {
+      this.el.recordHint.textContent = "Microphone access wasn't granted. Continuing without recording.";
+      await this.delay(1400);
+      this.hideRecordPrompt();
+      this.startSpeakingPhase(false);
+    }
+  },
+
   /* ---------------- Speaking phase ---------------- */
-  startSpeakingPhase() {
+  startSpeakingPhase(isRecording) {
     Screens.show("speaking");
     this.el.speakPauseBtn.textContent = "Pause";
+
+    this.isRecordingSession = !!isRecording;
+    this.el.recordingIndicator.hidden = !this.isRecordingSession;
 
     if (this.speakTimer) this.speakTimer.stop();
     this.speakTimer = new Timer(
@@ -438,17 +672,123 @@ const App = {
       (remaining, total) => this.updateRing(this.el.speakRingProgress, this.el.speakReadout, remaining, total, true),
       () => {
         Sound.playChime("speaking");
-        this.showFinal();
+        this.finishSpeakingPhase();
       }
     );
     this.speakTimer.start();
+  },
+
+  /** Stops any active recording (if the timer just ended or Finish Early was pressed), then shows the final/reflection screen. */
+  async finishSpeakingPhase() {
+    this.el.recordingIndicator.hidden = true;
+    this.recordingResult = this.isRecordingSession ? await Recorder.stop() : null;
+    this.showFinal();
   },
 
   /* ---------------- Final screen ---------------- */
   showFinal() {
     const t = this.currentTopic;
     this.el.finalSummary.textContent = `You practiced a ${t.level} ${t.category} topic. Well done!`;
+    this.setupReflection(t.level);
     Screens.show("final");
+  },
+
+  /* ---------------- Recording playback + guided self-reflection ---------------- */
+  setupReflection(level) {
+    const hasRecording = !!(this.recordingResult && this.recordingResult.blobUrl);
+    this.el.reflectionAudio.hidden = !hasRecording;
+    if (hasRecording) {
+      this.el.recordingPlayer.src = this.recordingResult.blobUrl;
+    } else {
+      this.el.recordingPlayer.removeAttribute("src");
+    }
+    this.resetAudioPlayerUI();
+    this.renderReflectionQuestions(level);
+    this.el.reflectionCard.hidden = false;
+  },
+
+  renderReflectionQuestions(level) {
+    const questions = ReflectionQuestions.getForLevel(level);
+    this.el.reflectionQuestionsList.innerHTML = questions.map((q, i) => {
+      if (q.type === "scale") {
+        const options = [1, 2, 3, 4, 5]
+          .map((n) => `<button type="button" class="chip rating-chip" data-value="${n}" aria-label="${n}">${n}</button>`)
+          .join("");
+        return `<div class="reflection-question">
+          <p class="reflection-question-text">${this.escape(q.text)}</p>
+          <div class="rating-scale" role="radiogroup" aria-label="${this.escape(q.text)}">${options}</div>
+        </div>`;
+      }
+      return `<div class="reflection-question">
+        <p class="reflection-question-text">${this.escape(q.text)}</p>
+        <textarea class="reflection-textarea" rows="3" aria-label="${this.escape(q.text)}"></textarea>
+      </div>`;
+    }).join("");
+
+    this.el.reflectionQuestionsList.querySelectorAll(".rating-scale").forEach((group) => {
+      group.addEventListener("click", (e) => {
+        const btn = e.target.closest(".rating-chip");
+        if (!btn) return;
+        group.querySelectorAll(".rating-chip").forEach((b) => b.classList.remove("is-selected"));
+        btn.classList.add("is-selected");
+      });
+    });
+  },
+
+  resetAudioPlayerUI() {
+    this.el.audioPlayBtn.textContent = "▶";
+    this.el.audioPlayBtn.setAttribute("aria-label", "Play recording");
+    this.el.audioProgress.value = "0";
+    this.el.audioTime.textContent = "0:00 / 0:00";
+  },
+
+  formatTime(seconds) {
+    if (!isFinite(seconds) || seconds < 0) seconds = 0;
+    const m = Math.floor(seconds / 60);
+    const s = Math.floor(seconds % 60).toString().padStart(2, "0");
+    return `${m}:${s}`;
+  },
+
+  updateAudioProgressUI() {
+    const audio = this.el.recordingPlayer;
+    const duration = isFinite(audio.duration) ? audio.duration : 0;
+    const current = audio.currentTime || 0;
+    this.el.audioProgress.value = duration > 0 ? String((current / duration) * 100) : "0";
+    this.el.audioTime.textContent = `${this.formatTime(current)} / ${this.formatTime(duration)}`;
+  },
+
+  downloadRecording() {
+    if (!this.recordingResult || !this.recordingResult.blob) return;
+    const ext = this.getExtensionForMime(this.recordingResult.mimeType);
+    const stamp = new Date().toISOString().slice(0, 19).replace(/[:T]/g, "-");
+    const a = document.createElement("a");
+    a.href = this.recordingResult.blobUrl;
+    a.download = `speaking-practice-${stamp}.${ext}`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  },
+
+  getExtensionForMime(mimeType) {
+    if (!mimeType) return "webm";
+    if (mimeType.includes("mp4")) return "m4a";
+    if (mimeType.includes("ogg")) return "ogg";
+    return "webm";
+  },
+
+  /** Revokes the current recording's Blob URL and releases the microphone. Called at the start of every new session. */
+  discardRecording() {
+    if (this.recordingResult && this.recordingResult.blobUrl) {
+      URL.revokeObjectURL(this.recordingResult.blobUrl);
+    }
+    this.recordingResult = null;
+    this.isRecordingSession = false;
+    if (this.el.recordingPlayer) {
+      this.el.recordingPlayer.pause();
+      this.el.recordingPlayer.removeAttribute("src");
+      this.el.recordingPlayer.load();
+    }
+    Recorder.discard();
   },
 
   /* ---------------- Timer rendering ---------------- */
@@ -511,12 +851,42 @@ const App = {
       if (this.speakTimer.isPaused()) {
         this.speakTimer.resume();
         this.el.speakPauseBtn.textContent = "Pause";
+        Recorder.resume();
       } else {
         this.speakTimer.pause();
         this.el.speakPauseBtn.textContent = "Resume";
+        Recorder.pause();
       }
     });
     this.el.speakFinishBtn.addEventListener("click", () => this.speakTimer.skip());
+
+    // Recording prompt (shown when Preparation Time reaches zero)
+    this.el.recordYesBtn.addEventListener("click", () => this.handleRecordChoice(true));
+    this.el.recordNoBtn.addEventListener("click", () => this.handleRecordChoice(false));
+
+    // Recording playback controls
+    this.el.audioPlayBtn.addEventListener("click", () => {
+      const audio = this.el.recordingPlayer;
+      if (audio.paused) audio.play();
+      else audio.pause();
+    });
+    this.el.recordingPlayer.addEventListener("play", () => {
+      this.el.audioPlayBtn.textContent = "⏸";
+      this.el.audioPlayBtn.setAttribute("aria-label", "Pause recording");
+    });
+    this.el.recordingPlayer.addEventListener("pause", () => {
+      this.el.audioPlayBtn.textContent = "▶";
+      this.el.audioPlayBtn.setAttribute("aria-label", "Play recording");
+    });
+    this.el.recordingPlayer.addEventListener("ended", () => this.resetAudioPlayerUI());
+    this.el.recordingPlayer.addEventListener("timeupdate", () => this.updateAudioProgressUI());
+    this.el.recordingPlayer.addEventListener("loadedmetadata", () => this.updateAudioProgressUI());
+    this.el.audioProgress.addEventListener("input", () => {
+      const audio = this.el.recordingPlayer;
+      if (!isFinite(audio.duration) || audio.duration <= 0) return;
+      audio.currentTime = (this.el.audioProgress.value / 100) * audio.duration;
+    });
+    this.el.downloadRecordingBtn.addEventListener("click", () => this.downloadRecording());
 
     // Final screen
     this.el.practiceAgainBtn.addEventListener("click", () => {
@@ -527,6 +897,8 @@ const App = {
     this.el.backHomeBtn.addEventListener("click", () => {
       if (this.prepTimer) this.prepTimer.stop();
       if (this.speakTimer) this.speakTimer.stop();
+      this.discardRecording();
+      this.el.reflectionCard.hidden = true;
       Screens.show("home");
     });
   },
@@ -542,6 +914,10 @@ const App = {
 };
 
 document.addEventListener("DOMContentLoaded", () => App.init());
+
+// Safety net: release the microphone if the page is reloaded or closed
+// while a recording is in progress. No recording is ever persisted.
+window.addEventListener("beforeunload", () => Recorder.discard());
 
 /* ===========================================================
    Embedded fallback copy of topics.json.

@@ -147,6 +147,7 @@
       <div class="card card-speaking">
         <p class="eyebrow eyebrow-speaking">Speaking now</p>
         <h2 class="topic-prompt topic-prompt-speaking" id="speakingPrompt">Topic</h2>
+        <p class="recording-indicator" id="recordingIndicator" hidden>● Recording</p>
 
         <div class="timer-ring-wrap timer-ring-wrap-large">
           <svg class="timer-ring" viewBox="0 0 200 200" id="speakRingSvg" aria-hidden="true">
@@ -165,19 +166,56 @@
 
     <!-- FINAL SCREEN -->
     <section class="screen" id="screen-final" data-screen="final">
-      <div class="card card-hero">
-        <span class="final-mark" aria-hidden="true">✓</span>
-        <h2 class="display-title">Great job!</h2>
-        <p class="subtitle" id="finalSummary">You completed your speaking practice.</p>
-        <div class="final-actions">
-          <button class="btn btn-primary btn-large" id="practiceAgainBtn" type="button">Practice Again</button>
-          <button class="btn btn-secondary" id="newTopicBtn" type="button">Generate New Topic</button>
-          <button class="btn btn-ghost" id="backHomeBtn" type="button">Back Home</button>
+      <div class="final-stack">
+        <div class="card card-hero">
+          <span class="final-mark" aria-hidden="true">✓</span>
+          <h2 class="display-title">Great job!</h2>
+          <p class="subtitle" id="finalSummary">You completed your speaking practice.</p>
+          <div class="final-actions">
+            <button class="btn btn-primary btn-large" id="practiceAgainBtn" type="button">Practice Again</button>
+            <button class="btn btn-secondary" id="newTopicBtn" type="button">Generate New Topic</button>
+            <button class="btn btn-ghost" id="backHomeBtn" type="button">Back Home</button>
+          </div>
+        </div>
+
+        <!-- Recording playback + guided self-reflection (shown after every Speaking Time) -->
+        <div class="card card-reflection" id="reflectionCard" hidden>
+          <h2 class="section-title">Reflect on your speaking</h2>
+          <div class="reflection-grid">
+            <div class="reflection-audio" id="reflectionAudio" hidden>
+              <h3>Your recording</h3>
+              <audio id="recordingPlayer" hidden></audio>
+              <div class="audio-player">
+                <button class="btn btn-ghost audio-play-btn" id="audioPlayBtn" type="button" aria-label="Play recording">▶</button>
+                <input type="range" id="audioProgress" class="audio-progress" min="0" max="100" value="0" step="0.1" aria-label="Playback progress" />
+                <span class="audio-time" id="audioTime">0:00 / 0:00</span>
+              </div>
+              <button class="btn btn-ghost btn-download" id="downloadRecordingBtn" type="button">Download recording</button>
+            </div>
+
+            <div class="reflection-questions">
+              <h3>Self-reflection</h3>
+              <p class="reflection-scale-hint">Rate each item from 1 (needs a lot of practice) to 5 (very good).</p>
+              <div id="reflectionQuestionsList"></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
   </main>
+
+  <!-- Recording prompt modal (shown when Preparation Time reaches zero) -->
+  <div class="modal-overlay" id="recordPromptOverlay" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="recordPromptTitle">
+      <p id="recordPromptTitle" class="modal-title">Would you like to record your speaking practice?</p>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="recordYesBtn" type="button">Record my answer</button>
+        <button class="btn btn-ghost" id="recordNoBtn" type="button">Don't record</button>
+      </div>
+      <p class="modal-hint" id="recordHint" role="status" aria-live="polite"></p>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>

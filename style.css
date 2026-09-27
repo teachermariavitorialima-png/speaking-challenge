@@ -594,3 +594,192 @@ ul { margin: 0; padding: 0; list-style: none; }
     min-height: 48px;
   }
 }
+
+/* ===========================================================
+   Added: speaking recording, playback & guided self-reflection
+   (all rules below are new; nothing above this line was edited)
+   =========================================================== */
+
+/* Recording prompt modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 100;
+}
+
+/* The class rule above has the same specificity as the browser's default
+   [hidden] { display: none } rule, so without this explicit override the
+   modal would stay visible/clickable even while the hidden attribute is set. */
+.modal-overlay[hidden] {
+  display: none;
+}
+
+.modal-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 32px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+}
+
+.modal-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  margin: 0 0 20px;
+  line-height: 1.4;
+}
+
+.modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-hint {
+  min-height: 20px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 14px 0 0;
+}
+
+/* Recording indicator shown on the Speaking screen while capturing audio */
+.recording-indicator {
+  color: var(--alert);
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin: -8px 0 20px;
+  animation: recordingPulse 1.6s ease-in-out infinite;
+}
+
+@keyframes recordingPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .recording-indicator {
+    animation: none;
+  }
+}
+
+/* Final screen: stack the existing hero card with the new reflection card */
+.final-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.card-reflection {
+  max-width: 760px;
+  text-align: left;
+}
+
+.reflection-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 8px;
+}
+
+.reflection-audio h3,
+.reflection-questions h3 {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin: 0 0 12px;
+}
+
+.audio-player {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.audio-play-btn {
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.audio-progress {
+  flex: 1 1 auto;
+  accent-color: var(--accent);
+}
+
+.audio-time {
+  flex: 0 0 auto;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.btn-download {
+  width: 100%;
+}
+
+.reflection-scale-hint {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin: 0 0 16px;
+}
+
+.reflection-question {
+  margin-bottom: 20px;
+}
+
+.reflection-question:last-child {
+  margin-bottom: 0;
+}
+
+.reflection-question-text {
+  font-size: 0.95rem;
+  margin: 0 0 10px;
+}
+
+.rating-scale {
+  display: flex;
+  gap: 8px;
+}
+
+.rating-chip {
+  min-width: 44px;
+  flex: 0 0 auto;
+  padding: 10px 0;
+}
+
+.reflection-textarea {
+  width: 100%;
+  min-height: 80px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  padding: 10px 12px;
+  resize: vertical;
+}
+
+@media (max-width: 860px) {
+  .reflection-grid {
+    grid-template-columns: 1fr;
+  }
+}
